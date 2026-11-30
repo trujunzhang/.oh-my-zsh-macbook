@@ -32,7 +32,7 @@ function run_maestro_app --argument-names fileName appName envKey1 envValue1 env
 
     info_red_color " 🎉 appName is <$appName>"
     info_red_color " 🎉 appId is <$appId>"
-    info_red_color " 🎉 deviceType is <moto>"
+    info_red_color " 🎉 deviceType is <@moto>"
     info_red_color " 🎉 deviceId is <$deviceId>"
 
     set file_path $TRUJUNZHANG_DOTFILES_HOME/config/Maestro/"$fileName".yaml
@@ -81,11 +81,9 @@ alias dmaestro_yybao_任务_赚钱页面_5="run_maestro_app moto_yybao_click_ads
 alias dmaestro_yybao_去下载_6="run_maestro_app moto_yybao_goto_download yybao"
 alias dmaestro_yybao_去浏览_7="run_maestro_app moto_yybao_goto_browser yybao"
 alias dmaestro_yybao_领积分_8="run_maestro_app moto_yybao_click_lingjifen yybao"
+alias dmaestro_yybao_看视频赚积分_9="run_maestro_app moto_yybao_daily_haoli yybao"
 
 alias dmaestro_kuaiying_watch_and_return_9="run_maestro_app moto_kuaiying_only_watch_and_return kuaiying"
-
-alias dmaestro_uc_browser_lite_watch_and_return="run_maestro_app moto_uc_browser_lite_only_watch_and_return uc_browser_lite"
-alias dmaestro_uc_browser_lite_打卡任务_9="run_maestro_app moto_uc_browser_lite_click_ads uc_browser_lite"
 
 alias dmaestro_meituan_点击合作任务_9="run_maestro_app moto_meituan_click_tasks_in_the_grid meituan buttonIndex 0"
 # alias dmaestro_meituan_点击合作任务_92="run_maestro_app moto_meituan_click_tasks_in_the_grid meituan buttonIndex 1"
@@ -95,10 +93,10 @@ alias dmaestro_meituan_点击合作任务_9="run_maestro_app moto_meituan_click_
 
 # meituan homepage
 alias dmaestro_meituan_去完成_pos_11="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 0"
-alias dmaestro_meituan_去完成_pos_12="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 1"
-alias dmaestro_meituan_去完成_pos_13="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 2"
-alias dmaestro_meituan_去完成_pos_14="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 3"
-alias dmaestro_meituan_去完成_pos_15="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 4"
+# alias dmaestro_meituan_去完成_pos_12="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 1"
+# alias dmaestro_meituan_去完成_pos_13="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 2"
+# alias dmaestro_meituan_去完成_pos_14="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 3"
+# alias dmaestro_meituan_去完成_pos_15="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 4"
 
 alias dmaestro_meituan_去观看_pos_21="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 0"
 alias dmaestro_meituan_去观看_pos_22="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 1"
@@ -155,3 +153,7 @@ alias dmaestro_vivo_baidumap_watch_and_return_9="run_special_device_in_maestro_a
 # alias dmaestro_baidumap_="run_maestro_app baidumap"
 # alias dmaestro_baidumap_="run_maestro_app baidumap"
 # alias dmaestro_baidumap_="run_maestro_app baidumap"
+
+alias dmaestro_uc_browser_lite_watch_and_return="run_maestro_app moto_uc_browser_lite_only_watch_and_return uc_browser_lite"
+alias dmaestro_uc_browser_lite_打卡任务_9="run_maestro_app moto_uc_browser_lite_click_ads uc_browser_lite"
+alias dmaestro_vivo_uc_browser_lite_浏览并点击任意广告_1="run_special_device_in_maestro_app vivo_uc_browser_lite_browse_and_click_any_ads uc_browser_lite @vivo"

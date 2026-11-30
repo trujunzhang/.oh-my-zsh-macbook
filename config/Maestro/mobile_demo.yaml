@@ -11,3 +11,13 @@ appId: com.follow.clashxxx
       # point: "900, 330 " # 点击"提现"按钮
       # point: "800,  788" # 点击"10元"按钮
       # point: "850, 846"
+
+- tapOn:
+    id: "iv_close"
+
+- assertVisible: "福利中心"
+- tapOn: "浏览并点击任意广告"
+
+- assertVisible: "恭喜获得"
+- assertVisible: "浏览商品奖励已发放"
+- tapOn: "看视频再赚780元宝"

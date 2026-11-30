@@ -1,0 +1,28 @@
+appId: com.ucmobile.lite
+---
+- repeat:
+      times: 200
+      commands:
+          - runFlow:
+                when:
+                    visible:
+                        text: ".*福利中心.*"
+                commands:
+                    - runFlow:
+                          when:
+                              notVisible:
+                                  text: ".*浏览商品奖励已发放.*"
+                          commands:
+                              - tapOn:
+                                    text: ".*浏览并点击任意广告.*"
+
+                    - runFlow:
+                          when:
+                              visible:
+                                  text: ".*浏览商品奖励已发放.*"
+                          commands:
+                              - tapOn:
+                                    text: ".*看视频再赚.*元宝.*"
+
+                    - runFlow:
+                          file: ./uc_browser/flow_browse_and_click_any_ads_in_taobao_webpage.yaml
