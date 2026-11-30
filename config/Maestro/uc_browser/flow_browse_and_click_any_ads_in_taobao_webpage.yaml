@@ -1,12 +1,9 @@
 appId: com.ucmobile.lite
 ---
 - repeat:
-      # times: 25
-      # while:
-      #     visible:
-      #         text: ".*浏览.*后可领取.*"
-
       while:
+          visible:
+              text: ".*后可领取.*"
           notVisible:
               text: ".*已领取.*"
       commands:
@@ -14,15 +11,12 @@ appId: com.ucmobile.lite
                 direction: UP
                 duration: 200
 
-# - tapOn:
-#       id: "button_001"
-#       optional: true
-#       delay: 200
-
-- tapOn:
-      point: "960, 209" # "x" 关闭按钮
-      # id: "iv_close" # "x" 关闭按钮
-# - tapOn:
-#       id: "button_001"
-#       optional: true
-#       delay: 200
+- runFlow:
+      when:
+          notVisible:
+              text: ".*后可领取.*"
+          visible:
+              text: ".*已领取.*"
+      commands:
+          - tapOn:
+                point: "960, 209" # "x" 关闭按钮

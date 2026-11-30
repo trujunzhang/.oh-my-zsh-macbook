@@ -8,6 +8,17 @@ appId: com.ucmobile.lite
                     visible:
                         text: ".*福利中心.*"
                 commands:
+                    # popup window
+                    - runFlow:
+                          when:
+                              visible:
+                                  text: ".*浏览商品奖励已发放.*"
+                              notVisible:
+                                  text: ".*看视频再赚.*元宝.*"
+                          commands:
+                              - tapOn:
+                                    point: "940, 769" # "x" 关闭窗口按钮
+
                     - runFlow:
                           when:
                               notVisible:
@@ -15,14 +26,39 @@ appId: com.ucmobile.lite
                           commands:
                               - tapOn:
                                     text: ".*浏览并点击任意广告.*"
+                                    optional: true
 
                     - runFlow:
                           when:
-                              visible:
+                              notVisible:
                                   text: ".*浏览商品奖励已发放.*"
+                          commands:
+                              - runFlow:
+                                    when:
+                                        visible:
+                                            text: ".*看视频轻松赚元宝.*"
+                                        notVisible:
+                                            text: ".*浏览并点击任意广告.*"
+                                    commands:
+                                        - tapOn:
+                                              # text: ".*看视频轻松赚元宝.*"
+                                              text: ".*去完成.*"
+                                              optional: true
+
+                    # popup window
+                    - runFlow:
+                          when:
+                              visible:
+                                  text: ".*看视频再赚.*元宝.*"
+                                  # text: ".*浏览商品奖励已发放.*"
                           commands:
                               - tapOn:
                                     text: ".*看视频再赚.*元宝.*"
 
                     - runFlow:
-                          file: ./uc_browser/flow_browse_and_click_any_ads_in_taobao_webpage.yaml
+                          when:
+                              visible:
+                                  text: ".*后可领取.*"
+                          commands:
+                              - runFlow:
+                                    file: ./uc_browser/flow_browse_and_click_any_ads_in_taobao_webpage.yaml

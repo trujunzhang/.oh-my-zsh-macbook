@@ -21,3 +21,6 @@ appId: com.follow.clashxxx
 - assertVisible: "恭喜获得"
 - assertVisible: "浏览商品奖励已发放"
 - tapOn: "看视频再赚780元宝"
+
+- assertVisible: "看多点多赚得多"
+- assertVisible: "看视频轻松赚元宝(0/30)"
