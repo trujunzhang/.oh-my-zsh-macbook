@@ -98,13 +98,13 @@ alias dmaestro_meituan_去完成_pos_11="run_maestro_app moto_meituan_only_watch
 # alias dmaestro_meituan_去完成_pos_14="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 3"
 # alias dmaestro_meituan_去完成_pos_15="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 4"
 
-alias dmaestro_meituan_去观看_pos_21="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 0"
-alias dmaestro_meituan_去观看_pos_22="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 1"
-alias dmaestro_meituan_去观看_pos_23="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 2"
+# alias dmaestro_meituan_去观看_pos_21="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 0"
+# alias dmaestro_meituan_去观看_pos_22="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 1"
+# alias dmaestro_meituan_去观看_pos_23="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 2"
 
-alias dmaestro_meituan_去浏览_pos_31="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去浏览 buttonIndex 0"
-alias dmaestro_meituan_去浏览_pos_32="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去浏览 buttonIndex 1"
-alias dmaestro_meituan_去浏览_pos_33="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去浏览 buttonIndex 2"
+# alias dmaestro_meituan_去浏览_pos_31="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去浏览 buttonIndex 0"
+# alias dmaestro_meituan_去浏览_pos_32="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去浏览 buttonIndex 1"
+# alias dmaestro_meituan_去浏览_pos_33="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去浏览 buttonIndex 2"
 
 # alias dmaestro_meituan_="run_maestro_app meituan"
 # alias dmaestro_meituan_="run_maestro_app meituan"
@@ -157,3 +157,5 @@ alias dmaestro_vivo_baidumap_watch_and_return_9="run_special_device_in_maestro_a
 alias dmaestro_uc_browser_lite_watch_and_return="run_maestro_app moto_uc_browser_lite_only_watch_and_return uc_browser_lite"
 alias dmaestro_uc_browser_lite_打卡任务_9="run_maestro_app moto_uc_browser_lite_click_ads uc_browser_lite"
 alias dmaestro_vivo_uc_browser_lite_浏览并点击任意广告_1="run_special_device_in_maestro_app vivo_uc_browser_lite_browse_and_click_any_ads uc_browser_lite @vivo"
+
+alias dmaestro_mobile_demo_9="run_special_device_in_maestro_app mobile_demo all_apps @moto"

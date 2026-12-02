@@ -1,26 +1,30 @@
 appId: com.follow.clashxxx
 ---
-- tapOn:
-      text: ".*去领取.*"
-      # text: ".*[去领取|去打开|去浏览].*"
-      # text: ".*去浏览.*"
-      # text: ".*领积分.*"
-      # text: "去完成"
-      # text: "去完成"
-      # point: "960, 1120" # "去完成" 在"提现"页面
-      # point: "900, 330 " # 点击"提现"按钮
-      # point: "800,  788" # 点击"10元"按钮
-      # point: "850, 846"
+- swipe:
+      direction: DOWN
+- swipe:
+      direction: UP
+# - tapOn:
+#       text: ".*去领取.*"
+# text: ".*[去领取|去打开|去浏览].*"
+# text: ".*去浏览.*"
+# text: ".*领积分.*"
+# text: "去完成"
+# text: "去完成"
+# point: "960, 1120" # "去完成" 在"提现"页面
+# point: "900, 330 " # 点击"提现"按钮
+# point: "800,  788" # 点击"10元"按钮
+# point: "850, 846"
 
-- tapOn:
-    id: "iv_close"
-
-- assertVisible: "福利中心"
-- tapOn: "浏览并点击任意广告"
-
-- assertVisible: "恭喜获得"
-- assertVisible: "浏览商品奖励已发放"
-- tapOn: "看视频再赚780元宝"
-
-- assertVisible: "看多点多赚得多"
-- assertVisible: "看视频轻松赚元宝(0/30)"
+# - tapOn:
+#       id: "iv_close"
+#
+# - assertVisible: "福利中心"
+# - tapOn: "浏览并点击任意广告"
+#
+# - assertVisible: "恭喜获得"
+# - assertVisible: "浏览商品奖励已发放"
+# - tapOn: "看视频再赚780元宝"
+#
+# - assertVisible: "看多点多赚得多"
+# - assertVisible: "看视频轻松赚元宝(0/30)"

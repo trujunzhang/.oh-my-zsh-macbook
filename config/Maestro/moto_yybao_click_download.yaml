@@ -4,8 +4,10 @@ appId: com.tencent.android.qqdownloader
       times: 10
       commands:
           - tapOn:
+                # text: ".*[下载|领取].*"
+                # text: "领取"
                 text: "下载"
-                optional: true
+                # optional: true
           - runFlow:
                 file: ./common/flow_moto_install_app.yaml
           - runFlow:

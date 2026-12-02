@@ -13,11 +13,11 @@ appId: com.tencent.android.qqdownloader
                 # waitToSettleTimeoutMs: 38000
 
 - tapOn:
-      point: "600, 1780" # 点击"立即下载"按钮
-      # point: "600, 1800" # 点击"立即下载"按钮
+      point: "600, 1940" # 点击"立即下载"按钮
 
 - tapOn:
-      point: "600, 1940" # 点击"立即下载"按钮
+      point: "600, 1780" # 点击"立即下载"按钮
+      # point: "600, 1800" # 点击"立即下载"按钮
 
 - runFlow:
       file: ../common/flow_common_25s_and_return_app.yaml

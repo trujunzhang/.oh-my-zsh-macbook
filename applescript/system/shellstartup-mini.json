@@ -55,12 +55,6 @@
   },
   {
     "type": "application",
-    "name": "updf",
-    "path": "UPDF.app",
-    "enable": "0"
-  },
-  {
-    "type": "application",
     "name": "Ghostty",
     "application": "Ghostty.app",
     "enable": "1"
@@ -70,6 +64,12 @@
     "name": "escape tabs in the terminal",
     "application": "escape-all-tabs",
     "enable": "1"
+  },
+  {
+    "type": "application",
+    "name": "updf",
+    "path": "UPDF.app",
+    "enable": "0"
   },
   {
     "type": "application",

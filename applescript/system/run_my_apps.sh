@@ -54,6 +54,7 @@ for i in $(seq 0 4 $((json_array_len - 1))); do
         if [ "$type" = "osascript" ]; then
             if [ "$application" = "escape-all-tabs" ]; then
                 osascript -e 'tell application "System Events" to keystroke "c" using {command down, shift down, control down}'
+                sleep 5
             fi
         fi
     fi
