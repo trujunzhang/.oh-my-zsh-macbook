@@ -1,5 +1,7 @@
 appId: com.tencent.android.qqdownloader
 ---
+- runFlow:
+      file: ./yybao/flow_ready.yaml
 - repeat:
       times: 5
       commands:

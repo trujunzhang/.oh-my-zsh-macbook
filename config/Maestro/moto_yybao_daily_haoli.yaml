@@ -1,10 +1,13 @@
 appId: com.tencent.android.qqdownloader
 ---
+- runFlow:
+      file: ./yybao/flow_ready.yaml
 - repeat:
-      times: 10
+      times: 11
       commands:
           - tapOn:
-                point: "974, 980" # 点击"去观看"按钮
+                # point: "974, 980" # 点击"去观看"按钮(v1)
+                point: "978, 214" # 点击"去观看"按钮(v2)
 
           - runFlow:
                 file: ./yybao/flow_click_15s_ads.yaml

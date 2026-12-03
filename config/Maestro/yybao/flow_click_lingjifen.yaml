@@ -4,7 +4,8 @@ appId: com.tencent.android.qqdownloader
       id: "button_001"
       optional: true
 - tapOn:
-      point: "965, 1575" # 点击"领积分"按钮
+      point: "977, 822" # 点击"领积分"按钮(v2)
+      # point: "965, 1575" # 点击"领积分"按钮(v1)
       # text: "领积分"
 - runFlow:
       file: ./flow_close_in_finish_task.yaml
