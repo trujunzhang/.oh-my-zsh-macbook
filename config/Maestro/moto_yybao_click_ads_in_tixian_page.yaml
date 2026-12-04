@@ -1,5 +1,9 @@
 appId: com.tencent.android.qqdownloader
 ---
+- swipe:
+      direction: DOWN
+- swipe:
+      direction: DOWN
 - repeat:
       times: 10
       commands:

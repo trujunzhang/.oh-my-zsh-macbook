@@ -21,3 +21,5 @@ appId: com.tencent.android.qqdownloader
 
           - runFlow:
                 file: ./yybao/flow_click_lingjifen.yaml
+                env:
+                    isInDownloadTask: "false"

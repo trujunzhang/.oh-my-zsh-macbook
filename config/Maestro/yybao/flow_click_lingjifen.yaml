@@ -3,9 +3,23 @@ appId: com.tencent.android.qqdownloader
 - tapOn:
       id: "button_001"
       optional: true
-- tapOn:
-      point: "977, 822" # 点击"领积分"按钮(v2)
-      # point: "965, 1575" # 点击"领积分"按钮(v1)
-      # text: "领积分"
+
+- runFlow:
+      when:
+          true: ${isInDownloadTask== "false"}
+      commands:
+          - tapOn:
+                point: "977, 822" # 点击"领积分"按钮(v2)
+                # point: "965, 1575" # 点击"领积分"按钮(v1)
+                # text: "领积分"
+
+- runFlow:
+      when:
+          true: ${isInDownloadTask== "true"}
+      commands:
+          - tapOn:
+                point: "980, 1080" # 点击"领取"按钮(v2)
+                # text: "领取"
+
 - runFlow:
       file: ./flow_close_in_finish_task.yaml
