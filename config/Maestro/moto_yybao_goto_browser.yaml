@@ -2,6 +2,8 @@ appId: com.tencent.android.qqdownloader
 ---
 - runFlow:
       file: ./yybao/flow_ready.yaml
+      env:
+          needScrollUp: "true"
 - repeat:
       times: 5
       commands:

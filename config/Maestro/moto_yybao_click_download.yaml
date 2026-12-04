@@ -1,9 +1,9 @@
 appId: com.tencent.android.qqdownloader
 ---
-- swipe:
-      direction: DOWN
-- swipe:
-      direction: DOWN
+- runFlow:
+      file: ./yybao/flow_ready.yaml
+      env:
+          needScrollUp: "false"
 - repeat:
       times: 10
       commands:

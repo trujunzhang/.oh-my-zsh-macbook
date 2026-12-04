@@ -1,5 +1,9 @@
 appId: com.tencent.android.qqdownloader
 ---
+- runFlow:
+      file: ./yybao/flow_ready.yaml
+      env:
+          needScrollUp: "false"
 - tapOn:
       point: "550, 575" # 点击"立即签到"按钮
       # text: "立即签到"
