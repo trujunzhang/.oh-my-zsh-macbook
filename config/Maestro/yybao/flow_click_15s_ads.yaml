@@ -23,7 +23,7 @@ appId: com.tencent.android.qqdownloader
       file: ../common/flow_common_25s_and_return_app.yaml
       env:
           appId: "com.tencent.android.qqdownloader"
-          step: 2
+          step: 1
           needReturn: "true"
           returnStep: 2
 
@@ -45,19 +45,18 @@ appId: com.tencent.android.qqdownloader
                 point: "552, 1432" # 点击"坚持退出"按钮
                 # text: ".*坚持退出.*"
                 optional: true
-
-- runFlow:
-      when:
-          true: ${needWait || 'true' == "true"}
-      commands:
-          - repeat:
-                times: 2
-
-                commands:
-                    - tapOn:
-                          id: "button_001"
-                          optional: true
-                          delay: 200
-                          repeat: 200
-                          retryTapIfNoChange: true
-                          waitToSettleTimeoutMs: 38000
+# - runFlow:
+#       when:
+#           true: ${needWait || 'true' == "true"}
+#       commands:
+#           - repeat:
+#                 times: 2
+#
+#                 commands:
+#                     - tapOn:
+#                           id: "button_001"
+#                           optional: true
+#                           delay: 200
+#                           repeat: 200
+#                           retryTapIfNoChange: true
+#                           waitToSettleTimeoutMs: 38000

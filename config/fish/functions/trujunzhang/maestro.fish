@@ -73,16 +73,6 @@ end
 
 alias dmaestro_all_app_scroll_up_9="run_maestro_app moto_all_apps_scroll_up all_apps"
 
-alias dmaestro_yybao_立即签到_1="run_maestro_app moto_yybao_qiandao yybao"
-alias dmaestro_yybao_限时_下载_2="run_maestro_app moto_yybao_click_download yybao"
-alias dmaestro_yybao_限时_打开_3="run_maestro_app moto_yybao_click_open yybao"
-alias dmaestro_yybao_任务_提现页面_4="run_maestro_app moto_yybao_click_ads_in_tixian_page yybao"
-alias dmaestro_yybao_任务_赚钱页面_5="run_maestro_app moto_yybao_click_ads_in_zhuangqian_page yybao"
-alias dmaestro_yybao_去下载_6="run_maestro_app moto_yybao_goto_download yybao"
-alias dmaestro_yybao_去浏览_7="run_maestro_app moto_yybao_goto_browser yybao"
-alias dmaestro_yybao_领积分_8="run_maestro_app moto_yybao_click_lingjifen yybao"
-alias dmaestro_yybao_看视频赚积分_9="run_maestro_app moto_yybao_daily_haoli yybao"
-
 alias dmaestro_kuaiying_watch_and_return_9="run_maestro_app moto_kuaiying_only_watch_and_return kuaiying"
 
 alias dmaestro_meituan_点击合作任务_9="run_maestro_app moto_meituan_click_tasks_in_the_grid meituan buttonIndex 0"
@@ -109,8 +99,8 @@ alias dmaestro_meituan_去完成_pos_11="run_maestro_app moto_meituan_only_watch
 # alias dmaestro_meituan_="run_maestro_app meituan"
 # alias dmaestro_meituan_="run_maestro_app meituan"
 
-alias dmaestro_toutiao_base_任务_赚钱页面_9="run_maestro_app moto_toutiao_tasks_in_the_zhuangqian_page toutiao_base"
-alias dmaestro_toutiao_lite_任务_赚钱页面_9="run_maestro_app moto_toutiaolite_tasks_in_the_zhuangqian_page toutiao_lite"
+alias dmaestro_toutiao_base_任务_赚钱页面_9="run_special_device_in_maestro_app moto_toutiao_tasks_in_the_zhuangqian_page toutiao_base @moto"
+alias dmaestro_toutiao_lite_任务_赚钱页面_9="run_special_device_in_maestro_app moto_toutiaolite_tasks_in_the_zhuangqian_page toutiao_lite @moto"
 
 alias dmaestro_vivo_kuaishou_lite_打卡_观看精彩视频_9="run_special_device_in_maestro_app vivo_kuaishoulite_watch_ads kuaishou_lite @vivo"
 
@@ -140,7 +130,7 @@ alias dmaestro_kuaishou_base_去浏览_pos_32="run_maestro_app moto_kuaishou_app
 alias dmaestro_kuaishou_base_去参与_pos_41="run_maestro_app moto_kuaishou_app_tasks_in_the_homepage kuaishou_base buttonText 去参与 buttonIndex 0"
 alias dmaestro_kuaishou_base_去参与_pos_42="run_maestro_app moto_kuaishou_app_tasks_in_the_homepage kuaishou_base buttonText 去参与 buttonIndex 1"
 
-alias dmaestro_google_chrome_close_tabs_9="run_maestro_app moto_google_browser_close_other_tabs google_chrome"
+alias dmaestro_google_chrome_close_tabs_9="run_special_device_in_maestro_app moto_google_browser_close_other_tabs google_chrome @moto"
 
 alias dmaestro_moto_aiqiyi_watch_and_return_9="run_special_device_in_maestro_app    moto_aiqiyi_only_watch_and_return aiqiyi @moto"
 alias dmaestro_moto_aiqiyi_watch_and_return_自动_8="run_special_device_in_maestro_app   moto_aiqiyi_auto_watch_and_return aiqiyi @moto"
@@ -159,3 +149,13 @@ alias dmaestro_uc_browser_lite_打卡任务_9="run_maestro_app moto_uc_browser_l
 alias dmaestro_vivo_uc_browser_lite_浏览并点击任意广告_1="run_special_device_in_maestro_app vivo_uc_browser_lite_browse_and_click_any_ads uc_browser_lite @vivo"
 
 alias dmaestro_mobile_demo_9="run_special_device_in_maestro_app mobile_demo all_apps @moto"
+
+alias dmaestro_moto_yybao_立即签到_1="run_special_device_in_maestro_app moto_yybao_qiandao yybao @moto"
+alias dmaestro_moto_yybao_限时_下载_2="run_special_device_in_maestro_app moto_yybao_click_download yybao @moto"
+alias dmaestro_moto_yybao_限时_打开_3="run_special_device_in_maestro_app moto_yybao_click_open yybao @moto"
+alias dmaestro_moto_yybao_任务_提现页面_4="run_special_device_in_maestro_app moto_yybao_click_ads_in_tixian_page yybao @moto"
+alias dmaestro_moto_yybao_任务_赚钱页面_5="run_special_device_in_maestro_app moto_yybao_click_ads_in_zhuangqian_page yybao @moto"
+alias dmaestro_moto_yybao_去下载_6="run_special_device_in_maestro_app moto_yybao_goto_download yybao @moto"
+alias dmaestro_moto_yybao_去浏览_7="run_special_device_in_maestro_app moto_yybao_goto_browser yybao @moto"
+alias dmaestro_moto_yybao_领积分_8="run_special_device_in_maestro_app moto_yybao_click_lingjifen yybao @moto"
+alias dmaestro_moto_yybao_看视频赚积分_9="run_special_device_in_maestro_app moto_yybao_daily_haoli yybao @moto"

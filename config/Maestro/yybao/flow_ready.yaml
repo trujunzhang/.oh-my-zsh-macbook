@@ -1,5 +1,12 @@
 appId: com.tencent.android.qqdownloader
 ---
+- repeat:
+      while:
+          notVisible:
+              text: ".*我的.*"
+      commands:
+          - back
+
 - swipe:
       direction: DOWN
 - swipe:

@@ -153,12 +153,12 @@ apk_apps=(
     "com.syey.songshucd"
     # CamScanner
     "com.intsig.camscanner"
-    #
-    # ""
-    #
-    # ""
-    #
-    # ""
+    # 贝壳
+    "com.lianjia.beike"
+    # 58同城
+    "com.wuba"
+    # 喜马拉雅
+    "com.ximalaya.ting.android"
     #
     # ""
     #
