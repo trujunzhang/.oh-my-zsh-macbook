@@ -4,11 +4,12 @@ appId: com.tencent.android.qqdownloader
       times: 10
       commands:
           - tapOn:
-                point: "130, 1370" # 点击"打开"按钮
+                # point: "130, 1370" # 点击"打开"按钮(v1)
+                point: "975, 1090" # 点击"打开"按钮(v2)
                 # text: "打开"
           - runFlow:
                 file: ./yybao/flow_goto_browser.yaml
           - runFlow:
                 file: ./yybao/flow_click_lingjifen.yaml
                 env:
-                    isInDownloadTask: "false"
+                    isInDownloadTask: "true"

@@ -42,17 +42,17 @@ function run_maestro_app --argument-names fileName appName envKey1 envValue1 env
         info_red_color " 🎉 EnvValue1 argument provided: $envValue1"
         info_red_color " 🎉 EnvKey2 argument provided: $envKey2"
         info_red_color " 🎉 EnvValue2 argument provided: $envValue2"
-        maestro --device $deviceId test -e appId=$appId -e deviceId=$deviceId -e $envKey1=$envValue1 -e $envKey2=$envValue2 "$file_path"
+        maestro --device $deviceId test -e appId=$appId -e deviceType=$deviceType -e $envKey1=$envValue1 -e $envKey2=$envValue2 "$file_path"
     else
         info_green_color " 💥 Error: EnvKey2 argument is not set"
 
         if test -n "$envKey1"
             info_red_color " 🎉 EnvKey1 argument provided: $envKey1"
             info_red_color " 🎉 EnvValue1 argument provided: $envValue1"
-            maestro --device $deviceId test -e appId=$appId -e deviceId=$deviceId -e $envKey1=$envValue1 "$file_path"
+            maestro --device $deviceId test -e appId=$appId -e deviceType=$deviceType -e $envKey1=$envValue1 "$file_path"
         else
             info_green_color " 💥 Error: EnvKey1 argument is not set"
-            maestro --device $deviceId test -e appId=$appId -e deviceId=$deviceId "$file_path"
+            maestro --device $deviceId test -e appId=$appId -e deviceType=$deviceType "$file_path"
         end
     end
 end
@@ -68,36 +68,12 @@ function run_special_device_in_maestro_app --argument-names fileName appName dev
 
     set file_path $TRUJUNZHANG_DOTFILES_HOME/config/Maestro/"$fileName".yaml
 
-    maestro --device $deviceId test -e appId=$appId -e deviceId=$deviceId "$file_path"
+    maestro --device $deviceId test -e appId=$appId -e deviceType=$deviceType "$file_path"
 end
 
 alias dmaestro_all_app_scroll_up_9="run_maestro_app moto_all_apps_scroll_up all_apps"
 
 alias dmaestro_kuaiying_watch_and_return_9="run_maestro_app moto_kuaiying_only_watch_and_return kuaiying"
-
-alias dmaestro_meituan_点击合作任务_9="run_maestro_app moto_meituan_click_tasks_in_the_grid meituan buttonIndex 0"
-# alias dmaestro_meituan_点击合作任务_92="run_maestro_app moto_meituan_click_tasks_in_the_grid meituan buttonIndex 1"
-# alias dmaestro_meituan_点击合作任务_93="run_maestro_app moto_meituan_click_tasks_in_the_grid meituan buttonIndex 2"
-# alias dmaestro_meituan_点击合作任务_94="run_maestro_app moto_meituan_click_tasks_in_the_grid meituan buttonIndex 3"
-# alias dmaestro_meituan_点击合作任务_95="run_maestro_app moto_meituan_click_tasks_in_the_grid meituan buttonIndex 4"
-
-# meituan homepage
-alias dmaestro_meituan_去完成_pos_11="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 0"
-# alias dmaestro_meituan_去完成_pos_12="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 1"
-# alias dmaestro_meituan_去完成_pos_13="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 2"
-# alias dmaestro_meituan_去完成_pos_14="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 3"
-# alias dmaestro_meituan_去完成_pos_15="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去完成 buttonIndex 4"
-
-# alias dmaestro_meituan_去观看_pos_21="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 0"
-# alias dmaestro_meituan_去观看_pos_22="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 1"
-# alias dmaestro_meituan_去观看_pos_23="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去观看 buttonIndex 2"
-
-# alias dmaestro_meituan_去浏览_pos_31="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去浏览 buttonIndex 0"
-# alias dmaestro_meituan_去浏览_pos_32="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去浏览 buttonIndex 1"
-# alias dmaestro_meituan_去浏览_pos_33="run_maestro_app moto_meituan_only_watch_and_return meituan buttonText 去浏览 buttonIndex 2"
-
-# alias dmaestro_meituan_="run_maestro_app meituan"
-# alias dmaestro_meituan_="run_maestro_app meituan"
 
 alias dmaestro_toutiao_base_任务_赚钱页面_9="run_special_device_in_maestro_app moto_toutiao_tasks_in_the_zhuangqian_page toutiao_base @moto"
 alias dmaestro_toutiao_lite_任务_赚钱页面_9="run_special_device_in_maestro_app moto_toutiaolite_tasks_in_the_zhuangqian_page toutiao_lite @moto"
@@ -140,9 +116,6 @@ alias dmaestro_vivo_aiqiyi_watch_and_return_自动_8="run_special_device_in_maes
 
 alias dmaestro_moto_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap @moto"
 alias dmaestro_vivo_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap @vivo"
-# alias dmaestro_baidumap_="run_maestro_app baidumap"
-# alias dmaestro_baidumap_="run_maestro_app baidumap"
-# alias dmaestro_baidumap_="run_maestro_app baidumap"
 
 alias dmaestro_uc_browser_lite_watch_and_return="run_maestro_app moto_uc_browser_lite_only_watch_and_return uc_browser_lite"
 alias dmaestro_uc_browser_lite_打卡任务_9="run_maestro_app moto_uc_browser_lite_click_ads uc_browser_lite"
@@ -150,12 +123,17 @@ alias dmaestro_vivo_uc_browser_lite_浏览并点击任意广告_1="run_special_d
 
 alias dmaestro_mobile_demo_9="run_special_device_in_maestro_app mobile_demo all_apps @moto"
 
-alias dmaestro_moto_yybao_立即签到_1="run_special_device_in_maestro_app moto_yybao_qiandao yybao @moto"
-alias dmaestro_moto_yybao_限时_下载_2="run_special_device_in_maestro_app moto_yybao_click_download yybao @moto"
-alias dmaestro_moto_yybao_限时_打开_3="run_special_device_in_maestro_app moto_yybao_click_open yybao @moto"
-alias dmaestro_moto_yybao_任务_提现页面_4="run_special_device_in_maestro_app moto_yybao_click_ads_in_tixian_page yybao @moto"
-alias dmaestro_moto_yybao_任务_赚钱页面_5="run_special_device_in_maestro_app moto_yybao_click_ads_in_zhuangqian_page yybao @moto"
-alias dmaestro_moto_yybao_去下载_6="run_special_device_in_maestro_app moto_yybao_goto_download yybao @moto"
-alias dmaestro_moto_yybao_去浏览_7="run_special_device_in_maestro_app moto_yybao_goto_browser yybao @moto"
-alias dmaestro_moto_yybao_领积分_8="run_special_device_in_maestro_app moto_yybao_click_lingjifen yybao @moto"
+alias dmaestro_moto_yybao_立即签到_qd_1="run_special_device_in_maestro_app moto_yybao_qiandao yybao @moto"
+alias dmaestro_moto_yybao_限时_xsxz_下载_2="run_special_device_in_maestro_app moto_yybao_click_download yybao @moto"
+alias dmaestro_moto_yybao_限时_打开_xsdk_3="run_special_device_in_maestro_app moto_yybao_click_open yybao @moto"
+alias dmaestro_moto_yybao_任务_提现页面_tx_4="run_special_device_in_maestro_app moto_yybao_click_ads_in_tixian_page yybao @moto"
+alias dmaestro_moto_yybao_任务_赚钱页面_zq_5="run_special_device_in_maestro_app moto_yybao_click_ads_in_zhuangqian_page yybao @moto"
+# alias dmaestro_moto_yybao_去下载_6="run_special_device_in_maestro_app moto_yybao_goto_download yybao @moto"
+alias dmaestro_moto_yybao_去浏览_qll_7="run_special_device_in_maestro_app moto_yybao_goto_browser yybao @moto"
+alias dmaestro_moto_yybao_领积分_ljj_8="run_special_device_in_maestro_app moto_yybao_click_lingjifen yybao @moto"
 alias dmaestro_moto_yybao_看视频赚积分_9="run_special_device_in_maestro_app moto_yybao_daily_haoli yybao @moto"
+
+# meituan homepage
+alias dmaestro_meituan_去完成_pos_11="run_special_device_in_maestro_app moto_meituan_only_watch_and_return meituan @moto"
+alias dmaestro_meituan_看视频开广告_8="run_special_device_in_maestro_app meituan_kanshipin_kai_ads meituan @moto"
+alias dmaestro_meituan_点击合作任务_9="run_special_device_in_maestro_app moto_meituan_click_tasks_in_the_grid meituan @moto"
