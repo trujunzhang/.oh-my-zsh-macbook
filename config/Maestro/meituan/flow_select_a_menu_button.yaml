@@ -1,13 +1,13 @@
 appId: com.sankuai.meituan
 ---
-- runFlow:
-      when:
-          visible:
-              text: ".*赚钱中心.*"
-      commands:
-          - tapOn:
-                text: ".*看视频开广告.*"
-                optional: true
+# - runFlow:
+#       when:
+#           visible:
+#               text: ".*赚钱中心.*"
+#       commands:
+#           - tapOn:
+#                 text: ".*看视频开广告.*"
+#                 optional: true
 
 - runFlow:
       when:
@@ -25,14 +25,15 @@ appId: com.sankuai.meituan
           - tapOn:
                 text: ".*逛精选好物.*"
                 optional: true
-- runFlow:
-      when:
-          visible:
-              text: ".*赚钱中心.*"
-      commands:
-          - tapOn:
-                text: ".*浏览好物得金币.*"
-                optional: true
+
+# - runFlow:
+#       when:
+#           visible:
+#               text: ".*赚钱中心.*"
+#       commands:
+#           - tapOn:
+#                 text: ".*浏览好物得金币.*"
+#                 optional: true
 # - runFlow:
 #       when:
 #           visible:

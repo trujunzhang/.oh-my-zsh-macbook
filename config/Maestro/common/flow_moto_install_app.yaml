@@ -3,7 +3,7 @@ appId: com.tencent.android.qqdownloader
 - extendedWaitUntil:
       visible:
           text: ".*Continue.*installation.*"
-      timeout: 180000
+      timeout: 1800000
 
 - runFlow:
       when:
@@ -27,12 +27,12 @@ appId: com.tencent.android.qqdownloader
 - extendedWaitUntil:
       notVisible:
           text: ".*Installing.*"
-      timeout: 500000
+      timeout: 5000000
 
 - extendedWaitUntil:
       notVisible:
           text: ".*Installing.*"
-      timeout: 500000
+      timeout: 5000000
 
 - repeat:
       while:

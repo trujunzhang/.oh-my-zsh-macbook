@@ -1,16 +1,16 @@
-total 312
-drwxr-xr-x@ 3 djzhang  admin    96 Nov 27 20:04 aiqiyi
+total 320
+drwxr-xr-x@ 3 djzhang  admin    96 Dec 10 21:47 aiqiyi
 drwxr-xr-x@ 4 djzhang  admin   128 Nov 28 06:28 baidumap
-drwxr-xr-x@ 5 djzhang  admin   160 Nov 17 08:14 common
+drwxr-xr-x@ 5 djzhang  admin   160 Dec 11 19:56 common
 drwxr-xr-x  3 djzhang  admin    96 Oct 20 18:18 google_chrome
 drwxr-xr-x@ 4 djzhang  admin   128 Nov 28 10:11 kuaishou
 drwxr-xr-x@ 3 djzhang  admin    96 Oct 20 12:36 kuaiying
 -rw-r--r--@ 1 djzhang  admin   217 Oct 14 19:49 lenovo_kaushou.yaml
--rw-r--r--@ 1 djzhang  admin     0 Dec 10 19:10 local_files.yaml
-drwxr-xr-x@ 6 djzhang  admin   192 Dec 10 18:27 meituan
--rw-r--r--@ 1 djzhang  admin   758 Dec  3 07:26 mobile_demo.yaml
+-rw-r--r--@ 1 djzhang  admin     0 Dec 11 20:53 local_files.yaml
+drwxr-xr-x@ 6 djzhang  admin   192 Dec 11 20:51 meituan
+-rw-r--r--@ 1 djzhang  admin  1113 Dec 10 21:46 mobile_demo.yaml
 -rw-r--r--@ 1 djzhang  admin  1287 Nov 23 18:45 moto_aiqiyi_auto_watch_and_return.yaml
--rw-r--r--@ 1 djzhang  admin  1309 Nov 23 18:45 moto_aiqiyi_only_watch_and_return.yaml
+-rw-r--r--@ 1 djzhang  admin   514 Dec 10 21:47 moto_aiqiyi_only_watch_and_return.yaml
 -rw-r--r--@ 1 djzhang  admin   252 Nov 11 16:02 moto_all_apps_scroll_up.yaml
 -rw-r--r--@ 1 djzhang  admin   932 Nov 28 06:28 moto_baidumap_only_watch_and_return.yaml
 -rw-r--r--@ 1 djzhang  admin   669 Oct 16 17:24 moto_baidumap_watch_third_task.yaml
@@ -22,8 +22,9 @@ drwxr-xr-x@ 6 djzhang  admin   192 Dec 10 18:27 meituan
 -rw-r--r--@ 1 djzhang  admin  1008 Nov 28 16:33 moto_meituan_click_tasks_in_the_grid.yaml
 -rw-r--r--@ 1 djzhang  admin   223 Oct 17 11:52 moto_meituan_click_videos.yaml
 -rw-r--r--@ 1 djzhang  admin   152 Nov  2 08:49 moto_meituan_home_ads.yaml
--rw-r--r--@ 1 djzhang  admin  1418 Dec 10 19:07 moto_meituan_kanshipin_kai_ads.yaml
--rw-r--r--@ 1 djzhang  admin  1322 Dec 10 18:32 moto_meituan_only_watch_and_return.yaml
+-rw-r--r--@ 1 djzhang  admin  1432 Dec 11 15:43 moto_meituan_kanshipin_kai_ads.yaml
+-rw-r--r--@ 1 djzhang  admin  1170 Dec 11 20:51 moto_meituan_liulanhaowu_dejinbi.yaml
+-rw-r--r--@ 1 djzhang  admin  1388 Dec 10 19:21 moto_meituan_only_watch_and_return.yaml
 -rw-r--r--@ 1 djzhang  admin  1117 Oct 18 05:48 moto_meituan_specify_videos.yaml
 -rw-r--r--@ 1 djzhang  admin   315 Nov  5 08:57 moto_pinduoduo_scroll_up_in_homepage.yaml
 -rw-r--r--@ 1 djzhang  admin    90 Oct 27 19:04 moto_system_install_an_app.yaml
@@ -35,8 +36,8 @@ drwxr-xr-x@ 6 djzhang  admin   192 Dec 10 18:27 meituan
 -rw-r--r--@ 1 djzhang  admin   482 Dec  4 18:14 moto_yybao_click_ads_in_zhuangqian_page.yaml
 -rw-r--r--@ 1 djzhang  admin   634 Dec  4 18:13 moto_yybao_click_download.yaml
 -rw-r--r--@ 1 djzhang  admin   318 Dec  4 18:13 moto_yybao_click_lingjifen.yaml
--rw-r--r--@ 1 djzhang  admin   481 Dec 10 04:50 moto_yybao_click_open.yaml
--rw-r--r--@ 1 djzhang  admin   545 Dec  4 18:14 moto_yybao_daily_haoli.yaml
+-rw-r--r--@ 1 djzhang  admin   571 Dec 11 07:26 moto_yybao_click_open.yaml
+-rw-r--r--@ 1 djzhang  admin   545 Dec 11 08:01 moto_yybao_daily_haoli.yaml
 -rw-r--r--@ 1 djzhang  admin   764 Dec  4 18:15 moto_yybao_goto_browser.yaml
 -rw-r--r--@ 1 djzhang  admin   555 Dec  4 18:15 moto_yybao_goto_download.yaml
 -rw-r--r--@ 1 djzhang  admin   308 Dec  4 18:15 moto_yybao_qiandao.yaml

@@ -7,7 +7,8 @@ appId: com.sankuai.meituan
                 when:
                     visible:
                         # text: ".*提现.*" # 提现页面
-                        text: ".*我的现金.*" # 提现页面
+                        # text: ".*我的现金.*" # 提现页面
+                        text: ".*活动钱包.*" # 提现页面
                 commands:
                     - back
 

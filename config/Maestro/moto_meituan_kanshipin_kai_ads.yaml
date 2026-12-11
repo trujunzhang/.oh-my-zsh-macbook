@@ -3,13 +3,13 @@ appId: com.sankuai.meituan
 - repeat:
       times: 500
       commands:
-          - runFlow:
-                when:
-                    visible:
-                        # text: ".*提现.*" # 提现页面
-                        text: ".*我的现金.*" # 提现页面
-                commands:
-                    - back
+          # - runFlow:
+          #       when:
+          #           visible:
+          #               # text: ".*提现.*" # 提现页面
+          #               text: ".*我的现金.*" # 提现页面
+          #       commands:
+          #           - back
 
           - runFlow:
                 when:

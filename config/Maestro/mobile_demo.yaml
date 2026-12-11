@@ -1,9 +1,14 @@
-appId: com.follow.clashxxx
+appId: com.qiyi.video.lite
 ---
-- swipe:
-      direction: DOWN
-- swipe:
-      direction: UP
+# Step 1: Minimize the app. This is like the user pressing the Home button.
+# - pressKey: Home
+
+# Step 5: Return to App
+# - launchApp: 
+    # appId: "com.qiyi.video.lite"
+    # stopApp: false # Brings the app back to the foreground without restarting it
+
+
 # - tapOn:
 #       text: ".*去领取.*"
 # text: ".*[去领取|去打开|去浏览].*"
@@ -28,3 +33,8 @@ appId: com.follow.clashxxx
 #
 # - assertVisible: "看多点多赚得多"
 # - assertVisible: "看视频轻松赚元宝(0/30)"
+# - assertVisible: "上滑继续观看 "
+
+# - tapOn: "可提现、兑会员"
+# - assertVisible: "点击并浏览6秒广告"
+# - tapOn: "可提现、兑会员"

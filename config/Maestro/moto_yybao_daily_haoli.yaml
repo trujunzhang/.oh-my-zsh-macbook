@@ -5,7 +5,7 @@ appId: com.tencent.android.qqdownloader
       env:
           needScrollUp: "true"
 - repeat:
-      times: 11
+      times: 15
       commands:
           - tapOn:
                 # point: "974, 980" # 点击"去观看"按钮(v1)
