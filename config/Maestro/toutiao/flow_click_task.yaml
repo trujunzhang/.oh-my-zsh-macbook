@@ -41,16 +41,17 @@ appId: ${appId}
 # - runFlow:
 #       file: ../common/flow_kill_pipixia.yaml
 
-# - runFlow:
-#       file: ../common/flow_common_25s_and_return_app.yaml
-#       env:
-#           appId: ${appId}
-#           needReturn: "true"
-#           step: 1
+- runFlow:
+      file: ../common/flow_common_25s_and_return_app.yaml
+      env:
+          appId: ${appId}
+          step: 0
+          needReturn: "true"
+          returnStep: 2
 
 # Step 5: Return to App
-- launchApp:
-      stopApp: false # Brings the app back to the foreground without restarting it
+# - launchApp:
+#       stopApp: false # Brings the app back to the foreground without restarting it
 
 - tapOn:
       id: "button_001"

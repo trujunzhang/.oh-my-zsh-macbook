@@ -9,7 +9,8 @@ appId: com.tencent.android.qqdownloader
       commands:
           - tapOn:
                 # point: "965, 1424" # 点击"去观看"按钮(v1)
-                point: "982, 655" # 点击"去观看"按钮(v2)
+                # point: "982, 655" # 点击"去观看"按钮(v2-with-scrullUp)
+                point: "982, 1880" # 点击"去观看"按钮(v3)
           - runFlow:
                 file: ./yybao/flow_click_15s_ads.yaml
           - runFlow:

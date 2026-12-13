@@ -69,6 +69,8 @@ brew_apps_arm=(
     "lua-language-server" "lua-language-server"
     "tree-sitter-cli" "tree-sitter-cli"
 
+    "stylua" "stylua"
+
     # "starship" "starship"
     # "zellij" "zellij"
     # "fish" "fish"

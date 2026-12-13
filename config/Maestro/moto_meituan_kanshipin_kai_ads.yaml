@@ -14,11 +14,29 @@ appId: com.sankuai.meituan
           - runFlow:
                 when:
                     visible:
-                        text: ".*赚钱中心.*"
+                        text: ".*看视频开广告.*"
+                        # text: ".*赚钱中心.*"
                 commands:
                     - tapOn:
                           text: ".*看视频开广告.*"
                           optional: true
+
+          - runFlow:
+                when:
+                    notVisible:
+                        text: ".*看视频开广告.*"
+                commands:
+                    # - repeat:
+                    #       times: ${ Math.floor(Math.random() * 4 + 3)}
+
+                    - repeat:
+                          while:
+                              notVisible:
+                                  text: ".*点击并浏览.*"
+                          commands:
+                              - swipe:
+                                    direction: UP
+                                    duration: 200
 
           - tapOn:
                 # text: ".*[点击并浏览|立即购买|打开一淘|立即下载].*"
@@ -29,7 +47,7 @@ appId: com.sankuai.meituan
                 file: ./common/flow_common_25s_and_return_app.yaml
                 env:
                     appId: "com.sankuai.meituan"
-                    step: 3
+                    step: 2
                     needReturn: "true"
 
           - tapOn:
@@ -39,7 +57,8 @@ appId: com.sankuai.meituan
           - repeat:
                 while:
                     notVisible:
-                        text: ".*赚钱中心.*"
+                        text: ".*看视频开广告.*"
+                        # text: ".*赚钱中心.*"
                 commands:
                     - back
 

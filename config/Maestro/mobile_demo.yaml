@@ -4,10 +4,9 @@ appId: com.qiyi.video.lite
 # - pressKey: Home
 
 # Step 5: Return to App
-# - launchApp: 
-    # appId: "com.qiyi.video.lite"
-    # stopApp: false # Brings the app back to the foreground without restarting it
-
+# - launchApp:
+# appId: "com.qiyi.video.lite"
+# stopApp: false # Brings the app back to the foreground without restarting it
 
 # - tapOn:
 #       text: ".*去领取.*"
@@ -38,3 +37,8 @@ appId: com.qiyi.video.lite
 # - tapOn: "可提现、兑会员"
 # - assertVisible: "点击并浏览6秒广告"
 # - tapOn: "可提现、兑会员"
+
+- tapOn:
+      # id: "button_001"
+      text: ${'testuser_' + Math.floor(Math.random() * 4 + 3)}
+      optional: true

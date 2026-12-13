@@ -50,6 +50,8 @@
          ;; jetbrains
          ;; https://github.com/bbatsov/super-save
           super-save
+          ;; https://github.com/radian-software/apheleia
+          apheleia
          ))
 
 (defun djzhang/post-init-eww ()
@@ -159,4 +161,19 @@
             ;; others
             (spacemacs/set-leader-keys "zc" 'spacemacs//djzhang-tern)
             (spacemacs/set-leader-keys "zv" 'spacemacs//djzhang-shell)
-            (super-save-mode +1))))
+
+            (super-save-mode +1)
+            ;; Optional: also enable idle saving if desired
+            ;; (setq super-save-auto-save-when-idle t)
+            ;; Disable built-in #backup# auto-save files since real saves happen often
+            (setq auto-save-default nil))))
+
+
+(defun djzhang/init-apheleia ()
+    "https://github.com/radian-software/apheleia"
+    (message "djzhang [init]: apheleia!")
+    (use-package apheleia
+        :ensure t
+        :config
+        (progn
+            (apheleia-global-mode +1))))

@@ -11,10 +11,9 @@ appId: com.tencent.android.qqdownloader
       direction: DOWN
 - swipe:
       direction: DOWN
-
-- runFlow:
-      when:
-          true: ${needScrollUp== "true"}
-      commands:
-          - swipe:
-                direction: UP
+# - runFlow:
+#       when:
+#           true: ${needScrollUp== "true"}
+#       commands:
+#           - swipe:
+#                 direction: UP
