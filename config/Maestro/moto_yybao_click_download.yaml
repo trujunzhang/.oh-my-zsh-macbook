@@ -14,6 +14,12 @@ appId: com.tencent.android.qqdownloader
                 # optional: true
           - runFlow:
                 file: ./common/flow_moto_install_app.yaml
+
+          - runFlow:
+                file: ./common/flow_common_wait_10s.yaml
+                env:
+                    appId: "com.tencent.android.qqdownloader"
+
           - runFlow:
                 file: ./yybao/flow_goto_browser.yaml
           - runFlow:

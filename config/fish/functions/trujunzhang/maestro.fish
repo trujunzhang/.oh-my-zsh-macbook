@@ -71,8 +71,6 @@ function run_special_device_in_maestro_app --argument-names fileName appName dev
     maestro --device $deviceId test -e appId=$appId -e deviceType=$deviceType "$file_path"
 end
 
-alias dmaestro_all_app_scroll_up_9="run_maestro_app moto_all_apps_scroll_up all_apps"
-
 alias dmaestro_kuaiying_watch_and_return_9="run_maestro_app moto_kuaiying_only_watch_and_return kuaiying"
 
 alias dmaestro_toutiao_base_任务_赚钱页面_9="run_special_device_in_maestro_app moto_toutiao_tasks_in_the_zhuangqian_page toutiao_base @moto"
@@ -108,11 +106,11 @@ alias dmaestro_kuaishou_base_去参与_pos_42="run_maestro_app moto_kuaishou_app
 
 alias dmaestro_google_chrome_close_tabs_9="run_special_device_in_maestro_app moto_google_browser_close_other_tabs google_chrome @moto"
 
-alias dmaestro_moto_aiqiyi_watch_and_return_9="run_special_device_in_maestro_app    moto_aiqiyi_only_watch_and_return aiqiyi @moto"
-alias dmaestro_moto_aiqiyi_watch_and_return_自动_8="run_special_device_in_maestro_app   moto_aiqiyi_auto_watch_and_return aiqiyi @moto"
+alias dmaestro_moto_aiqiyi_watch_and_return_9="run_special_device_in_maestro_app moto_aiqiyi_only_watch_and_return aiqiyi @moto"
+alias dmaestro_moto_aiqiyi_watch_and_return_自动_8="run_special_device_in_maestro_app moto_aiqiyi_auto_watch_and_return aiqiyi @moto"
 
-alias dmaestro_vivo_aiqiyi_watch_and_return_9="run_special_device_in_maestro_app  moto_aiqiyi_only_watch_and_return aiqiyi @vivo"
-alias dmaestro_vivo_aiqiyi_watch_and_return_自动_8="run_special_device_in_maestro_app   moto_aiqiyi_auto_watch_and_return aiqiyi @vivo"
+alias dmaestro_vivo_aiqiyi_watch_and_return_9="run_special_device_in_maestro_app moto_aiqiyi_only_watch_and_return aiqiyi @vivo"
+alias dmaestro_vivo_aiqiyi_watch_and_return_自动_8="run_special_device_in_maestro_app moto_aiqiyi_auto_watch_and_return aiqiyi @vivo"
 
 alias dmaestro_moto_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap @moto"
 alias dmaestro_vivo_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap @vivo"
@@ -138,3 +136,5 @@ alias dmaestro_meituan_去完成_pos_11="run_special_device_in_maestro_app moto_
 alias dmaestro_meituan_浏览好物得金币_7="run_special_device_in_maestro_app moto_meituan_liulanhaowu_dejinbi meituan @moto"
 alias dmaestro_meituan_看视频开广告_8="run_special_device_in_maestro_app moto_meituan_kanshipin_kai_ads meituan @moto"
 alias dmaestro_meituan_点击合作任务_9="run_special_device_in_maestro_app moto_meituan_click_tasks_in_the_grid meituan @moto"
+
+alias dmaestro_moto_all_app_scroll_up_9="run_special_device_in_maestro_app moto_all_apps_scroll_up all_apps @moto"

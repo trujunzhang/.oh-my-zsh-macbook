@@ -3,39 +3,33 @@ appId: com.qiyi.video.lite
 - repeat:
       times: 1000
       commands:
+          - evalScript: ${output.couldClickAds = "false" }
+
           - runFlow:
                 when:
-                    notVisible:
+                    visible:
                         text: ".*上滑继续观看.*"
+                commands:
+                    - evalScript: ${output.couldClickAds = "true" }
+
+          - runFlow:
+                when:
+                    true: ${output.couldClickAds == "false"}
                 commands:
                     - swipe:
                           direction: UP
-                          duration: 100
-
-          # - runFlow:
-          #       when:
-          #           visible:
-          #               text: ".*上滑继续观看.*"
-          #       commands:
-          #           - runFlow:
-          #                 when:
-          #                     visible:
-          #                         text: ".*已领取.*"
-          #                 commands:
-          #                     - swipe:
-          #                           direction: UP
-          #                           duration: 100
+                          duration: 200
 
           - runFlow:
                 when:
-                    notVisible:
-                        text: ".*已领取.*"
-                    visible:
-                        text: ".*上滑继续观看.*"
+                    true: ${output.couldClickAds == "true"}
                 commands:
                     - runFlow:
                           file: ./aiqiyi/flow_watch_ads.yaml
 
-                    - swipe:
-                          direction: UP
-                          duration: 100
+                    - repeat:
+                          times: 4
+                          commands:
+                              - swipe:
+                                    direction: UP
+                                    duration: 100

@@ -744,8 +744,8 @@ alias dapp_fish_reload="exec fish"
 
 alias dmac_install_homebrew_official='/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'
 
-alias dmac_first_unzip='unzip -o "/Volumes/MacGame/MacCache/apps/Applications/*.zip" -d /Applications'
-alias dmac_second_unzip='unzip -o "/Volumes/MacGame/MacCache/apps/v2ray/*.zip" -d /Applications'
+# alias dmac_first_unzip='unzip -o "/Volumes/MacGame/MacCache/apps/Applications/*.zip" -d /Applications'
+# alias dmac_second_unzip='unzip -o "/Volumes/MacGame/MacCache/apps/v2ray/*.zip" -d /Applications'
 
 alias dmac_macbook_pro_disable_sleeping_mode="sudo pmset disablesleep 1"
 

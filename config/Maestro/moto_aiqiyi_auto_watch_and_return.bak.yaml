@@ -1,0 +1,28 @@
+appId: com.qiyi.video.lite
+---
+- repeat:
+      times: 1000
+      commands:
+          - evalScript: ${output.timestamp = "false" }
+          - runFlow:
+                when:
+                    notVisible:
+                        text: ".*上滑继续观看.*"
+                commands:
+                    - swipe:
+                          direction: UP
+                          duration: 100
+
+          - runFlow:
+                when:
+                    notVisible:
+                        text: ".*已领取.*"
+                    visible:
+                        text: ".*上滑继续观看.*"
+                commands:
+                    - runFlow:
+                          file: ./aiqiyi/flow_watch_ads.yaml
+
+                    - swipe:
+                          direction: UP
+                          duration: 100
