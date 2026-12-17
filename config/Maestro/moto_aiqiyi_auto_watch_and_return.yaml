@@ -27,9 +27,18 @@ appId: com.qiyi.video.lite
                     - runFlow:
                           file: ./aiqiyi/flow_watch_ads.yaml
 
-                    - repeat:
-                          times: 4
-                          commands:
-                              - swipe:
-                                    direction: UP
-                                    duration: 100
+                    - swipe:
+                          direction: UP
+                          duration: 100
+
+                    - swipe:
+                          direction: UP
+                          duration: 100
+
+                    - swipe:
+                          direction: UP
+                          duration: 100
+
+                    - swipe:
+                          direction: UP
+                          duration: 100

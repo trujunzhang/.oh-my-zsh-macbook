@@ -1,0 +1,31 @@
+appId: com.sankuai.meituan
+---
+- repeat:
+      times: 12
+      commands:
+          - tapOn:
+                text: ".*点击立即得金币.*"
+                optional: true
+
+          - runFlow:
+                file: ./common/flow_common_25s_and_return_app.yaml
+                env:
+                    appId: "com.sankuai.meituan"
+                    step: 1
+                    needReturn: "true"
+
+          - tapOn:
+                id: "button_001"
+                optional: true
+
+          - repeat:
+                while:
+                    notVisible:
+                        text: ".*点击立即得金币.*"
+                        # text: ".*赚钱中心.*"
+                commands:
+                    - back
+
+                    - tapOn:
+                          text: ".*残忍离开.*"
+                          optional: true
