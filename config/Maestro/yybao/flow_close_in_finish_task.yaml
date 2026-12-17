@@ -1,6 +1,0 @@
-appId: com.tencent.android.qqdownloader
----
-- runFlow:
-      file: ./flow_click_15s_ads.yaml
-      env:
-          needWait: "false"

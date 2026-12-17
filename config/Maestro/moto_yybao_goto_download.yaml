@@ -15,6 +15,6 @@ appId: com.tencent.android.qqdownloader
           - runFlow:
                 file: ./yybao/flow_goto_browser.yaml
           - runFlow:
-                file: ./yybao/flow_click_lingjifen.yaml
+                file: ./yybao/flow_click_linjifen.yaml
                 env:
                     isInDownloadTask: "false"

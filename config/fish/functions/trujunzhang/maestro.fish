@@ -133,6 +133,7 @@ alias dmaestro_moto_yybao_看视频赚积分_9="run_special_device_in_maestro_ap
 
 # meituan homepage
 alias dmaestro_meituan_去完成_pos_11="run_special_device_in_maestro_app moto_meituan_only_watch_and_return meituan @moto"
+alias dmaestro_meituan_浏览精选内容_4="run_special_device_in_maestro_app moto_meituan_browse_jingxuan_content meituan @moto"
 alias dmaestro_meituan_逛精选好物_5="run_special_device_in_maestro_app moto_meituan_guan_jingxuan meituan @moto"
 alias dmaestro_meituan_点击立即得金币_6="run_special_device_in_maestro_app moto_meituan_click_dejinbi meituan @moto"
 alias dmaestro_meituan_浏览好物得金币_7="run_special_device_in_maestro_app moto_meituan_liulanhaowu_dejinbi meituan @moto"

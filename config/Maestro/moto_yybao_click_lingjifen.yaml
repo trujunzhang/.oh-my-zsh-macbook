@@ -8,6 +8,6 @@ appId: com.tencent.android.qqdownloader
       times: 5
       commands:
           - runFlow:
-                file: ./yybao/flow_click_lingjifen.yaml
+                file: ./yybao/flow_click_linjifen.yaml
                 env:
                     isInDownloadTask: "false"

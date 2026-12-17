@@ -13,4 +13,4 @@ appId: com.tencent.android.qqdownloader
           - runFlow:
                 file: ./yybao/flow_click_15s_ads.yaml
           - runFlow:
-                file: ./yybao/flow_close_in_finish_task.yaml
+                file: ./yybao/flow_click_15s_ads.yaml

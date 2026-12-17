@@ -1,7 +1,0 @@
-appId: com.tencent.android.qqdownloaderxxx
----
-- repeat:
-      times: 500
-      commands:
-          - runFlow:
-                file: ./yybao/flow_click_15s_ads.yaml
