@@ -5,7 +5,7 @@ appId: com.tencent.android.qqdownloader
       env:
           needScrollUp: "false"
 - repeat:
-      times: 10
+      times: 11
       commands:
           - runFlow:
                 file: ./yybao/flow_goto_tixian_page.yaml

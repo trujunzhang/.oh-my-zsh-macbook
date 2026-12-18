@@ -5,7 +5,7 @@ appId: com.tencent.android.qqdownloader
       env:
           needScrollUp: "true"
 - repeat:
-      times: 10
+      times: 11
       commands:
           - tapOn:
                 point: ${output.pos_quguankan}
