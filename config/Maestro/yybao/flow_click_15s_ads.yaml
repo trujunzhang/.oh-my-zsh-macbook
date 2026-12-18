@@ -27,14 +27,18 @@ appId: com.tencent.android.qqdownloader
           needReturn: "true"
           returnStep: 2
 
-- back
+- runFlow:
+      when:
+          notVisible:
+              text: ".*我的.*"
+      commands:
+          - back
 
 - tapOn:
       point: "1020, 245" # 点击"x" close按钮
 
 - runFlow:
       when:
-          visible:
           notVisible:
               text: ".*我的.*"
       commands:

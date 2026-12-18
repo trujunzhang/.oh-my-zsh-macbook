@@ -1,0 +1,13 @@
+appId: ${appId}
+---
+- repeat:
+      times: 1
+
+      commands:
+          - tapOn:
+                id: "button_001"
+                optional: true
+                delay: 200
+                repeat: 200
+                retryTapIfNoChange: true
+                waitToSettleTimeoutMs: 38000

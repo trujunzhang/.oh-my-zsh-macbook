@@ -88,3 +88,5 @@
   (setq super-save-auto-save-when-idle t))
 
 (setq confirm-kill-emacs nil)
+
+(setq display-line-numbers-type nil)

@@ -1,5 +1,4 @@
 appId: com.tencent.android.qqdownloader
 ---
-
 - runFlow:
-      file: ../common/flow_common_wait_15s.yaml
+      file: ../common/flow_common_wait_10s.yaml

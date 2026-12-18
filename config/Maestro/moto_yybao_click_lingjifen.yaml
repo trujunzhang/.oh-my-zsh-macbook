@@ -1,4 +1,5 @@
 appId: com.tencent.android.qqdownloader
+# version: 2.0
 ---
 - runFlow:
       file: ./yybao/flow_ready.yaml
@@ -8,6 +9,12 @@ appId: com.tencent.android.qqdownloader
       times: 5
       commands:
           - runFlow:
-                file: ./yybao/flow_click_linjifen.yaml
+                file: ./yybao/flow_tap_linjifen_button.yaml
                 env:
                     isInDownloadTask: "false"
+
+          - runFlow:
+                file: ./yybao/flow_show_linjifen_dialog.yaml
+
+          - runFlow:
+                file: ./yybao/flow_click_15s_ads.yaml
