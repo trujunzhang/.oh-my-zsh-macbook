@@ -255,5 +255,11 @@ apk_apps=(
 
 for ((i = 0; i < ${#apk_apps[@]}; i = i + 1)); do
     package_name="${apk_apps[$i + 0]}"
-    adb uninstall "${package_name}"
+
+    # set deviceIds @moto ZY32M7GPDD \
+    #   @vivo 000003764c24664e
+
+    device_moto="ZY32M7GPDD"
+    device_vivo="000003764c24664e"
+    adb -s "$device_moto" uninstall "${package_name}"
 done

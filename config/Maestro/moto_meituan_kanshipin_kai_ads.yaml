@@ -1,34 +1,34 @@
 appId: com.sankuai.meituan
 ---
+# version: 2.0
+
+- runFlow:
+      when:
+          notVisible:
+              text: ".*看视频开广告.*"
+          # visible:
+          #     # text: ".*提现.*" # 提现页面
+          #     text: ".*我的现金.*" # 提现页面
+      commands:
+          - back
+
+- runFlow:
+      when:
+          visible:
+              text: ".*看视频开广告.*"
+      commands:
+          - tapOn:
+                text: ".*看视频开广告.*"
+                optional: true
+
 - repeat:
       times: 500
       commands:
-          # - runFlow:
-          #       when:
-          #           visible:
-          #               # text: ".*提现.*" # 提现页面
-          #               text: ".*我的现金.*" # 提现页面
-          #       commands:
-          #           - back
-
-          - runFlow:
-                when:
-                    visible:
-                        text: ".*看视频开广告.*"
-                        # text: ".*赚钱中心.*"
-                commands:
-                    - tapOn:
-                          text: ".*看视频开广告.*"
-                          optional: true
-
           - runFlow:
                 when:
                     notVisible:
                         text: ".*看视频开广告.*"
                 commands:
-                    # - repeat:
-                    #       times: ${ Math.floor(Math.random() * 4 + 3)}
-
                     - repeat:
                           while:
                               notVisible:
@@ -43,8 +43,6 @@ appId: com.sankuai.meituan
                 optional: true
 
           - tapOn:
-                # text: ".*[点击并浏览|立即购买|打开一淘|立即下载].*"
-                # text: ".*[点击并浏览|立即购买|打开一淘].*"
                 text: ".*点击并浏览.*"
                 optional: true
 
@@ -62,7 +60,8 @@ appId: com.sankuai.meituan
           - repeat:
                 while:
                     notVisible:
-                        text: ".*看视频开广告.*"
+                        text: ".*重新播放.*"
+                        # text: ".*看视频开广告.*"
                         # text: ".*赚钱中心.*"
                 commands:
                     - back
