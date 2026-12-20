@@ -1,6 +1,10 @@
 appId: com.sankuai.meituan
 ---
 - tapOn:
+      text: ".*查看详情.*"
+      optional: true
+
+- tapOn:
       text: ".*[下载应用|了解更多].*"
       optional: true
 

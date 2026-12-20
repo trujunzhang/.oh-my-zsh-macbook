@@ -38,9 +38,8 @@ appId: com.sankuai.meituan
                                     direction: UP
                                     duration: 200
 
-          - tapOn:
-                id: "button_001"
-                optional: true
+          - runFlow:
+                file: ./common/flow_common_wait_5s.yaml
 
           - tapOn:
                 text: ".*点击并浏览.*"
@@ -50,17 +49,14 @@ appId: com.sankuai.meituan
                 file: ./common/flow_common_25s_and_return_app.yaml
                 env:
                     appId: "com.sankuai.meituan"
-                    step: 2
+                    step: 1
                     needReturn: "true"
 
-          - tapOn:
-                id: "button_001"
-                optional: true
-
-          - repeat:
-                while:
+          - runFlow:
+                when:
                     notVisible:
-                        text: ".*重新播放.*"
+                        # text: ".*重新播放.*"
+                        text: ".*立即点击.*"
                         # text: ".*看视频开广告.*"
                         # text: ".*赚钱中心.*"
                 commands:
