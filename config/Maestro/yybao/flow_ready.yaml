@@ -1,16 +1,16 @@
 appId: com.tencent.android.qqdownloader
 ---
-# - evalScript: ${output.globalScrollUp = "true"}
-- evalScript: ${output.globalScrollUp = "false"}
+- evalScript: ${output.globalScrollUp = "true"}
+# - evalScript: ${output.globalScrollUp = "false"}
 
 - evalScript: ${output.x_pos = 982}
 
-- evalScript: ${output.y_base = 975} # 点击"去观看"按钮(v1-without-xiazai-0-rows)
+# - evalScript: ${output.y_base = 975} # 点击"去观看"按钮(v1-without-xiazai-0-rows)
 # - evalScript: ${output.y_base = 1252} # 点击"去观看"按钮(v2-with-xiazai-1_rows)
 # - evalScript: ${output.y_base = 1440} # 点击"去观看"按钮(v2-with-xiazai-2_rows)
 
 # - evalScript: ${output.y_base = 352} # 点击"去观看"按钮(v4-with-scrollUp)
-# - evalScript: ${output.y_base = 215} # 点击"去观看"按钮(v5-with-scrollUp)
+- evalScript: ${output.y_base = 215} # 点击"去观看"按钮(v5-with-scrollUp)(used)
 
 - evalScript: ${output.pos_haoli = output.x_pos + "," + (output.y_base)}
 - evalScript: ${output.pos_quguankan = output.x_pos + "," + (output.y_base + 430)}

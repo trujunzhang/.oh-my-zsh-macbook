@@ -1,0 +1,30 @@
+appId: com.ucmobile.lite
+---
+- runFlow:
+      file: ../common/flow_common_wait_10s.yaml
+
+- tapOn:
+      point: "540, 2050" # 点击"点击打开"按钮
+
+- tapOn:
+      point: "540, 1600" # 点击"立即打开"按钮
+
+- tapOn:
+      point: "540, 1725" # 点击"立即打开"按钮
+
+- runFlow:
+      file: ../common/flow_common_25s_and_return_app.yaml
+      env:
+          appId: "com.ucmobile.lite"
+          step: 2
+          needReturn: "true"
+          returnStep: 2
+
+- runFlow:
+      file: ../common/flow_common_wait_10s.yaml
+
+- tapOn:
+      point: "995, 226" # 点击"x"按钮
+
+- runFlow:
+      file: ../common/flow_common_wait_5s.yaml

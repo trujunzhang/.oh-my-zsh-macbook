@@ -1,0 +1,20 @@
+appId: com.ucmobile.lite
+---
+# version: 2.0
+- repeat:
+      times: 200
+      commands:
+          - runFlow:
+                when:
+                    visible:
+                        text: ".*福利中心.*"
+                commands:
+                    - tapOn:
+                          # point: "540, 2030" # 点击"去观看"按钮
+                          text: ".*去完成.*"
+
+          - runFlow:
+                file: ./uc_browser/flow_click_kan_shipin_zhuan_yuanbao.yaml
+
+          - tapOn:
+                point: "900, 813" # 点击"x"按钮,在""恭喜获得xxx元宝" 对话框

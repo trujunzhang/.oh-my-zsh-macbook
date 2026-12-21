@@ -1,4 +1,4 @@
-total 352
+total 368
 drwxr-xr-x@  3 djzhang  admin    96 Dec 10 21:47 aiqiyi
 drwxr-xr-x@  4 djzhang  admin   128 Nov 28 06:28 baidumap
 drwxr-xr-x@  8 djzhang  admin   256 Dec 18 08:40 common
@@ -6,8 +6,8 @@ drwxr-xr-x   3 djzhang  admin    96 Oct 20 18:18 google_chrome
 drwxr-xr-x@  4 djzhang  admin   128 Nov 28 10:11 kuaishou
 drwxr-xr-x@  3 djzhang  admin    96 Oct 20 12:36 kuaiying
 -rw-r--r--@  1 djzhang  admin   217 Oct 14 19:49 lenovo_kaushou.yaml
--rw-r--r--@  1 djzhang  admin     0 Dec 18 11:22 local_files.yaml
-drwxr-xr-x@  6 djzhang  admin   192 Dec 11 20:51 meituan
+-rw-r--r--@  1 djzhang  admin     0 Dec 21 19:17 local_files.yaml
+drwxr-xr-x@  6 djzhang  admin   192 Dec 20 10:10 meituan
 -rw-r--r--@  1 djzhang  admin  1222 Dec 12 10:26 mobile_demo.yaml
 -rw-r--r--@  1 djzhang  admin   829 Dec 16 20:25 moto_aiqiyi_auto_watch_and_return.bak.yaml
 -rw-r--r--@  1 djzhang  admin  1258 Dec 16 21:08 moto_aiqiyi_auto_watch_and_return.yaml
@@ -27,8 +27,9 @@ drwxr-xr-x@  6 djzhang  admin   192 Dec 11 20:51 meituan
 -rw-r--r--@  1 djzhang  admin   223 Oct 17 11:52 moto_meituan_click_videos.yaml
 -rw-r--r--@  1 djzhang  admin  1363 Dec 17 10:04 moto_meituan_guan_jingxuan.yaml
 -rw-r--r--@  1 djzhang  admin   152 Nov  2 08:49 moto_meituan_home_ads.yaml
--rw-r--r--   1 djzhang  admin  1166 Dec 17 19:12 moto_meituan_kan_ads_zhuan_jinbi.yaml
--rw-r--r--@  1 djzhang  admin  2281 Dec 13 18:59 moto_meituan_kanshipin_kai_ads.yaml
+-rw-r--r--@  1 djzhang  admin  1158 Dec 20 18:17 moto_meituan_kan_ads_zhuan_jinbi.yaml
+-rw-r--r--   1 djzhang  admin  2281 Dec 19 13:14 moto_meituan_kanshipin_kai_ads.bak.yaml
+-rw-r--r--@  1 djzhang  admin  1978 Dec 21 17:56 moto_meituan_kanshipin_kai_ads.yaml
 -rw-r--r--@  1 djzhang  admin  1170 Dec 13 19:28 moto_meituan_liulanhaowu_dejinbi.yaml
 -rw-r--r--@  1 djzhang  admin  1388 Dec 10 19:21 moto_meituan_only_watch_and_return.yaml
 -rw-r--r--@  1 djzhang  admin   315 Nov  5 08:57 moto_pinduoduo_scroll_up_in_homepage.yaml
@@ -37,19 +38,20 @@ drwxr-xr-x@  6 djzhang  admin   192 Dec 11 20:51 meituan
 -rw-r--r--@  1 djzhang  admin   459 Nov 24 08:51 moto_toutiaolite_tasks_in_the_zhuangqian_page.yaml
 -rw-r--r--@  1 djzhang  admin   243 Nov 12 18:32 moto_uc_browser_lite_click_ads.yaml
 -rw-r--r--@  1 djzhang  admin   450 Nov  4 19:27 moto_uc_browser_lite_only_watch_and_return.yaml
--rw-r--r--   1 djzhang  admin   404 Dec 18 10:12 moto_yybao_click_ads_in_tixian_page.yaml
--rw-r--r--   1 djzhang  admin   392 Dec 18 10:12 moto_yybao_click_ads_in_zhuangqian_page.yaml
+-rw-r--r--@  1 djzhang  admin   489 Dec 21 10:09 moto_yybao_click_ads_in_tixian_page.yaml
+-rw-r--r--@  1 djzhang  admin   476 Dec 21 10:09 moto_yybao_click_ads_in_zhuangqian_page.yaml
 -rw-r--r--@  1 djzhang  admin   796 Dec 17 18:16 moto_yybao_click_download.yaml
 -rw-r--r--   1 djzhang  admin   496 Dec 18 08:38 moto_yybao_click_lingjifen.yaml
--rw-r--r--@  1 djzhang  admin   570 Dec 17 18:16 moto_yybao_click_open.yaml
+-rw-r--r--@  1 djzhang  admin   735 Dec 21 08:38 moto_yybao_click_open.yaml
 -rw-r--r--@  1 djzhang  admin   457 Dec 17 18:16 moto_yybao_daily_haoli.yaml
 -rw-r--r--@  1 djzhang  admin   641 Dec 18 08:51 moto_yybao_goto_browser.yaml
 -rw-r--r--@  1 djzhang  admin   554 Dec 17 18:16 moto_yybao_goto_download.yaml
 -rw-r--r--@  1 djzhang  admin   301 Dec 17 18:15 moto_yybao_qiandao.yaml
 -rw-r--r--@  1 djzhang  admin   190 Oct 12 14:44 setupUser.js
 drwxr-xr-x   3 djzhang  admin    96 Dec 12 09:27 toutiao
-drwxr-xr-x@  4 djzhang  admin   128 Nov 30 21:35 uc_browser
--rwxr-xr-x@  1 djzhang  admin  4292 Dec  8 07:20 uninstall_apk.sh
+drwxr-xr-x@  6 djzhang  admin   192 Dec 21 19:14 uc_browser
+-rwxr-xr-x   1 djzhang  admin  4446 Dec 19 12:12 uninstall_apk.sh
 -rw-r--r--@  1 djzhang  admin   681 Nov 29 10:08 vivo_kuaishoulite_watch_ads.yaml
--rw-r--r--@  1 djzhang  admin  2730 Nov 30 21:31 vivo_uc_browser_lite_browse_and_click_any_ads.yaml
-drwxr-xr-x@ 10 djzhang  admin   320 Dec 18 10:21 yybao
+-rw-r--r--@  1 djzhang  admin   170 Dec 21 19:17 vivo_uc_browser_lite_browse_and_click_any_ads.yaml
+-rw-r--r--@  1 djzhang  admin   184 Dec 21 19:17 vivo_uc_browser_lite_kanshipin_zhuan_yuanbao.yaml
+drwxr-xr-x@ 10 djzhang  admin   320 Dec 21 16:52 yybao

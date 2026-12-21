@@ -53,6 +53,9 @@ appId: com.sankuai.meituan
                     needReturn: "true"
 
           - runFlow:
+                file: ./common/flow_common_wait_5s.yaml
+
+          - runFlow:
                 when:
                     notVisible:
                         # text: ".*重新播放.*"
