@@ -14,18 +14,14 @@ appId: com.sankuai.meituan
                           optional: true
 
           - runFlow:
+                file: ./common/flow_common_25s_and_return_app.yaml
+                env:
+                    appId: "com.sankuai.meituan"
+                    step: 1
+                    needReturn: "true"
+
+          - runFlow:
                 file: ./common/flow_common_wait_5s.yaml
-
-          # - runFlow:
-          #       file: ./common/flow_common_25s_and_return_app.yaml
-          #       env:
-          #           appId: "com.sankuai.meituan"
-          #           step: 1
-          #           needReturn: "true"
-
-          # - tapOn:
-          #       id: "button_001"
-          #       optional: true
 
           - repeat:
                 while:
@@ -35,9 +31,9 @@ appId: com.sankuai.meituan
                 commands:
                     - back
 
-                    # - tapOn:
-                    #       text: ".*残忍离开.*"
-                    #       optional: true
+                    - tapOn:
+                          text: ".*残忍离开.*"
+                          optional: true
 
           - tapOn:
                 text: ".*立即领奖.*"

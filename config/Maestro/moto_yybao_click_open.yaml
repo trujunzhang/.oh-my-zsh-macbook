@@ -13,7 +13,14 @@ appId: com.tencent.android.qqdownloader
                 # text: "打开"
           - runFlow:
                 file: ./yybao/flow_goto_browser.yaml
+
           - runFlow:
-                file: ./yybao/flow_click_linjifen.yaml
+                file: ./yybao/flow_tap_linjifen_button.yaml
                 env:
                     isInDownloadTask: "true"
+
+          - runFlow:
+                file: ./yybao/flow_show_linjifen_dialog.yaml
+
+          - runFlow:
+                file: ./yybao/flow_click_15s_ads.yaml

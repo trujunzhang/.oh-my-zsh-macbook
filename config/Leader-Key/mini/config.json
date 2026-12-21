@@ -1,514 +1,545 @@
 {
-  "actions" : [
+  "actions": [
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "i",
-          "type" : "application",
-          "value" : "/System/Applications/Music.app"
+          "key": "i",
+          "type": "application",
+          "value": "/System/Applications/Music.app"
         },
         {
-          "key" : "m",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Maestro Studio.app"
+          "key": "m",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Maestro Studio.app"
         },
         {
-          "key" : "n",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Notion.app"
+          "key": "n",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Notion.app"
         },
         {
-          "key" : "w",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacApps/current/Whisky-v2.3.5.app"
+          "key": "w",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacApps/current/Whisky-v2.3.5.app"
         },
         {
-          "key" : "a",
-          "type" : "application",
-          "value" : "/System/Applications/Utilities/Activity Monitor.app"
+          "key": "a",
+          "type": "application",
+          "value": "/System/Applications/Utilities/Activity Monitor.app"
         },
         {
-          "key" : "c",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacApps/current/CrossOver-26.2.app"
+          "key": "c",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacApps/current/CrossOver-26.2.app"
         },
         {
-          "key" : "p",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/PlayCover.app"
+          "key": "p",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/PlayCover.app"
         },
         {
-          "key" : "e",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacApps/GameController/Enjoyable.app"
+          "key": "e",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacApps/GameController/Enjoyable.app"
         },
         {
-          "key" : "j",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacApps/GameController/Enjoyable.app"
+          "key": "j",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacApps/GameController/Enjoyable.app"
         },
         {
-          "key" : "g",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Android Studio.app"
+          "key": "g",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Android Studio.app"
         },
         {
-          "key" : "r",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Raycast.app"
+          "key": "r",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Raycast.app"
         },
         {
-          "key" : "t",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Transmit.app"
+          "key": "t",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacCache/APPS_mini/Applications/Transmit.app"
         },
         {
-          "key" : "s",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Sublime Text.app"
+          "key": "s",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacCache/APPS_mini/Applications/Sublime Text.app"
         },
         {
-          "key" : "o",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/okular.app"
+          "key": "o",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/okular.app"
         },
         {
-          "key" : "d",
-          "type" : "application",
-          "value" : "/Applications/Parallels Desktop.app"
+          "key": "d",
+          "type": "application",
+          "value": "/Applications/Parallels Desktop.app"
         },
         {
-          "key" : "y",
-          "type" : "application",
-          "value" : "/Applications/YYBMacApp.app"
+          "key": "y",
+          "type": "application",
+          "value": "/Applications/YYBMacApp.app"
         },
         {
-          "key" : "k",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Karabiner-Elements.app"
+          "key": "k",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Karabiner-Elements.app"
         },
         {
-          "key" : "v",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Karabiner-EventViewer.app"
+          "key": "v",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Karabiner-EventViewer.app"
         }
       ],
-      "key" : "a",
-      "label" : "Applications",
-      "type" : "group"
+      "key": "a",
+      "label": "Applications",
+      "type": "group"
     },
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "e",
-          "type" : "url",
-          "value" : "raycast://extensions/raycast/emoji-symbols/search-emoji-symbols"
+          "key": "e",
+          "type": "url",
+          "value": "raycast://extensions/raycast/emoji-symbols/search-emoji-symbols"
         },
         {
-          "key" : "p",
-          "type" : "url",
-          "value" : "raycast://confetti"
+          "key": "p",
+          "type": "url",
+          "value": "raycast://confetti"
         },
         {
-          "key" : "c",
-          "type" : "url",
-          "value" : "raycast://extensions/raycast/system/open-camera"
+          "key": "c",
+          "type": "url",
+          "value": "raycast://extensions/raycast/system/open-camera"
         }
       ],
-      "key" : "r",
-      "type" : "group"
+      "key": "r",
+      "type": "group"
     },
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "1",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Vivaldi.app"
+          "key": "1",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Vivaldi.app"
         },
         {
-          "key" : "2",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Opera.app"
+          "key": "2",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Opera.app"
         },
         {
-          "key" : "3",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Firefox.app"
+          "key": "3",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Firefox.app"
         },
         {
-          "key" : "4",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Brave Browser.app"
+          "key": "4",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Brave Browser.app"
         },
         {
-          "key" : "5",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Microsoft Edge.app"
+          "key": "5",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Microsoft Edge.app"
         },
         {
-          "key" : "6",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Brave Browser Beta.app"
+          "key": "6",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Brave Browser Beta.app"
         },
         {
-          "key" : "7",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Brave Browser Nightly.app"
+          "key": "7",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Brave Browser Nightly.app"
         },
         {
-          "key" : "v",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Vivaldi Snapshot.app"
+          "key": "v",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Vivaldi Snapshot.app"
+        },
+        {
+          "key": "a",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Opera Air.app"
+        },
+        {
+          "key": "g",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Opera GX.app"
+        },
+        {
+          "key": "d",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Opera Developer.app"
+        },
+        {
+          "key": "n",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Opera Neon.app"
         }
       ],
-      "key" : "b",
-      "label" : "Browser",
-      "type" : "group"
+      "key": "b",
+      "label": "Browser",
+      "type": "group"
     },
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "d",
-          "type" : "folder",
-          "value" : "/Volumes/MacUser/djzhang/Downloads"
+          "key": "d",
+          "type": "folder",
+          "value": "/Volumes/MacUser/djzhang/Downloads"
         },
         {
-          "key" : "z",
-          "type" : "folder",
-          "value" : "/Volumes/MacUser/djzhang/Documents/Organizations/TRUJUNZHANG/_oh-my-zsh-macbook"
+          "key": "z",
+          "type": "folder",
+          "value": "/Volumes/MacUser/djzhang/Documents/Organizations/TRUJUNZHANG/_oh-my-zsh-macbook"
         },
         {
-          "key" : "g",
-          "type" : "folder",
-          "value" : "/Volumes/MacGame/AppGames"
+          "key": "g",
+          "type": "folder",
+          "value": "/Volumes/MacGame/AppGames"
         },
         {
-          "key" : "a",
-          "type" : "folder",
-          "value" : "/Applications"
+          "key": "a",
+          "type": "folder",
+          "value": "/Applications"
         },
         {
-          "key" : "x",
-          "type" : "folder",
-          "value" : "/Volumes/MacUser/djzhang/Library/Developer"
+          "key": "x",
+          "type": "folder",
+          "value": "/Volumes/MacUser/djzhang/Library/Developer"
         },
         {
-          "key" : "s",
-          "type" : "folder",
-          "value" : "/Volumes/MacUser/djzhang/Library/Application Support"
+          "key": "s",
+          "type": "folder",
+          "value": "/Volumes/MacUser/djzhang/Library/Application Support"
         },
         {
-          "key" : "o",
-          "type" : "folder",
-          "value" : "/Volumes/MacGame/openProjects"
+          "key": "o",
+          "type": "folder",
+          "value": "/Volumes/MacGame/openProjects"
         },
         {
-          "key" : "j",
-          "type" : "folder",
-          "value" : "/Volumes/MacGame/MacCache/jenkins/workspace/new-ieatta-three-apps"
+          "key": "j",
+          "type": "folder",
+          "value": "/Volumes/MacGame/MacCache/jenkins/workspace/new-ieatta-three-apps"
         },
         {
-          "key" : "i",
-          "type" : "folder",
-          "value" : "/Volumes/MacUser/djzhang/Documents/Organizations/__CODING/WORKING/new-ieatta-three-apps"
+          "key": "i",
+          "type": "folder",
+          "value": "/Volumes/MacUser/djzhang/Documents/Organizations/__CODING/WORKING/new-ieatta-three-apps"
         },
         {
-          "key" : "r",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Path Finder.app"
+          "key": "r",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Path Finder.app"
         },
         {
-          "key" : "b",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Bloom.app"
+          "key": "b",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Bloom.app"
         },
         {
-          "key" : "f",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Firefox.app"
+          "key": "f",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Firefox.app"
         },
         {
-          "key" : "c",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Google Chrome.app"
+          "key": "c",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Google Chrome.app"
         },
         {
-          "key" : "t",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Desktop"
+          "key": "t",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Desktop"
         },
         {
-          "key" : "e",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/emacs-plus-31.1-arm64-15/Emacs.app"
+          "key": "e",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/emacs-plus-31.1-arm64-15/Emacs.app"
         }
       ],
-      "key" : "f",
-      "label" : "Folder",
-      "type" : "group"
+      "key": "f",
+      "label": "Folder",
+      "type": "group"
     },
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "k",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Kodi.app"
+          "key": "k",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacCache/APPS_mini/Applications/Kodi.app"
         },
         {
-          "key" : "i",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Infuse.app"
+          "key": "i",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacCache/APPS_mini/Applications/Infuse.app"
         },
         {
-          "key" : "v",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/VLC.app"
+          "key": "v",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacCache/APPS_mini/Applications/VLC.app"
         },
         {
-          "key" : "e",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Elmedia Player.app"
+          "key": "e",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacCache/APPS_mini/Applications/Elmedia Player.app"
         },
         {
-          "key" : "t",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Total Video Player.app"
+          "key": "t",
+          "type": "application",
+          "value": "/Volumes/MacGame/MacCache/APPS_mini/Applications/Total Video Player.app"
         },
         {
-          "key" : "s",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/SMPlayer.app"
+          "key": "s",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/SMPlayer.app"
         }
       ],
-      "key" : "m",
-      "label" : "Media",
-      "type" : "group"
+      "key": "m",
+      "label": "Media",
+      "type": "group"
     },
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "m",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/MetroExodus.app"
+          "key": "m",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/MetroExodus.app"
         },
         {
-          "key" : "v",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/Resident Evil Village.app"
+          "key": "v",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/Resident Evil Village.app"
         },
         {
-          "key" : "t",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/Thief/Thief.app"
+          "key": "t",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/Thief/Thief.app"
         },
         {
-          "key" : "e",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/Resident Evil Village.app"
+          "key": "e",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/Resident Evil Village.app"
         },
         {
-          "key" : "3",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/Mafia III.app"
+          "key": "3",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/Mafia III.app"
         },
         {
-          "key" : "1",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/DeathStranding.app"
+          "key": "1",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/DeathStranding.app"
         },
         {
-          "key" : "2",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/Kegworks/Metal Gear Solid V Ground Zeroes.app"
+          "key": "2",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/Kegworks/Metal Gear Solid V Ground Zeroes.app"
         },
         {
-          "key" : "c",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/Cyberpunk 2077 Ultimate.app"
+          "key": "c",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/Cyberpunk 2077 Ultimate.app"
         },
         {
-          "key" : "d",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/DiRT 4.app"
+          "key": "d",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/DiRT 4.app"
         },
         {
-          "key" : "b",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Shadow of the Tomb Raider.app"
+          "key": "b",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Shadow of the Tomb Raider.app"
         },
         {
-          "key" : "s",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/Assassin's Creed Shadows.app"
+          "key": "s",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/Assassin's Creed Shadows.app"
         },
         {
-          "key" : "r",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Shadow of the Tomb Raider.app"
+          "key": "r",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Shadow of the Tomb Raider.app"
         },
         {
-          "key" : "h",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/AppGames/Hitman WOA.app"
+          "key": "h",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/Hitman WOA.app"
         },
         {
-          "key" : "f",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/FreshWomen/FreshWomen.app"
+          "key": "f",
+          "type": "application",
+          "value": "/Volumes/MacGame/AppGames/Fallout 3.app"
         }
       ],
-      "key" : "g",
-      "label" : "Games",
-      "type" : "group"
+      "key": "g",
+      "label": "Games",
+      "type": "group"
     },
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "b",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/AC4BFSP.app"
+          "key": "b",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/AC4BFSP.app"
         },
         {
-          "key" : "u",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/ACU.app"
+          "key": "u",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/ACU.app"
         },
         {
-          "key" : "g",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/GoW.app"
+          "key": "g",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/GoW.app"
         },
         {
-          "key" : "t",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/GTAVLauncher.app"
+          "key": "t",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/GTAVLauncher.app"
         },
         {
-          "key" : "h",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/HorizonZeroDawn.app"
+          "key": "h",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/HorizonZeroDawn.app"
         },
         {
-          "key" : "m",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/mafiadefinitiveedition.app"
+          "key": "m",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/mafiadefinitiveedition.app"
         },
         {
-          "key" : "n",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/NeedForSpeedPayback.app"
+          "key": "n",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/NeedForSpeedPayback.app"
         },
         {
-          "key" : "r",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/re7.app"
+          "key": "r",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/re7.app"
         },
         {
-          "key" : "f",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/FarCry4.app"
+          "key": "f",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/FarCry4.app"
         },
         {
-          "key" : "a",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/CrossOver/FIFA22.app"
+          "key": "a",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/CrossOver/FIFA22.app"
         }
       ],
-      "key" : "c",
-      "label" : "CrossOver",
-      "type" : "group"
+      "key": "c",
+      "label": "CrossOver",
+      "type": "group"
     },
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "a",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Opera Air.app"
+          "key": "a",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Opera Air.app"
         },
         {
-          "key" : "g",
-          "type" : "application",
-          "value" : "/Volumes/MacGame/MacCache/APPS_mini/Applications/Opera GX.app"
+          "key": "g",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Opera GX.app"
+        },
+        {
+          "key": "d",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Opera Developer.app"
+        },
+        {
+          "key": "n",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Opera Neon.app"
         }
       ],
-      "key" : "o",
-      "label" : "Opera Browser",
-      "type" : "group"
+      "key": "o",
+      "label": "Opera Browser",
+      "type": "group"
     },
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "v",
-          "type" : "application",
-          "value" : "/Applications/Clash Verge.app"
+          "key": "v",
+          "type": "application",
+          "value": "/Applications/Clash Verge.app"
         },
         {
-          "key" : "x",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/ClashX.app"
+          "key": "x",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/ClashX.app"
         },
         {
-          "key" : "f",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/FlClash.app"
+          "key": "f",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/FlClash.app"
         },
         {
-          "key" : "c",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/GUI.for.Clash.app"
+          "key": "c",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/GUI.for.Clash.app"
         },
         {
-          "key" : "s",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/GUI.for.SingBox.app"
+          "key": "s",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/GUI.for.SingBox.app"
         },
         {
-          "key" : "r",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/V2rayU.app"
+          "key": "r",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/V2rayU.app"
         }
       ],
-      "key" : "v",
-      "label" : "Proxy",
-      "type" : "group"
+      "key": "v",
+      "label": "Proxy",
+      "type": "group"
     },
     {
-      "actions" : [
+      "actions": [
         {
-          "key" : "p",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/PullTube.app"
+          "key": "p",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/PullTube.app"
         },
         {
-          "key" : "x",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Thunder.app"
+          "key": "x",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Thunder.app"
         },
         {
-          "key" : "f",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Folx.app"
+          "key": "f",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Folx.app"
         },
         {
-          "key" : "b",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/qbittorrent.app"
+          "key": "b",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/qbittorrent.app"
         },
         {
-          "key" : "d",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Downie 4.app"
+          "key": "d",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Downie 4.app"
         },
         {
-          "key" : "t",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Telegram.app"
+          "key": "t",
+          "type": "application",
+          "value": "/Volumes/MacUser/djzhang/Applications/Telegram.app"
         }
       ],
-      "key" : "d",
-      "label" : "Downloading",
-      "type" : "group"
+      "key": "d",
+      "label": "Downloading",
+      "type": "group"
     }
   ],
-  "type" : "group"
+  "type": "group"
 }
+

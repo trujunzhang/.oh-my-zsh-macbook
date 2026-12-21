@@ -12,5 +12,9 @@ appId: com.tencent.android.qqdownloader
 
           - runFlow:
                 file: ./yybao/flow_click_15s_ads.yaml
+
+          - runFlow:
+                file: ./yybao/flow_show_linjifen_dialog.yaml
+
           - runFlow:
                 file: ./yybao/flow_click_15s_ads.yaml
