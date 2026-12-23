@@ -3,8 +3,8 @@ appId: com.kwai.videoeditor
 - repeat:
       times: 500
       commands:
-          - tapOn:
-                id: "button_001"
-                optional: true
+          - runFlow:
+                file: ./common/flow_common_wait_5s.yaml
+
           - runFlow:
                 file: ./kuaiying/flow_watch_lingjinbi_jump_another_app.yaml

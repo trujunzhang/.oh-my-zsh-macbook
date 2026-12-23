@@ -11,10 +11,8 @@ appId: com.kuaishou.nebula
                 # text: ".*去观看.*"
                 text: ".*去[看广告|完成].*"
 
-- tapOn:
-      id: "button_001"
-      optional: true
-      delay: 200
+- runFlow:
+      file: ./common/flow_common_wait_5s.yaml
 
 - runFlow:
       when:

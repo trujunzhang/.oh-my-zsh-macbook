@@ -1,8 +1,7 @@
 appId: com.tencent.android.qqdownloader
 ---
-- tapOn:
-      id: "button_001"
-      optional: true
+- runFlow:
+      file: ./common/flow_common_wait_5s.yaml
 
 - runFlow:
       when:

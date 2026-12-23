@@ -27,9 +27,8 @@ appId: com.sankuai.meituan
                     step: 3
                     needReturn: "true"
 
-          - tapOn:
-                id: "button_001"
-                optional: true
+          - runFlow:
+                file: ./common/flow_common_wait_5s.yaml
 
           - repeat:
                 while:
