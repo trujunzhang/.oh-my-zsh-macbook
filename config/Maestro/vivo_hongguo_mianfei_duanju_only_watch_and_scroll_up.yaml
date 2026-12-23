@@ -1,0 +1,20 @@
+appId: com.phoenix.read
+---
+- repeat:
+      times: 2000
+      commands:
+          - runFlow:
+                when:
+                    notVisible:
+                        # visible:
+                        # text: ".*上滑继续看短剧.*"
+                        text: ".*第.*集.*"
+                commands:
+                    - swipe:
+                          direction: UP
+
+          - repeat:
+                times: 10
+                commands:
+                    - runFlow:
+                          file: ./common/flow_common_wait_10s.yaml

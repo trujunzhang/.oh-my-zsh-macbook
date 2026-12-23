@@ -12,6 +12,7 @@ end
 
 set appIds yybao com.tencent.android.qqdownloader \
     all_apps com.all.apps \
+    hongguo_mianfei_duanju com.phoenix.read \
     google_chrome com.android.chrome \
     toutiao_lite com.ss.android.article.lite \
     toutiao_base com.ss.android.article.news \
@@ -146,3 +147,5 @@ alias dmaestro_meituan_看视频开广告_18="run_special_device_in_maestro_app 
 alias dmaestro_meituan_点击合作任务_19="run_special_device_in_maestro_app moto_meituan_click_tasks_in_the_grid meituan @moto"
 
 alias dmaestro_moto_all_app_scroll_up_9="run_special_device_in_maestro_app moto_all_apps_scroll_up all_apps @moto"
+
+alias dmaestro_vivo_hongguo_mianfei_duanju_skip_ads_9="run_special_device_in_maestro_app vivo_hongguo_mianfei_duanju_only_watch_and_scroll_up hongguo_mianfei_duanju @vivo"
