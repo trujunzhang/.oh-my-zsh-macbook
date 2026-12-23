@@ -8,4 +8,4 @@ appId: com.kwai.videoeditor
           needReturn: "true"
 
 - runFlow:
-      file: ./common/flow_common_wait_5s.yaml
+      file: ../common/flow_common_wait_5s.yaml

@@ -35,6 +35,9 @@ appId: com.sankuai.meituan
                           text: ".*残忍离开.*"
                           optional: true
 
+                    - runFlow:
+                          file: ./common/flow_common_wait_5s.yaml
+
           - tapOn:
                 text: ".*立即领奖.*"
                 optional: true

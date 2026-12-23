@@ -12,7 +12,7 @@ appId: com.kuaishou.nebula
                 text: ".*去[看广告|完成].*"
 
 - runFlow:
-      file: ./common/flow_common_wait_5s.yaml
+      file: ../common/flow_common_wait_5s.yaml
 
 - runFlow:
       when:
