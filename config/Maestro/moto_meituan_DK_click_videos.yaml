@@ -1,4 +1,6 @@
 appId: com.sankuai.meituan
+# 连续打卡
+# 看5个精选视频并点击
 ---
 - repeat:
       while:

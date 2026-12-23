@@ -4,8 +4,13 @@ appId: com.qiyi.video.lite
       text: ".*兑会员.*"
       optional: true
 
-- tapOn:
-      point: "550, 1210" # 点击"立即领取" 按钮
+- runFlow:
+      when:
+          visible:
+              text: ".*短视频.*"
+      commands:
+          - tapOn:
+                point: "550, 1210" # 点击"立即领取" 按钮
 
 - runFlow:
       when:

@@ -134,6 +134,7 @@ alias dmaestro_moto_yybao_看视频赚积分_9="run_special_device_in_maestro_ap
 
 # meituan homepage
 alias dmaestro_meituan_连续打卡_看x分钟指定视频_21="run_special_device_in_maestro_app moto_meituan_DK_specify_videos meituan @moto"
+alias dmaestro_meituan_连续打卡_看x个精选视频并点击_22="run_special_device_in_maestro_app moto_meituan_DK_click_videos meituan @moto"
 
 alias dmaestro_meituan_去完成_pos_11="run_special_device_in_maestro_app moto_meituan_only_watch_and_return meituan @moto"
 alias dmaestro_meituan_看广告赚金币_13="run_special_device_in_maestro_app moto_meituan_kan_ads_zhuan_jinbi meituan @moto"

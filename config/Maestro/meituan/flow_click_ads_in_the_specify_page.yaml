@@ -1,4 +1,6 @@
 appId: com.sankuai.meituan
+# 连续打卡
+# 看60分钟指定视频
 ---
 - tapOn:
       text: ".*查看详情.*"
@@ -13,7 +15,7 @@ appId: com.sankuai.meituan
 #       optional: true
 
 - tapOn:
-      text: ".*立即[体验|打开|下载|抢购].*"
+      text: ".*立即[体验|打开|下载|抢购|安装].*"
       optional: true
 
 # Step 5: Return to App

@@ -24,7 +24,7 @@ appId: com.ucmobile.lite
       file: ../common/flow_common_wait_10s.yaml
 
 - tapOn:
-      point: "995, 226" # 点击"x"按钮
+      point: "990, 169" # 点击"x"按钮
 
 - runFlow:
       file: ../common/flow_common_wait_5s.yaml

@@ -1,4 +1,6 @@
 appId: com.sankuai.meituan
+# 连续打卡
+# 看60分钟指定视频
 ---
 - repeat:
       while:
