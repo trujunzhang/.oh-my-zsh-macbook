@@ -1,13 +1,6 @@
 appId: com.tencent.android.qqdownloader
+# version: 2.0
 ---
-- tapOn:
-      id: "button_001"
-      optional: true
-      delay: 200
-      # repeat: 200
-      retryTapIfNoChange: true
-      # waitToSettleTimeoutMs: 38000
-
 - tapOn:
       point: "600, 1365" # 点击"去浏览"按钮
 
