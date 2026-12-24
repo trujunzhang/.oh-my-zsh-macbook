@@ -7,13 +7,8 @@ appId: com.baidu.BaiduMap
 - repeat:
       times: 500
       commands:
-          - tapOn:
-                id: "button_001"
-                optional: true
-                delay: 200
-                repeat: 400
-                retryTapIfNoChange: true
-                waitToSettleTimeoutMs: 38000
+          - runFlow:
+                file: ./common/flow_common_wait_10s.yaml
 
           - tapOn:
                 point: "550, 1540" # 点击"再领" 按钮
@@ -30,3 +25,6 @@ appId: com.baidu.BaiduMap
           #                 text: "去完成"
           - runFlow:
                 file: ./baidumap/flow_jump_another_app_in_homepage.yaml
+
+          - runFlow:
+                file: ./common/flow_common_wait_5s.yaml
