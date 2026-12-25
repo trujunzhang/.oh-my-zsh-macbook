@@ -1,5 +1,12 @@
 appId: com.qiyi.video.lite
 ---
+- swipe:
+      direction: DOWN
+- swipe:
+      direction: DOWN
+
+- runFlow:
+      file: ./yybao/flow_click_15s_ads.yaml
 # Step 1: Minimize the app. This is like the user pressing the Home button.
 # - pressKey: Home
 
@@ -38,7 +45,8 @@ appId: com.qiyi.video.lite
 # - assertVisible: "点击并浏览6秒广告"
 # - tapOn: "可提现、兑会员"
 
-- tapOn:
-      # id: "button_001"
-      text: ${'testuser_' + Math.floor(Math.random() * 4 + 3)}
-      optional: true
+# - tapOn:
+#       # id: "button_001"
+#       text: ${'testuser_' + Math.floor(Math.random() * 4 + 3)}
+#       optional: true
+

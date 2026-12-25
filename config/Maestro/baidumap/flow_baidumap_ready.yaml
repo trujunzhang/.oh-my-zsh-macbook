@@ -1,0 +1,18 @@
+appId: com.baidu.BaiduMap
+---
+# - evalScript: ${output.globalScrollUp = "true"}
+# - evalScript: ${output.globalScrollUp = "false"}
+
+# - evalScript: ${output.x_pos = 982}
+
+- runFlow:
+      when:
+          true: ${deviceType == "@vivo"}
+      commands:
+          - evalScript: ${output.pos_linjifen_again = "550, 12345" }
+
+- runFlow:
+      when:
+          true: ${deviceType == "@moto"}
+      commands:
+          - evalScript: ${output.pos_linjifen_again = "550, 1540" }

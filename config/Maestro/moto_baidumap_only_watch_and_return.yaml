@@ -1,9 +1,13 @@
 appId: com.baidu.BaiduMap
 ---
+- runFlow:
+      file: ./baidumap/flow_baidumap_ready.yaml
+
 # - swipe:
 #       direction: DOWN
 # - swipe:
 #       direction: UP
+
 - repeat:
       times: 500
       commands:
@@ -11,7 +15,8 @@ appId: com.baidu.BaiduMap
                 file: ./common/flow_common_wait_10s.yaml
 
           - tapOn:
-                point: "550, 1540" # 点击"再领" 按钮
+                # point: "550, 1540" # 点击"再领" 按钮
+                point: ${output.pos_linjifen_again}
 
           # Step 5: Return to App
           # - launchApp:

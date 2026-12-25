@@ -1,16 +1,17 @@
 appId: com.ss.android.article.video‌
 ---
 # version: 2.0
+
+- swipe:
+      direction: DOWN
+- swipe:
+      direction: DOWN
+
 - repeat:
       times: 200
       commands:
-          - runFlow:
-                when:
-                    visible:
-                        text: ".*福利中心.*"
-                commands:
-                    - tapOn:
-                          point: "540, 2030" # 点击"去观看"按钮
+          - tapOn:
+                point: "920, 1200" # 点击"待领取"按钮
 
           - tapOn:
-                point: "900, 813" # 点击"x"按钮,在""恭喜获得xxx元宝" 对话框
+                point: "540, 1680" # 点击"x"按钮,在""恭喜获得xxx元宝" 对话框
