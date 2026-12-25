@@ -1,15 +1,21 @@
 appId: com.sankuai.meituan
 # 连续打卡
 # 看5个精选视频并点击
+
 ---
+- runFlow:
+      file: ../common/flow_common_wait_10s.yaml
+
 - extendedWaitUntil:
-      visible: ".*点击完成.*即可达标.*"
+      # visible: ".*点击完成.*即可达标.*"
+      visible: ".*点击完成.*即可.*"
       timeout: 100000
 
 - runFlow:
       when:
           visible:
-              text: ".*点击完成.*即可达标.*"
+              # text: ".*点击完成.*即可达标.*"
+              text: ".*点击完成.*即可.*"
       commands:
           - tapOn:
                 point: "600, 1360" # 点击"button"按钮 in the center of the screen

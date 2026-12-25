@@ -1,20 +1,20 @@
 appId: com.tencent.android.qqdownloader
 ---
 - runFlow:
-      file: ./yybao/flow_ready.yaml
-      env:
-          needScrollUp: "true"
+    file: ./yybao/flow_yybao_ready.yaml
+    env:
+      needScrollUp: "true"
 - repeat:
-      times: 11
-      commands:
-          - tapOn:
-                point: ${output.pos_quguankan}
+    times: 11
+    commands:
+      - tapOn:
+          point: ${output.pos_quguankan}
 
-          - runFlow:
-                file: ./yybao/flow_click_15s_ads.yaml
+      - runFlow:
+          file: ./yybao/flow_click_15s_ads.yaml
 
-          - runFlow:
-                file: ./yybao/flow_show_linjifen_dialog.yaml
+      - runFlow:
+          file: ./yybao/flow_show_linjifen_dialog.yaml
 
-          - runFlow:
-                file: ./yybao/flow_click_15s_ads.yaml
+      - runFlow:
+          file: ./yybao/flow_click_15s_ads.yaml

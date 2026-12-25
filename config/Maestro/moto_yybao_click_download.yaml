@@ -1,45 +1,45 @@
 appId: com.tencent.android.qqdownloader
 ---
 - runFlow:
-      file: ./yybao/flow_ready.yaml
-      env:
-          needScrollUp: "false"
+    file: ./yybao/flow_yybao_ready.yaml
+    env:
+      needScrollUp: "false"
 - repeat:
-      times: 10
-      commands:
-          - tapOn:
-                # text: ".*[下载|领取].*"
-                # text: "领取"
-                text: "下载"
-                # optional: true
+    times: 10
+    commands:
+      - tapOn:
+          # text: ".*[下载|领取].*"
+          # text: "领取"
+          text: "下载"
+          # optional: true
 
-          # step1: install app after clicking the 'xiazai' button
-          - runFlow:
-                file: ./common/flow_moto_install_app.yaml
+      # step1: install app after clicking the 'xiazai' button
+      - runFlow:
+          file: ./common/flow_moto_install_app.yaml
 
-          - runFlow:
-                file: ./common/flow_common_wait_10s.yaml
+      - runFlow:
+          file: ./common/flow_common_wait_10s.yaml
 
-          # step2: go to the installed app to browse 15 seconds
-          - runFlow:
-                file: ./yybao/flow_goto_browser.yaml
+      # step2: go to the installed app to browse 15 seconds
+      - runFlow:
+          file: ./yybao/flow_goto_browser.yaml
 
-          # step3: click 'linjifen' button
-          - runFlow:
-                file: ./common/flow_common_wait_5s.yaml
+      # step3: click 'linjifen' button
+      - runFlow:
+          file: ./common/flow_common_wait_5s.yaml
 
-          - runFlow:
-                file: ./yybao/flow_tap_linjifen_button.yaml
-                env:
-                    isInDownloadTask: "true"
+      - runFlow:
+          file: ./yybao/flow_tap_linjifen_button.yaml
+          env:
+            isInDownloadTask: "true"
 
-          - runFlow:
-                file: ./yybao/flow_show_linjifen_dialog.yaml
+      - runFlow:
+          file: ./yybao/flow_show_linjifen_dialog.yaml
 
-          - runFlow:
-                file: ./yybao/flow_click_15s_ads.yaml
+      - runFlow:
+          file: ./yybao/flow_click_15s_ads.yaml
 
-          # - runFlow:
-          #       file: ./yybao/flow_click_linjifen.yaml
-          #       env:
-          #           isInDownloadTask: "true"
+      # - runFlow:
+      #       file: ./yybao/flow_click_linjifen.yaml
+      #       env:
+      #           isInDownloadTask: "true"
