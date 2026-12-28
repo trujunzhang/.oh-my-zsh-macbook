@@ -22,5 +22,16 @@ appId: com.sankuai.meituan
 - launchApp:
       stopApp: false # Brings the app back to the foreground without restarting it
 
-- tapOn:
-      point: "1022, 552" # 点击"x" close按钮
+- runFlow:
+      when:
+          true: ${deviceType == "@vivo"}
+      commands:
+          - tapOn:
+                point: "985, 570" # 点击"x" close按钮
+
+- runFlow:
+      when:
+          true: ${deviceType == "@moto"}
+      commands:
+          - tapOn:
+                point: "1022, 552" # 点击"x" close按钮

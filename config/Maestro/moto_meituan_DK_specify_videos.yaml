@@ -7,16 +7,16 @@ appId: com.sankuai.meituan
           notVisible:
               text: "浏览视频任务已全部完成"
       commands:
-          - runFlow:
-                when:
-                    visible:
-                        # text: "上滑继续看视频"
-                        text: ".*查看详情.*立领.*"
-                commands:
-                    - tapOn:
-                          text: "查看详情.*立领.*金币"
-                          optional: true
-                    - back
+          # - runFlow:
+          #       when:
+          #           visible:
+          #               # text: "上滑继续看视频"
+          #               text: ".*查看详情.*立领.*"
+          #       commands:
+          #           - tapOn:
+          #                 text: "查看详情.*立领.*金币"
+          #                 optional: true
+          #           - back
 
           - runFlow:
                 when:

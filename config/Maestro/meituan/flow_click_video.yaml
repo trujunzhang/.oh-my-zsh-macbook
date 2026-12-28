@@ -25,6 +25,10 @@ appId: com.sankuai.meituan
                 optional: true
 
           - tapOn:
+                text: ".*点击[打开|下载|抢购].*"
+                optional: true
+
+          - tapOn:
                 text: ".*查看详情.*"
                 optional: true
 

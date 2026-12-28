@@ -61,17 +61,6 @@ alias psrun='php bin/console server:run' # Run the test script from package.json
 
 alias pslrun='php -S localhost:8080 -t web web/index.php'
 
-# ssh-agent.plugin
-
-alias slssh="ssh djzhang@192.168.1.106"
-alias sdssh="ssh deploy@192.168.1.106"
-
-alias vpssh="ssh root@162.243.193.200"
-alias vdssh="ssh deploy@104.236.77.182"
-alias vaassh="ssh deploy@139.59.15.125"
-
-alias ecssh="sudo ssh -i "/Applications/scruby-ubuntu-virginia.pem" ubuntu@ec2-107-22-106-218.compute-1.amazonaws.com"
-
 alias capd='cap production deploy --trace'
 
 # react-native.plugin
@@ -323,80 +312,6 @@ alias eas_Build_All='eas build --platform all'
 # Expo(eas)(Update)
 alias easUpdateConfigure='eas update:configure'
 
-# alias genymotion_app_folder="/Applications"
-# alias genymotion_app_folder="/Volumes/MacGame/MacApps/current/Genymotion"
-# alias genymotion_vm_name="Samsung Galaxy Note 3"
-
-# Geny motion
-# alias gmgeny="open -a $genymotion_app_folder/Genymotion.app/Contents/MacOS/player.app --args --vm-name 'Samsung Galaxy Note 3'"
-
-function dmac_run_app_ok
-    set app $argv[1]
-    xattr -cr /Applications/$app
-end
-
-function dmac_genymotion_vm_open
-    set genymotion_app_folder /Volumes/MacGame/MacApps/current/Genymotion
-    set vm_name 44812fe8-3294-40aa-a9d1-ebd08b971ecc
-
-    $genymotion_app_folder/Genymotion.app/Contents/MacOS/player.app/Contents/MacOS/player --vm-name $vm_name --referer launchpad --no-update-check
-end
-
-function dmac_genymotion_local_network
-    adb shell settings put global captive_portal_http_url https://www.google.cn/generate_204
-    adb shell settings put global captive_portal_https_url https://www.google.cn/generate_204
-    adb shell settings put global ntp_server 1.hk.pool.ntp.org
-end
-
-# xcode
-alias xcode_path_info="xcode-select --print-path"
-alias xcode_select_current="sudo xcode-select --switch /Volumes/MacGame/MacApps/current/Current.app/Contents/Developer"
-alias xcode_select_default="sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer"
-alias xcode_select_reset="sudo xcode-select --reset"
-alias xcode_download_ios="xcodebuild -downloadPlatform iOS"
-
-alias ios_devices="xcrun simctl list devices --json"
-alias ios_open_simulator="open -a Simulator"
-
-alias ios_shutdown_all="xcrun simctl shutdown all"
-alias ios_kill="killall 'Simulator'"
-alias ios_list="xcrun simctl list devices available"
-alias ios_simctl="xcrun simctl list devices | grep 'iPhone'"
-
-# alias iosiphone16plus="open -a Simulator --args -CurrentDeviceUDID $(xcrun simctl list devices | grep -m 1 'iPhone 16 Plus' |grep -E -o -i '([0-9a-f]{8}-([0-9a-f]{4}-){3}[0-9a-f]{12})')"
-
-function iosiphone17pro
-    open -a Simulator --args -CurrentDeviceUDID $(xcrun simctl list devices | grep -m 1 'iPhone 17 pro' |grep -E -o -i '([0-9a-f]{8}-([0-9a-f]{4}-){3}[0-9a-f]{12})')
-end
-
-#open -a Simulator && xcrun simctl boot 'iPhone 16 Plus'
-function ios_new_ieatta_iphone16plus
-    set bundle 'com.ieatta.track.dev'
-    set UUID $(xcrun simctl list devices | grep -m 1 'iPhone 16 Plus' |grep -E -o -i '([0-9a-f]{8}-([0-9a-f]{4}-){3}[0-9a-f]{12})')
-    echo "iphone 16 Plus <UUID >: $UUID"
-
-    xcrun simctl shutdown all
-    open -a Simulator --args -CurrentDeviceUDID $UUID
-    sleep 10
-    xcrun simctl launch $UUID $bundle
-end
-
-#const mainActivity = "com.ieatta.track.MainActivity";
-#const packageName = "com.ieatta.track.dev";
-alias android_new_ieatta_genymotion="node $TRUJUNZHANG_DOTFILES_HOME/bash/run_android_simulator.js --mainActivity 'com.ieatta.track.MainActivity' --packageName 'com.ieatta.track.dev'"
-
-function android_new_ieatta_genymotion_stop
-    $ANDROID_SDK_ROOT/emulator/emulator -avd genymotion
-    sleep 20
-    adb shell am start -n com.ieatta.track.dev/com.ieatta.track.dev.MainActivity
-end
-
-alias androidopen="$ANDROID_SDK_ROOT/emulator/emulator -avd genymotion"
-alias adb_restart="adb kill-server && adb start-server"
-alias adb_devices="adb devices"
-
-alias abd_push_clash_cfg="adb push '/Volumes/MacUser/djzhang/Documents/Organizations/TRUJUNZHANG/_oh-my-zsh-macbook/config/cloudflare/edgetunnel/djzhang/djzhang.trujunzhang.workers.dev.yaml' /sdcard"
-
 # Flutter
 alias fclean="flutter clean"
 alias fkill="killall -9 dart"
@@ -451,28 +366,6 @@ alias fcddocwidget='cd doc_widget_app'
 alias fcdpgconfig='cd packages/app_config'
 alias fcdpgrest='cd packages/app_rest'
 
-# install apk
-alias finstallapkrelease='adb install build/app/outputs/apk/release/app-arm64-v8a-release.apk'
-alias fopenapkrelease='open build/app/outputs/apk/release'
-
-# Global library
-# melos
-#   Splitting up large code bases into separate independently versioned packages is extremely useful for code sharing.
-#   https://pub.dev/packages/melos
-# asset generator
-#   Automatically generate the dart file for pubspec.yaml
-#   https://pub.dev/packages/flutter_asset_generator
-# dartdoc
-#   Use dartdoc to generate HTML documentaton for your Dart package.
-#   https://pub.dev/packages/dartdoc
-# dhttpd
-#   An easy way to run an HTTP server locally is to use the dhttpd package.
-#   https://pub.dev/packages/dhttpd
-alias fglobal='pub global activate melos && pub global activate flutter_asset_generator && pub global activate dartdoc && pub global activate dhttpd'
-alias fgendoc='dartdoc'
-alias fhttpdoc='dhttpd --path doc/api'
-alias fhttpweb='dhttpd --path build/web'
-
 # python
 alias pjnote='jupyter notebook'
 
@@ -482,17 +375,6 @@ alias cenvlist='conda env list'
 alias clist='conda list'
 alias crevisionlist='conda list --revision'
 alias cactive='conda activate'
-
-# VPS
-alias wsshbwg='ssh -p 27449 root@176.122.172.101'
-alias wsshcopybwg='ssh-copy-id -p 27449 root@176.122.172.101'
-alias wsshlocal='ssh ubuntu@'
-alias wsshcopylocal='ssh-copy-id ubuntu@'
-# alias wsshtmp='ssh root@'
-# alias wsshcopytmp='ssh-copy-id root@'
-alias wsshtmp='ssh root@'
-alias wsshcopytmp='ssh-copy-id root@'
-alias wsshdns='ssh root@ok.myv2ray.xyz'
 
 # Firebase
 ## Firebase-tool
@@ -507,26 +389,6 @@ alias femulatorsstart="firebase emulators:start"
 alias djrun='python manage.py runserver'
 alias djmj='python manage.py migrate'
 alias djmmj='python manage.py makemigrations'
-
-# djzhang's cmd
-alias dfpython="cd $TRUJUNZHANG_DOTFILES_HOME/USERS/python"
-alias drunvpn="cd $TRUJUNZHANG_DOTFILES_HOME/USERS/python && python vpn_connect.py"
-alias drv="cd $TRUJUNZHANG_DOTFILES_HOME/USERS/python && python vpn_connect.py"
-alias drun_onekeymac="cd $TRUJUNZHANG_DOTFILES_HOME && ./one_key_macbook.sh"
-alias drun_onekeyenv="cd $TRUJUNZHANG_DOTFILES_HOME && ./envLinks.sh"
-alias drun_git_offline="cd $TRUJUNZHANG_DOTFILES_HOME/USERS/cocoapods && ./generator_git_offline.sh"
-alias drun_grpc__branch="cd $TRUJUNZHANG_DOTFILES_HOME/USERS/cocoapods/grpc && ./generator_grpc_git_branch.sh"
-alias drun_all_local_git_update="cd $TRUJUNZHANG_DOTFILES_HOME/bash && ./local_git_update.sh"
-alias drun_pods_offline="cd $TRUJUNZHANG_DOTFILES_HOME/USERS/cocoapods && node offline.js"
-
-# alias drun_http='cd $ORGANIZATIONS_HOME/__CACHES/github && python -m http.server --cgi 8080'
-alias drun_http_github="python -m http.server --cgi 9000 --directory $ORGANIZATIONS_HOME/__CACHES/github"
-alias drun_http_share_linux="python -m http.server --cgi 9000 --directory /Volumes/MacGame/movies/ubuntu_http"
-
-alias dopen_okular="bash $TRUJUNZHANG_DOTFILES_HOME /linux/okular/okular_macos.sh"
-
-alias dproject_git_push="bash $TRUJUNZHANG_DOTFILES_HOME/bash/project_local_git_push.sh push"
-alias dproject_git_restore="bash $TRUJUNZHANG_DOTFILES_HOME/bash/project_local_git_push.sh restore"
 
 # nvm
 alias dnvmreset="cd ~/ && rm -rf .nvm && git clone file://$ORGANIZATIONS_HOME/IDES/nvm/localNVM .nvm && cd ~/.nvm && git checkout v0.39.3 && . ~/.nvm/nvm.sh && nvm install 16.16 && nvm use 16.16 && npm install -g yarn"
@@ -648,15 +510,8 @@ alias bubug='bubo && bugbc'
 alias bfu='brew upgrade --formula'
 alias buz='brew uninstall --zap'
 
-# macos
-alias wh_shutdown_mac="sudo shutdown -h now"
-alias wh_restart_mac="sudo shutdown -r now"
-
 # vpn
 alias wcloudflareip="curl https://raw.githubusercontent.com/badafans/better-cloudflare-ip/master/shell/cf.sh -o /tmp/cf.sh && chmod +x /tmp/cf.sh && cd /tmp && ./cf.sh"
-
-alias https_proxy_v2ray="export https_proxy=http://127.0.0.1:1087"
-alias http_proxy_v2ray="export http_proxy=http://127.0.0.1:1087"
 
 # git clone
 alias dclone_oh_my_zsh_macbook="git clone git@github.com:trujunzhang/.oh-my-zsh-macbook.git"
@@ -716,62 +571,11 @@ alias dcopy_enjoyable_plist="cp -v $HOME/Library/Preferences/com.yukkurigames.En
 
 # alias dmac_user_link="sudo ln -s /Volumes/MacUser/djzhang /Users/djzhang"
 
-function dmac_user_link
-    echo "link: /Volumes/MacUser/djzhang -> /Volumes/MacOS/Users/djzhang"
-
-    if [ -d /Volumes/MacOS/Users/djzhangxxx ]
-        echo "already exist: /Volumes/MacOS/Users/djzhangxxx"
-    else if [ -d /Volumes/MacOS/Users/djzhang ]
-        echo "already exist: /Volumes/MacOS/Users/djzhang"
-        sudo mv /Volumes/MacOS/Users/djzhang /Volumes/MacOS/Users/djzhangxxx
-    end
-    sudo ln -s /Volumes/MacUser/djzhang /Volumes/MacOS/Users/djzhang
-end
-
-alias denv_info_mac_type='echo "your mac type, $MY_MAC_TYPE!"'
-
 alias dapp_zellij_attack_djzhang_mac="zellij attach -c djzhang-mac"
 alias dapp_zellij_kill_all_sessions="zellij ka"
 alias dapp_zellij_list_sessions="zellij ls"
 alias dapp_zellij_setup_check="zellij setup --check"
 alias dapp_zellij_delete_all_sessions="zellij delete-all-sessions"
-
-alias dkill_paralles_desktop="sh $TRUJUNZHANG_DOTFILES_HOME/bash/umac/kill_macos_apps.sh 'prl_client_app'"
-alias wcdxxx="mkdir -p /tmp/xxx && cd /tmp/xxx"
-alias wdwxxx="mkdir -p ~/Downloads/xxx && cd ~/Downloads/xxx"
-
-alias dapp_fish_reload="exec fish"
-
-alias dmac_install_homebrew_official='/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'
-
-# alias dmac_first_unzip='unzip -o "/Volumes/MacGame/MacCache/apps/Applications/*.zip" -d /Applications'
-# alias dmac_second_unzip='unzip -o "/Volumes/MacGame/MacCache/apps/v2ray/*.zip" -d /Applications'
-
-alias dmac_macbook_pro_disable_sleeping_mode="sudo pmset disablesleep 1"
-
-alias dmac_switch_off_spotlight="sudo mdutil -a -i off"
-alias dmac_link_homebrew="sudo ln -s /Volumes/MacGame/MacCache/homebrew /opt/homebrew"
-alias dmac_vim_jenkins_plist="sudo vim /opt/homebrew/opt/jenkins-lts/homebrew.mxcl.jenkins-lts.plist"
-
-alias dmac_jenkins_services_restart="brew services restart jenkins-lts"
-alias dmac_aerospace_enable_toggle="aerospace enable toggle"
-
-# macos
-alias dmac_install_rosetta="softwareupdate --install-rosetta"
-
-alias dmac_master_disable="sudo spctl --master-disable"
-
-alias dmac_metalhub_on="/bin/launchctl setenv MTL_HUD_ENABLED 1"
-alias dmac_metalhub_off="/bin/launchctl setenv MTL_HUD_ENABLED 0"
-
-function dmac_install_common_apps
-    mkdir -p /tmp/Applications/unzip
-    cp /Volumes/MacGame/MacCache/apps/Applications/*.zip /tmp/Applications
-    unzip "/tmp/Applications/*.zip" -d /tmp/Applications/unzip
-    # cp -Rvp "/tmp/Applications/unzip/*.app" "/Applications"
-
-    open /tmp/Applications/unzip
-end
 
 function dnix_install_nix_darwin
     sudo mv /etc/nix/nix.conf /etc/nix/nix.conf.bak
@@ -782,8 +586,6 @@ function dnix_uninstall_nix_darwin
     nix-build https://github.com/LnL7/nix-darwin/archive/master.tar.gz -A uninstaller
     ./result/bin/darwin-uninstaller
 end
-
-alias dcd_home="cd $TRUJUNZHANG_DOTFILES_HOME"
 
 # crossover
 function linkCrossOverBottle
@@ -846,18 +648,6 @@ function brew_install_app
 
     set app $argv[1]
     brew install $app
-end
-
-function dmac_games_sign
-    set gameFolder /Volumes/MacGame/AppGames
-    set file_path (p_scan_files_names "$gameFolder" "app")
-
-    info_red_color "selected game name: $file_path"
-
-    if [ -d $file_path]
-        info_red_color " Processing file: $file_path"
-        xattr -cr "$file_path" && codesign --force --deep --sign - "$file_path"
-    end
 end
 
 alias open_ieatta_android_release_fold="open $ORGANIZATIONS_HOME/__CODING/WORKING/ieatta-three-apps/android/app/build/outputs/apk/production/release"
@@ -927,13 +717,6 @@ end
 
 # macports
 alias ps_list_macports_install="ps aux | grep install"
-
-function dsetup_mkv_default_player
-    # Example for VLC:
-    # set media_player_Bundle_ID "org.videolan.vlc"
-    set media_player_Bundle_ID "com.etinysoft.totalvideoplayer"
-    duti -s $media_player_Bundle_ID mkv all
-end
 
 # function dtest_maestro_studio
 #     set maestro_workspace "$HOME/Documents/maestro"
