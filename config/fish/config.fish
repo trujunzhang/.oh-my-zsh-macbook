@@ -250,6 +250,14 @@ if [ -f $HOME/.config/fish/functions/trujunzhang/ide.fish ]
     source $HOME/.config/fish/functions/trujunzhang/ide.fish
 end
 
+if [ -f $HOME/.config/fish/functions/trujunzhang/mobile.fish ]
+    source $HOME/.config/fish/functions/trujunzhang/mobile.fish
+end
+
+if [ -f $HOME/.config/fish/functions/trujunzhang/macos.fish ]
+    source $HOME/.config/fish/functions/trujunzhang/macos.fish
+end
+
 # https://rvm.io/integration/fish
 if [ -d $HOME/.rvm ]
     rvm default

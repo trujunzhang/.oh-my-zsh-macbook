@@ -139,7 +139,7 @@ end
 
 function dmac_games_sign
     set gameFolder /Volumes/MacGame/AppGames
-    set file_path (p_scan_files_names "$gameFolder" "app")
+    set file_path (p_scan_files_names_with_dir "$gameFolder" "app")
 
     info_red_color "selected game name: $file_path"
 
@@ -154,4 +154,39 @@ function dsetup_mkv_default_player
     # set media_player_Bundle_ID "org.videolan.vlc"
     set media_player_Bundle_ID "com.etinysoft.totalvideoplayer"
     duti -s $media_player_Bundle_ID mkv all
+end
+
+function dapp_link_macos_to_application
+    set user_applications /Volumes/MacUser/Applications
+    # set file_name (p_scan_files_names "$user_applications" "app")
+    # set file_name (find "$user_applications" -iname "*macOS*")
+    # set file_name (find "/Volumes/MacUser/Applications" -iname "*macOS*")
+    # set file_name (find "$user_applications" -iname "*Install*" -maxdepth 1)
+
+    # echo 'link macos name: $file_name'
+
+    # if [ -d $file_name ]
+    #     info_red_color " 🎉 Selected macos file name: <$file_name>"
+    #     ln -s "$user_applications/$file_name" "/Applications/$file_name"
+    # else
+    #     info_green_color "no selected file! <$file_name>"
+    # end
+
+    set -l target_dir /Volumes/MacUser/Applications
+    set -l pattern macos
+
+    # Search for the first matching file and store it in a local variable
+    set -l found_file (find "$target_dir" -maxdepth 1 -type d -iname "*$pattern*" | head -n 1)
+
+    if test -n "$found_file"
+        # $found_file is "/Volumes/MacUser/Applications/Install macOS 27 Golden Gate.app" 
+        echo "Found file path: $found_file"
+        set file_name (path basename $found_file)
+        echo "Found file name: $file_name"
+        # Use $found_file here for your next steps
+        ln -s "$found_file" "/Applications/$file_name"
+        echo "link to /Applications/$file_name"
+    else
+        echo "No matching file found. $found_file"
+    end
 end

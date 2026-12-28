@@ -40,7 +40,16 @@ function p_scan_files_names
           --preview 'bat --color=always --line-range :500 {}' \
     )
 
-    echo "$scan_dir/$fzf_file"
+    echo "$fzf_file"
+end
+
+function p_scan_files_names_with_dir
+    set scan_dir "$argv[1]"
+    set file_type "$argv[2]"
+
+    set file_name (p_scan_files_names "$scan_dir" "$file_type")
+
+    echo "$scan_dir/$file_name"
 end
 
 # Aliases in alphabetical order
@@ -720,7 +729,7 @@ alias ps_list_macports_install="ps aux | grep install"
 
 # function dtest_maestro_studio
 #     set maestro_workspace "$HOME/Documents/maestro"
-#     set file_path (p_scan_files_names "$maestro_workspace" "yaml")
+#     set file_path (p_scan_files_names_with_dir "$maestro_workspace" "yaml")
 #
 #     if [ -f $file_path ]
 #         info_red_color " 🎉 Selected file: <$file_path>"
