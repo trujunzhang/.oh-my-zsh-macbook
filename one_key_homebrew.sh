@@ -65,14 +65,18 @@ brew_apps_arm=(
     # "lua@5.1" "lua@5.1"
     "luarocks" "luarocks"
     "rg" "rg"
+    # "ripgrep" "ripgrep"
     "fd" "fd"
     "lua-language-server" "lua-language-server"
     "tree-sitter-cli" "tree-sitter-cli"
 
     "stylua" "stylua"
 
-    # "starship" "starship"
-    # "zellij" "zellij"
+    "asdf" "asdf"
+    "fzf" "fzf"
+    "starship" "starship"
+    "zellij" "zellij"
+    "lazygit" "lazygit"
     # "fish" "fish"
     #"neovim" "neovim"
 

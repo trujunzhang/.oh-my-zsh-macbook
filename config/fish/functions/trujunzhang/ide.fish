@@ -1,3 +1,13 @@
+function dinstall_emacs_plus
+    brew trust d12frosted/emacs-plus
+    brew tap d12frosted/emacs-plus
+
+    # Pre-built binaries (fast, ~1 min)
+    brew install --cask emacs-plus-app # latest release
+
+    # brew install emacs-plus
+end
+
 # homebrew
 # brew services start d12frosted/emacs-plus/emacs-plus@30
 function binstall-emacs

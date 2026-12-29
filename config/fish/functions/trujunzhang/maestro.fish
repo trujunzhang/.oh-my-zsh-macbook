@@ -1,3 +1,9 @@
+function dinstall_homebrew_maestro
+    brew tap mobile-dev-inc/tap
+    brew trust --formula mobile-dev-inc/tap/maestro
+    brew install mobile-dev-inc/tap/maestro
+end
+
 alias dclean_maestro_studio_tests="rm -rf $HOME/.maestro/tests"
 
 set mobile_device_types moto vivo

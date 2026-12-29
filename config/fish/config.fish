@@ -83,6 +83,8 @@ set -g -x ROSETTA_ADVERTISE_AVX 1
 # set -g -x NDK_CCACHE sccache
 set -g -x ANDROID_NDK_HOME $HOME/Library/Android/sdk/ndk/25.1.8937393
 
+export HOMEBREW_CASK_OPTS="--appdir=$HOME/Applications"
+
 # set -g -x HOMEBREW_BOTTLE_DOMAIN "https://mirrors.aliyun.com/homebrew/homebrew-bottles"
 # set -g -x HOMEBREW_API_DOMAIN "https://mirrors.aliyun.com/homebrew/homebrew-bottles/api"
 
@@ -127,15 +129,15 @@ fish_add_path "$HOME/.local/bin"
 fish_add_path "$HOME/Documents/Organizations/__APPLICATIONS/BinApps"
 
 if test $MY_MAC_TYPE = $MAC_TYPE_MINI
-    fish_add_path "$HOME/.local/bin/maestro/bin"
+    # fish_add_path "$HOME/.local/bin/maestro/bin"
     fish_add_path "$HOME/.local/bin/helix-aarch64-macos"
     # https://github.com/zellij-org/zellij/releases/tag/v0.43.1
-    fish_add_path "$HOME/.local/bin/zellij/0.45.1"
-    fish_add_path "$HOME/.local/bin/starship/1.28.0"
-    fish_add_path "$HOME/.local/bin/asdf/0.20.0"
-    fish_add_path "$HOME/.local/bin/ripgrep"
-    fish_add_path "$HOME/.local/bin/lazygit/0.68.0"
-    fish_add_path "$HOME/.local/bin/fzf/0.76.0"
+    # fish_add_path "$HOME/.local/bin/zellij/0.45.1"
+    # fish_add_path "$HOME/.local/bin/starship/1.28.0"
+    # fish_add_path "$HOME/.local/bin/asdf/0.20.0"
+    # fish_add_path "$HOME/.local/bin/ripgrep"
+    # fish_add_path "$HOME/.local/bin/lazygit/0.68.0"
+    # fish_add_path "$HOME/.local/bin/fzf/0.77.0"
     fish_add_path "$HOME/.local/bin/android-platform-tools/37.0.0/platform-tools"
     fish_add_path "$HOME/.local/bin/nvim-macos-arm64/bin"
 
@@ -151,7 +153,7 @@ if test $MY_MAC_TYPE = $MAC_TYPE_MINI
 
     # python version on the homebrew
 
-    set PYTHON_ON_HOMEBREW "$(brew --prefix python)/libexec/bin"
+    # set PYTHON_ON_HOMEBREW "$(brew --prefix python)/libexec/bin"
 
     # echo "python on homebrew: $PYTHON_ON_HOMEBREW"
     # fish_add_path "$PYTHON_ON_HOMEBREW"
