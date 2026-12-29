@@ -62,13 +62,19 @@ set -g -x ANDROID_USER_HOME "$HOME/Library/Android/sdk"
 set -g -x REACT_NATIVE_DOWNLOADS_DIR "$HOME/.local/RN_DOWNLOADS"
 set -g -x ACT_BINARY "$HOME/.local/bin/act"
 
+# Maestro
+set -g -x MAESTRO_CLI_NO_ANALYTICS true
+set -g -x MAESTRO_CLI_ANALYSIS_NOTIFICATION_DISABLED true
+# export MAESTRO_CLI_NO_ANALYTICS=true
+# export MAESTRO_CLI_ANALYSIS_NOTIFICATION_DISABLED=true
+
 # Wine
 #export PATH="/Applications/Wine Staging.app/Contents/Resources/wine/bin:$PATH"
 #export PATH="/Applications/Wine Devel.app/Contents/Resources/wine/bin:$PATH"
 # export PATH="/Applications/Wine Stable.app/Contents/Resources/wine/bin:$PATH"
 
-export FREETYPE_PROPERTIES="truetype:interpreter-version=35"
-export DYLD_FALLBACK_LIBRARY_PATH="/usr/lib:/opt/X11/lib:$DYLD_FALLBACK_LIBRARY_PATH"
+# export FREETYPE_PROPERTIES="truetype:interpreter-version=35"
+# export DYLD_FALLBACK_LIBRARY_PATH="/usr/lib:/opt/X11/lib:$DYLD_FALLBACK_LIBRARY_PATH"
 
 fish_add_path "$HOME/.asdf/installs/nodejs/26.4.0/bin"
 # export PATH="/Volumes/MacUser/djzhang/.asdf/installs/nodejs/25.5.0/bin:$PATH"
@@ -83,7 +89,9 @@ set -g -x ROSETTA_ADVERTISE_AVX 1
 # set -g -x NDK_CCACHE sccache
 set -g -x ANDROID_NDK_HOME $HOME/Library/Android/sdk/ndk/25.1.8937393
 
-export HOMEBREW_CASK_OPTS="--appdir=$HOME/Applications"
+# export HOMEBREW_CASK_OPTS="--appdir=$HOME/Applications"
+
+set -g -x HOMEBREW_CASK_OPTS "--appdir=$HOME/Applications"
 
 # set -g -x HOMEBREW_BOTTLE_DOMAIN "https://mirrors.aliyun.com/homebrew/homebrew-bottles"
 # set -g -x HOMEBREW_API_DOMAIN "https://mirrors.aliyun.com/homebrew/homebrew-bottles/api"

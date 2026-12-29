@@ -3,23 +3,23 @@ function dinstall_emacs_plus
     brew tap d12frosted/emacs-plus
 
     # Pre-built binaries (fast, ~1 min)
-    brew install --cask emacs-plus-app # latest release
+    # brew install --cask emacs-plus-app # latest release
 
-    # brew install emacs-plus
+    brew install emacs-plus
 end
 
 # homebrew
 # brew services start d12frosted/emacs-plus/emacs-plus@30
-function binstall-emacs
-    if not test -d "$HOMEBREW_HOME/opt/emacs-plus@30"
-        brew tap d12frosted/emacs-plus
-        brew install emacs-plus@30 --with-spacemacs-icon --with-native-comp
-        brew link emacs-plus@30
-    end
-    if not test -d "/Applications/Emacs.app"
-        ln -s $HOMEBREW_HOME/opt/emacs-plus@30/Emacs.app /Applications
-    end
-end
+# function binstall-emacs
+#     if not test -d "$HOMEBREW_HOME/opt/emacs-plus@30"
+#         brew tap d12frosted/emacs-plus
+#         brew install emacs-plus@30 --with-spacemacs-icon --with-native-comp
+#         brew link emacs-plus@30
+#     end
+#     if not test -d "/Applications/Emacs.app"
+#         ln -s $HOMEBREW_HOME/opt/emacs-plus@30/Emacs.app /Applications
+#     end
+# end
 
 # macvim
 # alias gvim='$ORGANIZATIONS_HOME/__APPLICATIONS/IDES/MacVim.app/Contents/MacOS/Vim -g'

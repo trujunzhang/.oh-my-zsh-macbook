@@ -12,7 +12,7 @@ appId: com.baidu.BaiduMap
       times: 500
       commands:
           - runFlow:
-                file: ./common/flow_common_wait_10s.yaml
+                file: ./common/flow_common_wait_5s.yaml
 
           - tapOn:
                 # point: "550, 1540" # 点击"再领" 按钮
@@ -32,4 +32,4 @@ appId: com.baidu.BaiduMap
                 file: ./baidumap/flow_jump_another_app_in_homepage.yaml
 
           - runFlow:
-                file: ./common/flow_common_wait_5s.yaml
+                file: ./common/flow_common_wait_10s.yaml

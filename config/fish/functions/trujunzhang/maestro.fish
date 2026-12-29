@@ -8,7 +8,7 @@ alias dclean_maestro_studio_tests="rm -rf $HOME/.maestro/tests"
 
 set mobile_device_types moto vivo
 
-function dandroid_adb_search_package
+function dsearch_adb_app_package
     set pkgName $argv[1]
     adb shell pm list packages | grep $pkgName
 end
@@ -116,38 +116,10 @@ alias dmaestro_kuaishou_base_去参与_pos_42="run_maestro_app moto_kuaishou_app
 
 alias dmaestro_google_chrome_close_tabs_9="run_special_device_in_maestro_app moto_google_browser_close_other_tabs google_chrome @moto"
 
-alias dmaestro_moto_aiqiyi_watch_and_return_9="run_special_device_in_maestro_app moto_aiqiyi_only_watch_and_return aiqiyi @moto"
-alias dmaestro_moto_aiqiyi_watch_and_return_自动_8="run_special_device_in_maestro_app moto_aiqiyi_auto_watch_and_return aiqiyi @moto"
-
-alias dmaestro_vivo_aiqiyi_watch_and_return_9="run_special_device_in_maestro_app moto_aiqiyi_only_watch_and_return aiqiyi @vivo"
-alias dmaestro_vivo_aiqiyi_watch_and_return_自动_8="run_special_device_in_maestro_app moto_aiqiyi_auto_watch_and_return aiqiyi @vivo"
-
-alias dmaestro_moto_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap @moto"
-alias dmaestro_vivo_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap @vivo"
-
 alias dmaestro_uc_browser_lite_watch_and_return="run_maestro_app moto_uc_browser_lite_only_watch_and_return uc_browser_lite"
 alias dmaestro_uc_browser_lite_打卡任务_9="run_maestro_app moto_uc_browser_lite_click_ads uc_browser_lite"
 alias dmaestro_vivo_uc_browser_lite_浏览并点击任意广告_1="run_special_device_in_maestro_app vivo_uc_browser_lite_browse_and_click_any_ads uc_browser_lite @vivo"
 alias dmaestro_vivo_uc_browser_lite_看视频轻松赚元宝_2="run_special_device_in_maestro_app vivo_uc_browser_lite_kanshipin_zhuan_yuanbao uc_browser_lite @vivo"
-
-alias dmaestro_mobile_demo_9="run_special_device_in_maestro_app mobile_demo all_apps @moto"
-
-alias dmaestro_moto_yybao_立即签到_qd_1="run_special_device_in_maestro_app moto_yybao_qiandao yybao @moto"
-alias dmaestro_moto_yybao_限时_xsxz_下载_2="run_special_device_in_maestro_app moto_yybao_click_download yybao @moto"
-alias dmaestro_moto_yybao_限时_打开_xsdk_3="run_special_device_in_maestro_app moto_yybao_click_open yybao @moto"
-alias dmaestro_moto_yybao_任务_提现页面_tx_4="run_special_device_in_maestro_app moto_yybao_click_ads_in_tixian_page yybao @moto"
-alias dmaestro_moto_yybao_任务_赚钱页面_zq_5="run_special_device_in_maestro_app moto_yybao_click_ads_in_zhuangqian_page yybao @moto"
-# alias dmaestro_moto_yybao_去下载_6="run_special_device_in_maestro_app moto_yybao_goto_download yybao @moto"
-alias dmaestro_moto_yybao_去浏览_qll_7="run_special_device_in_maestro_app moto_yybao_goto_browser yybao @moto"
-alias dmaestro_moto_yybao_领积分_ljj_8="run_special_device_in_maestro_app moto_yybao_click_lingjifen yybao @moto"
-alias dmaestro_moto_yybao_看视频赚积分_9="run_special_device_in_maestro_app moto_yybao_daily_haoli yybao @moto"
-
-# meituan homepage
-# alias dmaestro_moto_meituan_连续打卡_看x分钟指定视频_21="run_special_device_in_maestro_app moto_meituan_DK_specify_videos meituan @moto"
-# alias dmaestro_moto_meituan_连续打卡_看x个精选视频并点击_22="run_special_device_in_maestro_app moto_meituan_DK_click_videos meituan @moto"
-
-# alias dmaestro_vivo_meituan_连续打卡_看x分钟指定视频_21="run_special_device_in_maestro_app moto_meituan_DK_specify_videos meituan @vivo"
-# alias dmaestro_vivo_meituan_连续打卡_看x个精选视频并点击_22="run_special_device_in_maestro_app moto_meituan_DK_click_videos meituan @vivo"
 
 alias dmaestro_meituan_去完成_pos_11="run_special_device_in_maestro_app moto_meituan_only_watch_and_return meituan @moto"
 alias dmaestro_meituan_看广告赚金币_13="run_special_device_in_maestro_app moto_meituan_kan_ads_zhuan_jinbi meituan @moto"
@@ -158,8 +130,6 @@ alias dmaestro_meituan_浏览好物得金币_17="run_special_device_in_maestro_a
 alias dmaestro_meituan_看视频开广告_18="run_special_device_in_maestro_app moto_meituan_kanshipin_kai_ads meituan @moto"
 alias dmaestro_meituan_点击合作任务_19="run_special_device_in_maestro_app moto_meituan_click_tasks_in_the_grid meituan @moto"
 
-alias dmaestro_moto_all_app_scroll_up_9="run_special_device_in_maestro_app moto_all_apps_scroll_up all_apps @moto"
-
 alias dmaestro_vivo_hongguo_mianfei_duanju_skip_ads_9="run_special_device_in_maestro_app vivo_hongguo_mianfei_duanju_only_watch_and_scroll_up hongguo_mianfei_duanju @vivo"
 
 alias dmaestro_vivo_xigua_shipin_lin_jinbi_9="run_special_device_in_maestro_app vivo_xigua_shipin_watch_and_lin_jinbi xigua_shipin @vivo"
@@ -167,7 +137,29 @@ alias dmaestro_vivo_xigua_shipin_lin_jinbi_9="run_special_device_in_maestro_app 
 for device_type in $mobile_device_types
     set device_tag "@$device_type"
 
+    # all apps
+    alias dmaestro_"$device_type"_all_app_scroll_up_9="run_special_device_in_maestro_app moto_all_apps_scroll_up all_apps $device_tag"
+    alias dmaestro_"$device_type"_mobile_demo_9="run_special_device_in_maestro_app mobile_demo all_apps $device_tag"
+
     # meituan homepage
     alias dmaestro_"$device_type"_meituan_连续打卡_看x分钟指定视频_21 "run_special_device_in_maestro_app moto_meituan_DK_specify_videos meituan $device_tag"
     alias dmaestro_"$device_type"_meituan_连续打卡_看x个精选视频并点击_22 "run_special_device_in_maestro_app moto_meituan_DK_click_videos meituan $device_tag"
+
+    # aiqiyi
+    alias dmaestro_"$device_type"_aiqiyi_watch_and_return_9="run_special_device_in_maestro_app moto_aiqiyi_only_watch_and_return aiqiyi $device_tag"
+    alias dmaestro_"$device_type"_aiqiyi_watch_and_return_自动_8="run_special_device_in_maestro_app moto_aiqiyi_auto_watch_and_return aiqiyi $device_tag"
+
+    # yybao
+    alias dmaestro_"$device_type"_yybao_立即签到_qd_1="run_special_device_in_maestro_app moto_yybao_qiandao yybao $device_tag"
+    alias dmaestro_"$device_type"_yybao_限时_xsxz_下载_2="run_special_device_in_maestro_app moto_yybao_click_download yybao $device_tag"
+    alias dmaestro_"$device_type"_yybao_限时_打开_xsdk_3="run_special_device_in_maestro_app moto_yybao_click_open yybao $device_tag"
+    alias dmaestro_"$device_type"_yybao_任务_提现页面_tx_4="run_special_device_in_maestro_app moto_yybao_click_ads_in_tixian_page yybao $device_tag"
+    alias dmaestro_"$device_type"_yybao_任务_赚钱页面_zq_5="run_special_device_in_maestro_app moto_yybao_click_ads_in_zhuangqian_page yybao $device_tag"
+    # alias dmaestro_moto_yybao_去下载_6="run_special_device_in_maestro_app moto_yybao_goto_download yybao @moto"
+    alias dmaestro_"$device_type"_yybao_去浏览_qll_7="run_special_device_in_maestro_app moto_yybao_goto_browser yybao $device_tag"
+    alias dmaestro_"$device_type"_yybao_领积分_ljj_8="run_special_device_in_maestro_app moto_yybao_click_lingjifen yybao $device_tag"
+    alias dmaestro_"$device_type"_yybao_看视频赚积分_9="run_special_device_in_maestro_app moto_yybao_daily_haoli yybao $device_tag"
+
+    # baidu map
+    alias dmaestro_"$device_type"_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap $device_tag"
 end

@@ -116,7 +116,10 @@ vsExtensionsArray=(
     # =================================
     "expo.vscode-expo-tools"
     "RajdeepChandra.reactnativesnippets"
-    "dsznajder.es7-react-js-snippets"
+
+    # "dsznajder.es7-react-js-snippets"
+    "r5n.es-js-snippets"
+
     "jundat95.react-native-snippet"
     "msjsdiag.vscode-react-native"
 

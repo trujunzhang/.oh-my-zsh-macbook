@@ -9,10 +9,10 @@ appId: com.baidu.BaiduMap
       when:
           true: ${deviceType == "@vivo"}
       commands:
-          - evalScript: ${output.pos_linjifen_again = "550, 12345" }
+          - evalScript: ${output.pos_linjifen_again = "550, 12345" } # 点击"再领" 按钮
 
 - runFlow:
       when:
           true: ${deviceType == "@moto"}
       commands:
-          - evalScript: ${output.pos_linjifen_again = "550, 1540" }
+          - evalScript: ${output.pos_linjifen_again = "550, 1515" } # 点击"再领" 按钮

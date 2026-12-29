@@ -1,5 +1,16 @@
 alias dcd_home="cd $TRUJUNZHANG_DOTFILES_HOME"
 
+function dsearch_homebrew_app_by_name
+    set appName $argv[1]
+    brew search --casks $appName
+end
+
+function dinstall_sikarugir
+    # brew upgrade
+    brew trust Sikarugir-App/sikarugir
+    brew install --cask Sikarugir-App/sikarugir/sikarugir
+end
+
 function dmac_user_link
     echo "link: /Volumes/MacUser/djzhang -> /Volumes/MacOS/Users/djzhang"
 
