@@ -184,9 +184,27 @@ function dapp_link_macos_to_application
         set file_name (path basename $found_file)
         echo "Found file name: $file_name"
         # Use $found_file here for your next steps
-        ln -s "$found_file" "/Applications/$file_name"
-        echo "link to /Applications/$file_name"
+
+        set dest_path "/Applications/$file_name"
+        if [ -L "$dest_path" ]
+            rm "$dest_path"
+        end
+        ln -s "$found_file" "$dest_path"
+        echo "link to $dest_path successfully"
     else
         echo "No matching file found. $found_file"
     end
+end
+
+# MacUserApplications
+# /Volumes/MacUserApplications
+# /Volumes/MacUser/MacUserApplications
+function dapp_create_volumes_MacUserApplications
+    set source_path /Volumes/MacUser/MacUserApplications
+    set dest_path /Volumes/MacUserApplications
+    if [ -L "$dest_path" ]
+        sudo rm "$dest_path"
+    end
+    sudo ln -s "$source_path" "$dest_path"
+    echo "link to $dest_path successfully"
 end

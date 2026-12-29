@@ -1,5 +1,7 @@
 alias dclean_maestro_studio_tests="rm -rf $HOME/.maestro/tests"
 
+set mobile_device_types moto vivo
+
 function dandroid_adb_search_package
     set pkgName $argv[1]
     adb shell pm list packages | grep $pkgName
@@ -135,11 +137,11 @@ alias dmaestro_moto_yybao_领积分_ljj_8="run_special_device_in_maestro_app mot
 alias dmaestro_moto_yybao_看视频赚积分_9="run_special_device_in_maestro_app moto_yybao_daily_haoli yybao @moto"
 
 # meituan homepage
-alias dmaestro_moto_meituan_连续打卡_看x分钟指定视频_21="run_special_device_in_maestro_app moto_meituan_DK_specify_videos meituan @moto"
-alias dmaestro_moto_meituan_连续打卡_看x个精选视频并点击_22="run_special_device_in_maestro_app moto_meituan_DK_click_videos meituan @moto"
+# alias dmaestro_moto_meituan_连续打卡_看x分钟指定视频_21="run_special_device_in_maestro_app moto_meituan_DK_specify_videos meituan @moto"
+# alias dmaestro_moto_meituan_连续打卡_看x个精选视频并点击_22="run_special_device_in_maestro_app moto_meituan_DK_click_videos meituan @moto"
 
-alias dmaestro_vivo_meituan_连续打卡_看x分钟指定视频_21="run_special_device_in_maestro_app moto_meituan_DK_specify_videos meituan @vivo"
-alias dmaestro_vivo_meituan_连续打卡_看x个精选视频并点击_22="run_special_device_in_maestro_app moto_meituan_DK_click_videos meituan @vivo"
+# alias dmaestro_vivo_meituan_连续打卡_看x分钟指定视频_21="run_special_device_in_maestro_app moto_meituan_DK_specify_videos meituan @vivo"
+# alias dmaestro_vivo_meituan_连续打卡_看x个精选视频并点击_22="run_special_device_in_maestro_app moto_meituan_DK_click_videos meituan @vivo"
 
 alias dmaestro_meituan_去完成_pos_11="run_special_device_in_maestro_app moto_meituan_only_watch_and_return meituan @moto"
 alias dmaestro_meituan_看广告赚金币_13="run_special_device_in_maestro_app moto_meituan_kan_ads_zhuan_jinbi meituan @moto"
@@ -155,3 +157,11 @@ alias dmaestro_moto_all_app_scroll_up_9="run_special_device_in_maestro_app moto_
 alias dmaestro_vivo_hongguo_mianfei_duanju_skip_ads_9="run_special_device_in_maestro_app vivo_hongguo_mianfei_duanju_only_watch_and_scroll_up hongguo_mianfei_duanju @vivo"
 
 alias dmaestro_vivo_xigua_shipin_lin_jinbi_9="run_special_device_in_maestro_app vivo_xigua_shipin_watch_and_lin_jinbi xigua_shipin @vivo"
+
+for device_type in $mobile_device_types
+    set device_tag "@$device_type"
+
+    # meituan homepage
+    alias dmaestro_"$device_type"_meituan_连续打卡_看x分钟指定视频_21 "run_special_device_in_maestro_app moto_meituan_DK_specify_videos meituan $device_tag"
+    alias dmaestro_"$device_type"_meituan_连续打卡_看x个精选视频并点击_22 "run_special_device_in_maestro_app moto_meituan_DK_click_videos meituan $device_tag"
+end
