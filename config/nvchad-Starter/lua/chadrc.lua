@@ -9,30 +9,31 @@ local modules = require("configs.chadrc_aux").modules
 local theme_customs = require("configs.chadrc_aux").theme_customs
 
 M.base46 = {
-    -- transparency = true,
-    -- theme = "ayu_light",
-    theme = "rose-pipe",
-    -- theme = "ayu_light",
-    -- theme = "bearded-arc", ---@diagnostic disable-line
+  -- transparency = true,
+  -- theme = "ayu_light",
+  -- theme = "rose-pipe",
+  -- theme = "ayu_light",
+  -- theme = "bearded-arc", ---@diagnostic disable-line
+  theme = "onedark",
 
-    -- integrations = {
-    --     "lspsaga",
-    --     "blankline",
-    --     "cmp",
-    --     "codeactionmenu",
-    --     "dap",
-    --     "devicons",
-    --     "hop",
-    --     "lsp",
-    --     "mason",
-    --     "neogit",
-    --     "notify",
-    --     "nvimtree",
-    --     "rainbowdelimiters",
-    --     "semantic_tokens",
-    --     "todo",
-    --     "whichkey",
-    -- },
+  -- integrations = {
+  --     "lspsaga",
+  --     "blankline",
+  --     "cmp",
+  --     "codeactionmenu",
+  --     "dap",
+  --     "devicons",
+  --     "hop",
+  --     "lsp",
+  --     "mason",
+  --     "neogit",
+  --     "notify",
+  --     "nvimtree",
+  --     "rainbowdelimiters",
+  --     "semantic_tokens",
+  --     "todo",
+  --     "whichkey",
+  -- },
 }
 
 local themed_values = theme_customs[M.base46.theme]
@@ -93,52 +94,52 @@ local themed_values = theme_customs[M.base46.theme]
 -- }
 
 M.ui = {
-    -- lazyload it when there are 1+ buffers
-    tabufline = {
-        enabled = true,
-        lazyload = true,
-        order = { "treeOffset", "buffers", "tabs", "btns" },
-        modules = nil,
-        bufwidth = 21,
-    },
+  -- lazyload it when there are 1+ buffers
+  tabufline = {
+    enabled = true,
+    lazyload = true,
+    order = { "treeOffset", "buffers", "tabs", "btns" },
+    modules = nil,
+    bufwidth = 21,
+  },
 
-    colorify = {
-        enabled = true,
-        mode = "virtual", -- fg, bg, virtual
-        virt_text = "󱓻 ",
-        highlight = { hex = true, lspvars = true },
-    },
+  colorify = {
+    enabled = true,
+    mode = "virtual", -- fg, bg, virtual
+    virt_text = "󱓻 ",
+    highlight = { hex = true, lspvars = true },
+  },
 
-    statusline = {
-        enabled = true,
-        theme = "minimal",
-        separator_style = "round",
-        order = {
-            "mode",
-            "git",
-            "%=",
-            "lsp_msg",
-            -- "codeium",
-            "%=",
-            "diagnostics",
-            "cwd",
-            -- "cursor",
-        },
-        modules = {
-            codeium = function()
-                local codeium_vtx = require('codeium.virtual_text')
-                if codeium_vt then
-                    -- local status = require('codeium.virtual_text').status()
-                    -- local status = require('codeium.virtual_text').status_string()
-                    -- if status then
-                    --     return "%#Codeium#" .. status
-                    -- end
-                end
-
-                return "%##"
-            end,
-        },
+  statusline = {
+    enabled = true,
+    theme = "minimal",
+    separator_style = "round",
+    order = {
+      "mode",
+      "git",
+      "%=",
+      "lsp_msg",
+      -- "codeium",
+      "%=",
+      "diagnostics",
+      "cwd",
+      -- "cursor",
     },
+    modules = {
+      -- codeium = function()
+      --     local codeium_vtx = require('codeium.virtual_text')
+      --     if codeium_vt then
+      --         -- local status = require('codeium.virtual_text').status()
+      --         -- local status = require('codeium.virtual_text').status_string()
+      --         -- if status then
+      --         --     return "%#Codeium#" .. status
+      --         -- end
+      --     end
+      --
+      --     return "%##"
+      -- end,
+    },
+  },
 }
 
 return M
