@@ -2,12 +2,44 @@ require "nvchad.mappings"
 
 -- add yours here
 
+-- Disable mappings
+local nomap = vim.keymap.del
+
+nomap("n", "<leader>b")
+
 local map = vim.keymap.set
 
 map("n", ";", ":", { desc = "CMD enter command mode" })
 map("i", "jk", "<ESC>")
 
 -- map({ "n", "i", "v" }, "<C-s>", "<cmd> w <cr>")
+
+-- tabufline
+map("n", "<leader>be", "<cmd>enew<CR>", { desc = "buffer new" })
+map("n", "<leader>bp", function()
+    require("nvchad.tabufline").prev()
+end, { desc = "buffer previous" })
+map("n", "<leader>bn", function()
+    require("nvchad.tabufline").next()
+end, { desc = "buffer next" })
+map("n", "<leader>bx", function()
+    require("nvchad.tabufline").close_buffer()
+end, { desc = "buffer close" })
+map("n", "<leader>bo", function()
+    require("nvchad.tabufline").closeAllBufs(false)
+end, { desc = "buffer close others" })
+map("n", "<leader>bl", function()
+    require("nvchad.tabufline").closeBufs_at_direction "left"
+end, { desc = "buffer close left" })
+map("n", "<leader>br", function()
+    require("nvchad.tabufline").closeBufs_at_direction "right"
+end, { desc = "buffer close right" })
+for i = 1, 9, 1 do
+    vim.keymap.set("n", string.format("<leader>%s", i), function()
+        -- vim.keymap.set("n", string.format("<leader>b%s", i), function()
+        vim.api.nvim_set_current_buf(vim.t.bufs[i])
+    end, { desc = string.format(" switch buffer %s", i), silent = true })
+end
 
 -- Quit or exit neovim, easier than to do <leader>qq
 -- vim.keymap.set({ "n", "v", "i" }, "<M-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
@@ -37,4 +69,3 @@ vim.keymap.set("v", "gl", "$h", { desc = "[P]Go to the end of the line" })
 -- Optional: Map Ctrl+/ or <leader>/ to toggle comments using built-in 'gc'
 vim.keymap.set("n", "<leader>/", "gcc", { remap = true, desc = "Toggle comment line" })
 vim.keymap.set("v", "<leader>/", "gc", { remap = true, desc = "Toggle comment selection" })
-

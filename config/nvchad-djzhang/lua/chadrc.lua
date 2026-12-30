@@ -1,58 +1,66 @@
--- This file needs to have same structure as nvconfig.lua 
+-- This file needs to have same structure as nvconfig.lua
 -- https://github.com/NvChad/ui/blob/v3.0/lua/nvconfig.lua
--- Please read that file to know all available options :( 
+-- Please read that file to know all available options :(
 
 ---@type ChadrcConfig
 local M = {}
 
 M.base46 = {
-	-- theme = "onedark",
-	-- theme = "onelight",
-	-- theme = "catppuccin",
+    -- theme = "onedark",
+    -- theme = "onelight",
+    -- theme = "catppuccin",
 
-	-- hl_override = {
-	-- 	Comment = { italic = true },
-	-- 	["@comment"] = { italic = true },
-	-- },
+    -- hl_override = {
+    -- 	Comment = { italic = true },
+    -- 	["@comment"] = { italic = true },
+    -- },
 
-theme = "flex-light", -- replace with your light theme
---   transparency = true,
+    theme = "eldritch", -- replace with your light theme
+    --   transparency = true,
 
---   hl_override = {
---     Visual = {
---       bg = "#d8dee9", -- light gray-blue highlight; adjust hex to taste
---     },
---     -- Optional: restore cursor line and search highlights if also missing
---     CursorLine = {
---       bg = "#eceff4",
---     },
---     Search = {
---       bg = "#ebcb8b",
---       fg = "#2e3440",
---     },
---   },
+    --   hl_override = {
+    --     Visual = {
+    --       bg = "#d8dee9", -- light gray-blue highlight; adjust hex to taste
+    --     },
+    --     -- Optional: restore cursor line and search highlights if also missing
+    --     CursorLine = {
+    --       bg = "#eceff4",
+    --     },
+    --     Search = {
+    --       bg = "#ebcb8b",
+    --       fg = "#2e3440",
+    --     },
+    --   },
 
-hl_override = {
-    -- "one_bg" or "one_bg2" dynamically pulls a subtle shade from your active theme [1.2.3, 1.2.5]
-    CursorLine = { bg = "#ff0000" },
-	Visual = {
-      bg = "#00ff00", -- optional: fixes visual mode row selection if also missing
+    hl_override = {
+        -- "one_bg" or "one_bg2" dynamically pulls a subtle shade from your active theme [1.2.3, 1.2.5]
+        CursorLine = { bg = "#ff0000" },
+        Visual = {
+            bg = "#00ff00", -- optional: fixes visual mode row selection if also missing
+        },
+        TelescopeSelection = {
+            bg = "#dcdcdc", -- Set a darker gray/accent hex that stands out on your light bg
+            fg = "#000000", -- Optional: ensure text stays readable
+            bold = true,
+        },
     },
-  TelescopeSelection = {
-      bg = "#dcdcdc", -- Set a darker gray/accent hex that stands out on your light bg
-      fg = "#000000", -- Optional: ensure text stays readable
-      bold = true,
-    },
-
-  },
-
 }
 
-M.nvdash = { load_on_startup = true }
+M.nvdash = {
+    load_on_startup = true,
+    header = {
+        "                                  ",
+        "            NVChad                ",
+        "                                  ",
+        "                                  ",
+        "        djzhang' nvchad           ",
+        "                                  ",
+    },
+}
 M.ui = {
-      tabufline = {
-         lazyload = false
-     }
+    tabufline = {
+        lazyload = false,
+    },
 }
 
 return M
