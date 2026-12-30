@@ -10,6 +10,9 @@ export HOMEBREW_API_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottle
 export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles"
 
 brew_apps=(
+    "homerow"
+    "telegram-desktop"
+
     "microsoft-edge"
 
     "firefox"

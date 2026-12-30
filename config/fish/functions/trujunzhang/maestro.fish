@@ -65,6 +65,21 @@ function run_maestro_app --argument-names fileName appName envKey1 envValue1 env
     end
 end
 
+function run_with_buttonIndex_in_maestro_app --argument-names fileName appName deviceType buttonIndex
+    set -l appId (dict get appIds $appName)
+    set -l deviceId (dict get deviceIds $deviceType)
+
+    info_red_color " 🎉 appName is <$appName>"
+    info_red_color " 🎉 appId is <$appId>"
+    info_red_color " 🎉 deviceType is <$deviceType>"
+    info_red_color " 🎉 deviceId is <$deviceId>"
+    info_red_color " 🎉 buttonIndex is <$buttonIndex>"
+
+    set file_path $TRUJUNZHANG_DOTFILES_HOME/config/Maestro/"$fileName".yaml
+
+    maestro --device $deviceId test -e appId=$appId -e deviceType=$deviceType -e buttonIndex=$buttonIndex "$file_path"
+end
+
 function run_special_device_in_maestro_app --argument-names fileName appName deviceType
     set -l appId (dict get appIds $appName)
     set -l deviceId (dict get deviceIds $deviceType)
@@ -160,4 +175,10 @@ for device_type in $mobile_device_types
 
     # baidu map
     alias dmaestro_"$device_type"_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap $device_tag"
+
+    # uc-browser lite
+    alias dmaestro_"$device_type"_uc_browser_lite_打卡_完成看视频广告_49="run_with_buttonIndex_in_maestro_app moto_uc_browser_lite_DK_wanchen_kanshipin uc_browser_lite $device_tag 3"
+    alias dmaestro_"$device_type"_uc_browser_lite_打卡_完成看视频广告_39="run_with_buttonIndex_in_maestro_app moto_uc_browser_lite_DK_wanchen_kanshipin uc_browser_lite $device_tag 2"
+    alias dmaestro_"$device_type"_uc_browser_lite_打卡_完成看视频广告_29="run_with_buttonIndex_in_maestro_app moto_uc_browser_lite_DK_wanchen_kanshipin uc_browser_lite $device_tag 1"
+
 end

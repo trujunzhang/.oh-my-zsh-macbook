@@ -1,0 +1,14 @@
+appId: com.ucmobile.lite
+# 今日打卡任务
+# 完成看视频广告
+---
+# - repeat:
+#       times: 500
+#       commands:
+
+- repeat:
+      while:
+          visible:
+              text: ".*完成看视频广告.*"
+          - runFlow:
+                file: ./uc_browser/flow_dk_task_kan_shipin.yaml

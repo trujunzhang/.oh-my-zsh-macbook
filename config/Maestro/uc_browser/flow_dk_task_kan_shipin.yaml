@@ -1,0 +1,53 @@
+appId: com.ucmobile.lite
+# 今日打卡任务
+# 完成看视频广告
+---
+- runFlow:
+      when:
+          visible:
+              text: ".*完成看视频广告.*"
+          notVisible:
+              text: ".*去完成任务.*"
+      commands:
+          - tapOn:
+                # leftOf: ".*完成看视频广告.*"
+                text: ".*去完成.*"
+                index: ${buttonIndex || 0 }
+                # index: 2
+                optional: true
+
+- extendedWaitUntil:
+      visible:
+          text: ".*去完成任务.*"
+      timeout: 1800000
+
+- tapOn:
+      text: ".*去完成任务.*"
+      optional: true
+
+- runFlow:
+      file: ./common/flow_common_wait_5s.yaml
+
+- tapOn:
+      point: "600, 1200"
+
+- tapOn:
+      point: "600, 1400"
+
+# - tapOn:
+#       text: ".*点击跳转拿奖励.*"
+#       optional: true
+
+- runFlow:
+      file: ./common/flow_common_25s_and_return_app.yaml
+      env:
+          appId: "com.ucmobile.lite"
+          step: 2
+          needReturn: "true"
+
+- tapOn:
+      text: ".*跳过.*"
+      optional: true
+
+- runFlow:
+      file: ./common/flow_common_wait_5s.yaml
