@@ -5,7 +5,8 @@ local formatters_by_ft = {
     -- c = { "clang_format" },
     -- go = { "gofumpt" },
     -- cs = { "csharpier" },
-    yaml = { "yamlfmt" },
+    yaml = { "prettier" },
+    -- yaml = { "yamlfmt" },
     css = { "prettier" },
     flow = { "prettier" },
     graphql = { "prettier" },
@@ -19,6 +20,8 @@ local formatters_by_ft = {
     typescript = { "prettier" },
     typescriptreact = { "prettier" },
     vue = { "prettier" },
+    sh = { "shfmt" },
+    bash = { "shfmt" },
 }
 
 ---@type NvPluginSpec
@@ -40,5 +43,24 @@ return {
         --     return { timeout_ms = 3000, lsp_format = "fallback" }
         -- end,
         formatters_by_ft = formatters_by_ft,
+
+
+  format_on_save = {
+    -- These options will be passed to conform.format()
+    timeout_ms = 1500,
+    lsp_fallback = true,
+  },
+
+
+  formatters = {
+    prettier = {
+      prepend_args = { "--tab-width", "4" },
+    },
+    stylua = {
+      prepend_args = { "--indent-type", "Spaces", "--indent-width", "4" },
+    },
+  },
+
+
     },
 }

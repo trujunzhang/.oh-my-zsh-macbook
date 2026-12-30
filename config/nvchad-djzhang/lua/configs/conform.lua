@@ -6,7 +6,8 @@ local options = {
     -- c = { "clang_format" },
     -- go = { "gofumpt" },
     -- cs = { "csharpier" },
-    yaml = { "yamlfmt" },
+    yaml = { "prettier" },
+    -- yaml = { "yamlfmt" },
     css = { "prettier" },
     flow = { "prettier" },
     graphql = { "prettier" },
@@ -20,13 +21,24 @@ local options = {
     typescript = { "prettier" },
     typescriptreact = { "prettier" },
     vue = { "prettier" },
+    sh = { "shfmt" },
+    bash = { "shfmt" },
   },
 
-  -- format_on_save = {
-  --   -- These options will be passed to conform.format()
-  --   timeout_ms = 500,
-  --   lsp_fallback = true,
-  -- },
+  formatters = {
+    prettier = {
+      prepend_args = { "--tab-width", "4" },
+    },
+    stylua = {
+      prepend_args = { "--indent-type", "Spaces", "--indent-width", "4" },
+    },
+  },
+
+  format_on_save = {
+    -- These options will be passed to conform.format()
+    timeout_ms = 1500,
+    lsp_fallback = true,
+  },
 }
 
 return options

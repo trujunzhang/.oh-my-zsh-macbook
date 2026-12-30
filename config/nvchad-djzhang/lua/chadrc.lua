@@ -8,12 +8,44 @@ local M = {}
 M.base46 = {
 	-- theme = "onedark",
 	-- theme = "onelight",
-	theme = "flex-light",
+	-- theme = "catppuccin",
 
 	-- hl_override = {
 	-- 	Comment = { italic = true },
 	-- 	["@comment"] = { italic = true },
 	-- },
+
+theme = "flex-light", -- replace with your light theme
+--   transparency = true,
+
+--   hl_override = {
+--     Visual = {
+--       bg = "#d8dee9", -- light gray-blue highlight; adjust hex to taste
+--     },
+--     -- Optional: restore cursor line and search highlights if also missing
+--     CursorLine = {
+--       bg = "#eceff4",
+--     },
+--     Search = {
+--       bg = "#ebcb8b",
+--       fg = "#2e3440",
+--     },
+--   },
+
+hl_override = {
+    -- "one_bg" or "one_bg2" dynamically pulls a subtle shade from your active theme [1.2.3, 1.2.5]
+    CursorLine = { bg = "#ff0000" },
+	Visual = {
+      bg = "#00ff00", -- optional: fixes visual mode row selection if also missing
+    },
+  TelescopeSelection = {
+      bg = "#dcdcdc", -- Set a darker gray/accent hex that stands out on your light bg
+      fg = "#000000", -- Optional: ensure text stays readable
+      bold = true,
+    },
+
+  },
+
 }
 
 M.nvdash = { load_on_startup = true }

@@ -73,6 +73,7 @@ brew_apps_arm=(
     # language format
     "stylua" "stylua"
     "yamlfmt" "yamlfmt"
+    "shfmt" "shfmt"
 
     "asdf" "asdf"
     "fzf" "fzf"
