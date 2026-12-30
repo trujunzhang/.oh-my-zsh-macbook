@@ -373,7 +373,8 @@ if.app-id = 'org.filezilla-project.filezilla'
 run = 'move-node-to-workspace S'
 
 [[on-window-detected]]
-if.app-id = 'com.cocoatech.PathFinder'
+# Commander One
+if.app-id = 'com.eltima.cmd1'
 run = 'move-node-to-workspace S'
 
 [[on-window-detected]]

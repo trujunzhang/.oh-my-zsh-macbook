@@ -69,6 +69,7 @@ alias vd='nvim' # default Neovim config
 # alias vb='NVIM_APPNAME=nvchad-Backup nvim' # Standard neovim
 alias t='NVIM_APPNAME=nvchad-Starter nvim' # Standard neovim
 alias b='NVIM_APPNAME=neovim-linkarzu nvim' # Standard neovim
+alias j='NVIM_APPNAME=neovim-djzhang nvim' # Standard neovim
 
 # alias uw='NVIM_APPNAME=nvchad-wSedlacek neovide' # NvChad
 # alias un='NVIM_APPNAME=nvim-2kabhishek neovide' # Standard neovim

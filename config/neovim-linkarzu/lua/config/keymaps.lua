@@ -11,6 +11,9 @@ local M = {}
 --     end, { desc = "Lazygit (Root Dir)" })
 -- end
 
+-- Quit or exit neovim, easier than to do <leader>qq
+-- vim.keymap.set({ "n", "v", "i" }, "<M-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
+vim.keymap.set({ "n", "v", "i" }, "<C-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
 
 vim.keymap.set("n", "<leader>yf", "<cmd>%y+<cr>", { desc = "Copy Whole File", silent = true })
 
