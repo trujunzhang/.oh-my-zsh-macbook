@@ -89,9 +89,8 @@ set -g -x ROSETTA_ADVERTISE_AVX 1
 # set -g -x NDK_CCACHE sccache
 set -g -x ANDROID_NDK_HOME $HOME/Library/Android/sdk/ndk/25.1.8937393
 
-# export HOMEBREW_CASK_OPTS="--appdir=$HOME/Applications"
-
 set -g -x HOMEBREW_CASK_OPTS "--appdir=$HOME/Applications"
+set -g -x HOMEBREW_NO_ASK 1
 
 # set -g -x HOMEBREW_BOTTLE_DOMAIN "https://mirrors.aliyun.com/homebrew/homebrew-bottles"
 # set -g -x HOMEBREW_API_DOMAIN "https://mirrors.aliyun.com/homebrew/homebrew-bottles/api"
@@ -266,6 +265,10 @@ end
 
 if [ -f $HOME/.config/fish/functions/trujunzhang/macos.fish ]
     source $HOME/.config/fish/functions/trujunzhang/macos.fish
+end
+
+if [ -f $HOME/.config/fish/functions/trujunzhang/clean.fish ]
+    source $HOME/.config/fish/functions/trujunzhang/clean.fish
 end
 
 # https://rvm.io/integration/fish

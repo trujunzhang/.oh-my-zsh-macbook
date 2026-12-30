@@ -162,9 +162,6 @@ alias yupdate='ncu -u'
 alias ypodi='npx pod-install'
 alias podSpacsUpdate='cd /Volumes/MacDevelop/.cocoapods/Specs && git pull'
 
-# npm clean
-alias nclear="npm cache clear --force"
-
 # npm sketch-app
 alias npmrr="npm run sketch:render"
 
@@ -661,9 +658,6 @@ end
 
 alias open_ieatta_android_release_fold="open $ORGANIZATIONS_HOME/__CODING/WORKING/ieatta-three-apps/android/app/build/outputs/apk/production/release"
 alias dinstall_ieatta_android_release="adb install $ORGANIZATIONS_HOME/__CODING/WORKING/ieatta-three-apps/android/app/build/outputs/apk/production/release/app-production-release.apk"
-
-# python
-alias pip_clean_cache="pip cache purge"
 
 alias h="nix run ~/Documents/Organizations/TRUJUNZHANG/_oh-my-zsh-macbook/config/neovim-flake-gvolpe --"
 alias d="nix run ~/Documents/Organizations/TRUJUNZHANG/_oh-my-zsh-macbook/config/neovim-flake-gvolpe --"

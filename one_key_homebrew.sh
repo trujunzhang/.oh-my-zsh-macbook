@@ -70,7 +70,9 @@ brew_apps_arm=(
     "lua-language-server" "lua-language-server"
     "tree-sitter-cli" "tree-sitter-cli"
 
+    # language format
     "stylua" "stylua"
+    "yamlfmt" "yamlfmt"
 
     "asdf" "asdf"
     "fzf" "fzf"

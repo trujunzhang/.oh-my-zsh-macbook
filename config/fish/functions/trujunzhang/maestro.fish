@@ -4,8 +4,6 @@ function dinstall_homebrew_maestro
     brew install mobile-dev-inc/tap/maestro
 end
 
-alias dclean_maestro_studio_tests="rm -rf $HOME/.maestro/tests"
-
 set mobile_device_types moto vivo
 
 function dsearch_adb_app_package

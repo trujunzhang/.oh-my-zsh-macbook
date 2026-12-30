@@ -184,12 +184,13 @@ function link_config_fold {
 
     # directoryLink  "config(nvim)"     "$TRUJUNZHANG_DOTFILES_HOME/config/nvim"       "$HOME/.config/nvim/lua/custom"         "delete"
     # directoryLink  "config(nvim)"     "$TRUJUNZHANG_DOTFILES_HOME/config/nvim-BrunoKrugel"       "$HOME/.config/nvim"          "delete"
+
     # nvim
+    directoryLink "config(nvim-starter)" "$TRUJUNZHANG_DOTFILES_HOME/config/nvchad-Starter" "$HOME/.config/nvchad-Starter" "delete"
     directoryLink "config(neovim-linkarzu)" "$TRUJUNZHANG_DOTFILES_HOME/config/neovim-linkarzu" "$HOME/.config/neovim-linkarzu" "delete"
     directoryLink "nvim(snippets for 'neovim-linkarzu')" "$TRUJUNZHANG_DOTFILES_HOME/config/nvim-snippets/debug-snippets" "$HOME/.config/neovim-linkarzu/snippets"
 
     # directoryLink "config(nvim_lazy)" "$TRUJUNZHANG_DOTFILES_HOME/config/nvim-lazy" "$HOME/.config/nvim" "delete"
-    # directoryLink "config(nvim)" "$TRUJUNZHANG_DOTFILES_HOME/config/nvchad-Starter" "$HOME/.config/nvchad-Starter" "delete"
     # directoryLink "config(nvim)" "$TRUJUNZHANG_DOTFILES_HOME/config/nvchad-Starter" "$HOME/.config/nvchad-Backup" "delete"
     # directoryLink "config(nvim)" "$TRUJUNZHANG_DOTFILES_HOME/config/nvchad-wSedlacek" "$HOME/.config/nvchad-wSedlacek" "delete"
     # directoryLink "config(nvim)" "$TRUJUNZHANG_DOTFILES_HOME/config/nvchad-mgastonportillo" "$HOME/.config/nvchad-mgastonportillo" "delete"
@@ -518,8 +519,8 @@ function link_mac_user {
     HOME_MACGAME_PATH="/Volumes/MacGame"
     HOME_MAC_CACHE_PATH="/Volumes/MacGame/MacCache"
 
-    directoryLink "app(google chrome)" "$HOME/Applications/Google Chrome.app" "/Applications/Google Chrome.app"
-    directoryLink "app(brave nightly)" "$HOME/Applications/Browser Nightly.app" "/Applications/Browser Nightly.app"
+    # directoryLink "app(google chrome)" "$HOME/Applications/Google Chrome.app" "/Applications/Google Chrome.app"
+    # directoryLink "app(brave nightly)" "$HOME/Applications/Browser Nightly.app" "/Applications/Browser Nightly.app"
 
     # infuse
     directoryLink "Parallels(vm)" "$HOME_MACGAME_PATH/Parallels" "$HOME/Parallels"
