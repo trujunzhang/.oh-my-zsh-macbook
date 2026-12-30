@@ -35,15 +35,30 @@ M.base46 = {
 
     hl_override = {
         -- "one_bg" or "one_bg2" dynamically pulls a subtle shade from your active theme [1.2.3, 1.2.5]
-        CursorLine = { bg = "#ff0000" },
-        Visual = {
-            bg = "#00ff00", -- optional: fixes visual mode row selection if also missing
-        },
-        TelescopeSelection = {
-            bg = "#dcdcdc", -- Set a darker gray/accent hex that stands out on your light bg
-            fg = "#000000", -- Optional: ensure text stays readable
-            bold = true,
-        },
+        -- CursorLine = { bg = "#ff0000" },
+        -- Visual = {
+        --     bg = "#00ff00", -- optional: fixes visual mode row selection if also missing
+        -- },
+        -- TelescopeSelection = {
+        --     bg = "#dcdcdc", -- Set a darker gray/accent hex that stands out on your light bg
+        --     fg = "#000000", -- Optional: ensure text stays readable
+        --     bold = true,
+        -- },
+
+        -- Targets JSON, YAML, and Lua table keys
+        ["@property"] = { fg = "#e06c75" },
+        ["@field"] = { fg = "#e06c75" },
+
+        -- Fallback for older/non-treesitter syntax or specific filetypes (like YAML/TOML)
+        ["@label"] = { fg = "#e06c75" },
+        Identifier = { fg = "#e06c75" },
+
+        ["@variable"] = { fg = "#e06c75" }, -- Standard variables
+        ["@variable.builtin"] = { fg = "#e5c07b" }, -- Built-in variables (self, this)
+        ["@variable.parameter"] = { fg = "#d19a66" }, -- Function parameters
+        ["@variable.member"] = { fg = "#61afef" }, -- Object/struct fields
+        ["@lsp.type.variable"] = { fg = "#e06c75" }, -- LSP semantic variables
+
         RainbowDelimiterRed = { fg = "#e06c75" },
         RainbowDelimiterYellow = { fg = "#e5c07b" },
         RainbowDelimiterBlue = { fg = "#61afef" },

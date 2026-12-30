@@ -17,7 +17,7 @@ appId: com.sankuai.meituan
                 file: ./common/flow_common_25s_and_return_app.yaml
                 env:
                     appId: "com.sankuai.meituan"
-                    step: 1
+                    step: 2
                     needReturn: "true"
 
           - runFlow:
