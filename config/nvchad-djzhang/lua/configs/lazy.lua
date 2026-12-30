@@ -12,6 +12,12 @@ return {
         },
     },
 
+    -- Add this block to disable config auto-reloading and notifications
+    change_detection = {
+        enabled = false,
+        notify = false,
+    },
+
     performance = {
         rtp = {
             disabled_plugins = {

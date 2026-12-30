@@ -16,7 +16,8 @@ M.base46 = {
     -- },
 
     theme = "eldritch", -- replace with your light theme
-    --   transparency = true,
+
+    transparency = true,
 
     --   hl_override = {
     --     Visual = {
@@ -43,6 +44,13 @@ M.base46 = {
             fg = "#000000", -- Optional: ensure text stays readable
             bold = true,
         },
+        RainbowDelimiterRed = { fg = "#e06c75" },
+        RainbowDelimiterYellow = { fg = "#e5c07b" },
+        RainbowDelimiterBlue = { fg = "#61afef" },
+        RainbowDelimiterOrange = { fg = "#d19a66" },
+        RainbowDelimiterGreen = { fg = "#98c379" },
+        RainbowDelimiterViolet = { fg = "#c678dd" },
+        RainbowDelimiterCyan = { fg = "#56b6c2" },
     },
 }
 
