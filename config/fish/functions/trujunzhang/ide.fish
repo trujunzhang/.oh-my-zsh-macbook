@@ -68,6 +68,7 @@ alias vd='nvim' # default Neovim config
 # alias c='NVIM_APPNAME=nvim-craftzdog nvim' # Standard neovim
 # alias vb='NVIM_APPNAME=nvchad-Backup nvim' # Standard neovim
 alias t='NVIM_APPNAME=nvchad-Starter nvim' # Standard neovim
+alias k='NVIM_APPNAME=nvchad-djzhang nvim' # Standard neovim
 alias b='NVIM_APPNAME=neovim-linkarzu nvim' # Standard neovim
 alias j='NVIM_APPNAME=neovim-djzhang nvim' # Standard neovim
 

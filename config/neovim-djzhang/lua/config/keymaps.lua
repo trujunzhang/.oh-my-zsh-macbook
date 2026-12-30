@@ -11,11 +11,6 @@ local M = {}
 --     end, { desc = "Lazygit (Root Dir)" })
 -- end
 
--- Quit or exit neovim, easier than to do <leader>qq
--- vim.keymap.set({ "n", "v", "i" }, "<M-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
-vim.keymap.set({ "n", "v", "i" }, "<C-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
-
-vim.keymap.set("n", "<leader>yf", "<cmd>%y+<cr>", { desc = "Copy Whole File", silent = true })
 
 -- switch buffers with bufferline
 vim.keymap.set("n", "<leader>1", "<cmd>BufferLineGoToBuffer 1<cr>", { desc = "Switch to Buffer 1", silent = true })
@@ -28,6 +23,11 @@ vim.keymap.set("n", "<leader>6", "<cmd>BufferLineGoToBuffer 6<cr>", { desc = "Sw
 -- tabs toggle
 vim.keymap.set("n", "<leader><Tab>", "<cmd>b#<cr>", { desc = " Tab Previous", silent = true })
 
+-- Quit or exit neovim, easier than to do <leader>qq
+-- vim.keymap.set({ "n", "v", "i" }, "<M-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
+vim.keymap.set({ "n", "v", "i" }, "<C-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
+
+vim.keymap.set("n", "<leader>yf", "<cmd>%y+<cr>", { desc = "Copy Whole File", silent = true })
 
 -- -- use kj to exit insert mode
 -- -- I auto save with

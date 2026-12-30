@@ -8,3 +8,29 @@ map("n", ";", ":", { desc = "CMD enter command mode" })
 map("i", "jk", "<ESC>")
 
 -- map({ "n", "i", "v" }, "<C-s>", "<cmd> w <cr>")
+
+
+-- Quit or exit neovim, easier than to do <leader>qq
+-- vim.keymap.set({ "n", "v", "i" }, "<M-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
+vim.keymap.set({ "n", "v", "i" }, "<C-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
+
+vim.keymap.set("n", "<leader>yf", "<cmd>%y+<cr>", { desc = "Copy Whole File", silent = true })
+
+-- -- use kj to exit insert mode
+-- -- I auto save with
+-- --  ~/github/dotfiles-latest/neovim/neobean/lua/plugins/auto-save.lua
+vim.keymap.set("i", "kj", "<ESC>", { desc = "[P]Exit insert mode with kj" })
+
+-- use gh to move to the beginning of the line in normal mode
+-- use gl to move to the end of the line in normal mode
+vim.keymap.set({ "n", "v" }, "gh", "^", { desc = "[P]Go to the beginning line" })
+vim.keymap.set({ "n", "v" }, "gl", "$", { desc = "[P]go to the end of the line" })
+--
+-- I'm switching from gh to H and gl to L so that I can also use the same
+-- bindings in tmux copy mode, because I can't use gh and gl there, I tried
+-- Nope, disabled this as I use them for telescope buffers and snipe
+-- vim.keymap.set({ "n", "v" }, "H", "^", { desc = "[P]Go to the beginning line" })
+-- vim.keymap.set({ "n", "v" }, "L", "$", { desc = "[P]go to the end of the line" })
+
+-- In visual mode, after going to the end of the line, come back 1 character
+vim.keymap.set("v", "gl", "$h", { desc = "[P]Go to the end of the line" })
