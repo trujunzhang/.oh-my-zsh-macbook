@@ -1,7 +1,0 @@
-{ ... }:
-
-{
-  imports = [
-    ./nvimtreelua.nix
-  ];
-}
