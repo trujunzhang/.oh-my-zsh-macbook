@@ -9,7 +9,6 @@ map("i", "jk", "<ESC>")
 
 -- map({ "n", "i", "v" }, "<C-s>", "<cmd> w <cr>")
 
-
 -- Quit or exit neovim, easier than to do <leader>qq
 -- vim.keymap.set({ "n", "v", "i" }, "<M-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
 vim.keymap.set({ "n", "v", "i" }, "<C-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
@@ -34,3 +33,8 @@ vim.keymap.set({ "n", "v" }, "gl", "$", { desc = "[P]go to the end of the line" 
 
 -- In visual mode, after going to the end of the line, come back 1 character
 vim.keymap.set("v", "gl", "$h", { desc = "[P]Go to the end of the line" })
+
+-- Optional: Map Ctrl+/ or <leader>/ to toggle comments using built-in 'gc'
+vim.keymap.set("n", "<leader>/", "gcc", { remap = true, desc = "Toggle comment line" })
+vim.keymap.set("v", "<leader>/", "gc", { remap = true, desc = "Toggle comment selection" })
+

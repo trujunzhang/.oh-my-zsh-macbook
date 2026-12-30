@@ -28,7 +28,6 @@ vim.keymap.set("n", "<leader>6", "<cmd>BufferLineGoToBuffer 6<cr>", { desc = "Sw
 -- tabs toggle
 vim.keymap.set("n", "<leader><Tab>", "<cmd>b#<cr>", { desc = " Tab Previous", silent = true })
 
-
 -- -- use kj to exit insert mode
 -- -- I auto save with
 -- --  ~/github/dotfiles-latest/neovim/neobean/lua/plugins/auto-save.lua
@@ -47,8 +46,6 @@ vim.keymap.set({ "n", "v" }, "gl", "$", { desc = "[P]go to the end of the line" 
 
 -- In visual mode, after going to the end of the line, come back 1 character
 vim.keymap.set("v", "gl", "$h", { desc = "[P]Go to the end of the line" })
-
-
 
 -- HACK: Upload images from Neovim to Imgur
 -- https://youtu.be/Lzl_0SzbUBo
@@ -89,6 +86,6 @@ vim.keymap.set("n", "<leader>io", function()
     end
 end, { desc = "[P](macOS) Open image under cursor in Preview" })
 
-
-
-
+-- Optional: Map Ctrl+/ or <leader>/ to toggle comments using built-in 'gc'
+vim.keymap.set("n", "<leader>/", "gcc", { remap = true, desc = "Toggle comment line" })
+vim.keymap.set("v", "<leader>/", "gc", { remap = true, desc = "Toggle comment selection" })

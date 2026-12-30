@@ -11,7 +11,6 @@ local M = {}
 --     end, { desc = "Lazygit (Root Dir)" })
 -- end
 
-
 -- switch buffers with bufferline
 vim.keymap.set("n", "<leader>1", "<cmd>BufferLineGoToBuffer 1<cr>", { desc = "Switch to Buffer 1", silent = true })
 vim.keymap.set("n", "<leader>2", "<cmd>BufferLineGoToBuffer 2<cr>", { desc = "Switch to Buffer 2", silent = true })
@@ -47,8 +46,6 @@ vim.keymap.set({ "n", "v" }, "gl", "$", { desc = "[P]go to the end of the line" 
 
 -- In visual mode, after going to the end of the line, come back 1 character
 vim.keymap.set("v", "gl", "$h", { desc = "[P]Go to the end of the line" })
-
-
 
 -- HACK: Upload images from Neovim to Imgur
 -- https://youtu.be/Lzl_0SzbUBo
@@ -89,6 +86,6 @@ vim.keymap.set("n", "<leader>io", function()
     end
 end, { desc = "[P](macOS) Open image under cursor in Preview" })
 
-
-
-
+-- Optional: Map Ctrl+/ or <leader>/ to toggle comments using built-in 'gc'
+vim.keymap.set("n", "<leader>/", "gcc", { remap = true, desc = "Toggle comment line" })
+vim.keymap.set("v", "<leader>/", "gc", { remap = true, desc = "Toggle comment selection" })
