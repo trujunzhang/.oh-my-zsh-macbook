@@ -46,12 +46,12 @@ M.base46 = {
         -- },
 
         -- Targets JSON, YAML, and Lua table keys
-        ["@property"] = { fg = "#e06c75" },
-        ["@field"] = { fg = "#e06c75" },
+        ["@property"] = { fg = "nord_blue" },
+        ["@field"] = { fg = "nord_blue" },
 
         -- Fallback for older/non-treesitter syntax or specific filetypes (like YAML/TOML)
-        ["@label"] = { fg = "#e06c75" },
-        Identifier = { fg = "#e06c75" },
+        ["@label"] = { fg = "nord_blue" },
+        Identifier = { fg = "nord_blue" },
 
         ["@variable"] = { fg = "#e06c75" }, -- Standard variables
         ["@variable.builtin"] = { fg = "#e5c07b" }, -- Built-in variables (self, this)
