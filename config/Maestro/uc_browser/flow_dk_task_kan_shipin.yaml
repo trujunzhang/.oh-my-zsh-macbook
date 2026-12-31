@@ -3,18 +3,13 @@ appId: com.ucmobile.lite
 # 完成看视频广告
 ---
 - runFlow:
-      when:
-          visible:
-              text: ".*完成看视频广告.*"
-          notVisible:
-              text: ".*去完成任务.*"
-      commands:
-          - tapOn:
-                # leftOf: ".*完成看视频广告.*"
-                text: ".*去完成.*"
-                index: ${buttonIndex || 0 }
-                # index: 2
-                optional: true
+      file: ../common/flow_check_all_and_click_a_button.yaml
+      env:
+          appId: "com.ucmobile.lite"
+          visibleTitle: ".*完成看视频广告.*"
+          notVisibleTitle: ".*去完成任务.*"
+          buttonText: ".*去完成.*"
+          buttonIndex: ${buttonIndex || 0 }
 
 - extendedWaitUntil:
       visible:
@@ -26,7 +21,13 @@ appId: com.ucmobile.lite
       optional: true
 
 - runFlow:
-      file: ./common/flow_common_wait_5s.yaml
+      file: ../common/flow_common_wait_5s.yaml
+
+- runFlow:
+      file: ../common/flow_check_visible_and_click_a_button.yaml
+      env:
+          appId: "com.ucmobile.lite"
+          buttonText: ".*点击跳转拿奖励.*"
 
 - tapOn:
       point: "600, 1200"
@@ -39,7 +40,7 @@ appId: com.ucmobile.lite
 #       optional: true
 
 - runFlow:
-      file: ./common/flow_common_25s_and_return_app.yaml
+      file: ../common/flow_common_25s_and_return_app.yaml
       env:
           appId: "com.ucmobile.lite"
           step: 2
@@ -49,5 +50,8 @@ appId: com.ucmobile.lite
       text: ".*跳过.*"
       optional: true
 
+- tapOn:
+      point: "1005, 62" # "x" 关闭窗口按钮
+
 - runFlow:
-      file: ./common/flow_common_wait_5s.yaml
+      file: ../common/flow_common_wait_5s.yaml

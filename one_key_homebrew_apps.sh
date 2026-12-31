@@ -11,7 +11,7 @@ export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bot
 
 brew_apps=(
     "homerow"
-    "telegram-desktop"
+    "telegram"
 
     "microsoft-edge"
 

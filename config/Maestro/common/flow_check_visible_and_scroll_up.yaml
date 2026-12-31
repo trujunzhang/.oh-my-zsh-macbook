@@ -1,0 +1,8 @@
+appId: ${appId}
+---
+- runFlow:
+      when:
+          notVisible:
+              text: ${step || 3}
+      commands:
+          - back

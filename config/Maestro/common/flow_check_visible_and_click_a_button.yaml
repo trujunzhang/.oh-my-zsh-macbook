@@ -1,0 +1,11 @@
+appId: ${appId}
+---
+- runFlow:
+      when:
+          visible:
+              text: ${visibleTitle || buttonText}
+      commands:
+          - tapOn:
+                text: ${buttonText}
+                index: ${buttonIndex || 0}
+                optional: true

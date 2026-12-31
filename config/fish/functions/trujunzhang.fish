@@ -541,11 +541,6 @@ alias dclone_gibMacOS="git clone https://github.com/corpnewt/gibMacOS"
 # react projects
 alias dclone_cal="git clone https://github.com/calcom/cal.com --depth 1"
 
-alias git_set_v2ray_proxy="git config --global http.proxy http://127.0.0.1:1087"
-alias git_set_clash_proxy_http="git config --global http.proxy http://127.0.0.1:7890"
-alias git_set_clash_proxy_https="git config --global https.proxy https://127.0.0.1:7890"
-alias git_set_clash_proxy="git_set_clash_proxy_http && git_set_clash_proxy_https"
-alias git_checkout_proxy="git config --global http.proxy"
 
 alias git_checkout_submodules="git submodule update --init --recursive --depth=1"
 
@@ -636,26 +631,6 @@ function open_ieatta_xcode_document
     open "$result"
 end
 
-# Homebrew
-alias brew_upgrade='brew upgrade'
-alias brew_outDated='brew outdated'
-
-function brew_install_kegworks
-    export HOMEBREW_API_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/api"
-    export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles"
-
-    # https://github.com/Kegworks-App/Kegworks
-    brew install --cask --no-quarantine Kegworks-App/kegworks/kegworks
-end
-
-function brew_install_app
-    export HOMEBREW_API_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/api"
-    export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles"
-
-    set app $argv[1]
-    brew install $app
-end
-
 alias open_ieatta_android_release_fold="open $ORGANIZATIONS_HOME/__CODING/WORKING/ieatta-three-apps/android/app/build/outputs/apk/production/release"
 alias dinstall_ieatta_android_release="adb install $ORGANIZATIONS_HOME/__CODING/WORKING/ieatta-three-apps/android/app/build/outputs/apk/production/release/app-production-release.apk"
 
@@ -704,10 +679,6 @@ print(pipeline('sentiment-analysis')('we love you'))\""
 
 alias ollama_install_deepseek="ollama run deepseek-r1:32b"
 
-# proxy on the terminal
-alias dproxy_ip="curl ipinfo.io"
-alias dproxy_git="git config --global http.proxy http://127.0.0.1:1234 && git config --global https.proxy https://127.0.0.1:1234"
-alias dproxy_npm="npm config set proxy http://127.0.0.1:1234 && npm config set https-proxy http://127.0.0.1:1234"
 
 # gitlab
 function dgitlab_runner

@@ -3,31 +3,21 @@ appId: com.baidu.BaiduMap
 - runFlow:
       file: ./baidumap/flow_baidumap_ready.yaml
 
-# - swipe:
-#       direction: DOWN
-# - swipe:
-#       direction: UP
-
 - repeat:
       times: 500
       commands:
           - runFlow:
                 file: ./common/flow_common_wait_5s.yaml
 
+          - runFlow:
+                file: ./common/flow_check_visible_and_click_a_button.yaml
+                env:
+                    appId: "com.baidu.BaiduMap"
+                    buttonText: ".*去.*再领.*金币.*"
+
           - tapOn:
-                # point: "550, 1540" # 点击"再领" 按钮
                 point: ${output.pos_linjifen_again}
 
-          # Step 5: Return to App
-          # - launchApp:
-          #       stopApp: false # Brings the app back to the foreground without restarting it
-          # - runFlow:
-          #       when:
-          #           visible:
-          #               text: ".*开宝箱得金币.*"
-          #       commands:
-          #           - tapOn:
-          #                 text: "去完成"
           - runFlow:
                 file: ./baidumap/flow_jump_another_app_in_homepage.yaml
 

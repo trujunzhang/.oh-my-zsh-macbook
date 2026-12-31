@@ -1,12 +1,18 @@
 appId: com.qiyi.video.lite
 ---
-- swipe:
-      direction: DOWN
-- swipe:
-      direction: DOWN
+# - swipe:
+#       direction: DOWN
+# - swipe:
+#       direction: DOWN
+
+# - runFlow:
+#       file: ./yybao/flow_click_15s_ads.yaml
 
 - runFlow:
-      file: ./yybao/flow_click_15s_ads.yaml
+      file: ./common/flow_check_visible_and_click_a_button.yaml
+      env:
+          appId: "com.baidu.BaiduMap"
+          buttonText: ".*去.*再领.*金币.*"
 # Step 1: Minimize the app. This is like the user pressing the Home button.
 # - pressKey: Home
 

@@ -5,6 +5,31 @@ function dsearch_homebrew_app_by_name
     brew search --casks $appName
 end
 
+# Homebrew
+# alias brew_upgrade='brew upgrade'
+# alias brew_outDated='brew outdated'
+
+function dupdate_homebrew_app
+    brew upgrade
+    brew outdated
+end
+
+# function brew_install_kegworks
+#     export HOMEBREW_API_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/api"
+#     export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles"
+#
+#     # https://github.com/Kegworks-App/Kegworks
+#     brew install --cask --no-quarantine Kegworks-App/kegworks/kegworks
+# end
+
+function brew_install_app
+    export HOMEBREW_API_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/api"
+    export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles"
+
+    set app $argv[1]
+    brew install $app
+end
+
 function dinstall_sikarugir
     # brew upgrade
     brew trust Sikarugir-App/sikarugir
@@ -34,6 +59,17 @@ alias wh_restart_mac="sudo shutdown -r now"
 
 alias https_proxy_v2ray="export https_proxy=http://127.0.0.1:1087"
 alias http_proxy_v2ray="export http_proxy=http://127.0.0.1:1087"
+
+# proxy on the terminal
+alias dproxy_ip="curl ipinfo.io"
+alias dproxy_git="git config --global http.proxy http://127.0.0.1:7890 && git config --global https.proxy https://127.0.0.1:7890"
+alias dproxy_npm="npm config set proxy http://127.0.0.1:7890 && npm config set https-proxy http://127.0.0.1:7890"
+
+# alias git_set_v2ray_proxy="git config --global http.proxy http://127.0.0.1:1087"
+# alias git_set_clash_proxy_http="git config --global http.proxy http://127.0.0.1:7890"
+# alias git_set_clash_proxy_https="git config --global https.proxy https://127.0.0.1:7890"
+# alias git_set_clash_proxy="git_set_clash_proxy_http && git_set_clash_proxy_https"
+# alias git_checkout_proxy="git config --global http.proxy"
 
 # ssh-agent.plugin
 

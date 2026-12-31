@@ -10,5 +10,6 @@ appId: com.ucmobile.lite
       while:
           visible:
               text: ".*完成看视频广告.*"
+      commands:
           - runFlow:
                 file: ./uc_browser/flow_dk_task_kan_shipin.yaml
