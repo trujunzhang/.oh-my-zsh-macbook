@@ -4,18 +4,9 @@ source ./bash/shellUtils.sh
 source ./bash/games/native-games.sh
 source ./bash/games/games-data.sh
 
-# OLD_VERSION="107103"
-# OLD_VERSION="108103"
-# OLD_VERSION="1010104"
-# OLD_VERSION="1011106"
 # OLD_VERSION="1011x106"
 # OLD_VERSION="1101x1021"
 OLD_VERSION="toxic1113"
-# OLD_VERSION="toxic1113"
-# OLD_VERSION="toxic262"
-# NEW_VERSION="108103"
-# NEW_VERSION="toxic262"
-# NEW_VERSION="1101x1021"
 # NEW_VERSION="toxic1113"
 NEW_VERSION="1102x1031"
 
@@ -129,6 +120,12 @@ do_when_old_file_exist() {
     fi
 }
 
+kill_wine_app() {
+    sleep 5
+    killall launcher 2>/dev/null
+    sleep 10
+}
+
 write_game_exe_file_to_config_file() {
     install_folder_name=$1
     old_version_file_name=$2
@@ -143,12 +140,12 @@ write_game_exe_file_to_config_file() {
     toxicConfigApp="${new_version_app_path}/${InlineConfigAppInToxicGame}"
     toxicConfigJson="${new_version_app_path}/${InlineConfigJsonInToxicGame}"
 
+    info " Starting to write 'exe' file to config file"
+
     if [ -d "$normalConfigApp" ]; then
-        sleep 5
-        killall launcher
-        sleep 10
 
         info "    [info] <Sikarugir> writing 'game_exe_file' to plist file: '$game_exe_name'"
+        kill_wine_app
 
         if [[ -n "$game_exe_name" ]]; then
             plist_config_path=$normalConfigPlist
@@ -157,27 +154,26 @@ write_game_exe_file_to_config_file() {
             # <string>/Games/Need for Speed Payback/NeedForSpeedPayback.exe</string>
             key="Program Name and Path"
             value="/Games/${install_folder_name}/${game_exe_name}"
-            modify_plist_game_config $plist_config_path $key $value
+            modify_plist_game_config $plist_config_path "$key" "$value"
 
             if [[ "$new_version_file_name" == *"mt"* ]]; then
                 # <key>D3DMETAL</key>
                 # <integer>0</integer>
                 modify_plist_game_config $plist_config_path "D3DMETAL" "0"
+            else
+                modify_plist_game_config $plist_config_path "D3DMETAL" "1"
             fi
         fi
     fi
 
     if [ -d "$toxicConfigApp" ]; then
-        sleep 5
-        killall launcher
-        sleep 10
-
         # "exe_path" : "ToxicGame\/drive_c\/Games\/Assassins Creed IV Black Flag\/AC4BFSP.exe",
         # "exe_path" : "ToxicGame\/drive_c\/Games\/Assassins Creed IV Black Flag\/AC4BFSP.exe",
         # "backend" : "dxmt",
         # "backend" : "dxmt",
 
         info "    [info] <ToxicGame> writing 'game_exe_file' to config file: '$game_exe_name'"
+        kill_wine_app
 
         # check if a '$game_exe_name' is not empty
         if [[ -n "$game_exe_name" ]]; then

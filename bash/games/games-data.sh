@@ -127,6 +127,11 @@ modify_plist_game_config() {
     key=$2
     value=$3
 
+    echo "  ==== Modify Plist for game config ======="
+    echo "     plist path:  $plist_config_path"
+    echo "     key:         $key"
+    echo "     value:       $value"
+
     /usr/libexec/PlistBuddy -c "Set :'$key' '$value'" "$plist_config_path"
 }
 
