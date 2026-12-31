@@ -79,6 +79,30 @@ M.nvdash = {
         "        djzhang' nvchad           ",
         "                                  ",
     },
+
+    buttons = {
+        { txt = "  Find File", keys = "f", cmd = "Telescope find_files" },
+        { txt = "  Recent Files", keys = "r", cmd = "Telescope oldfiles" },
+        { txt = "    Find Word", keys = "w", cmd = "Telescope live_grep" },
+        { txt = "    Themes", keys = "t", cmd = ":lua require('nvchad.themes').open()" },
+        { txt = "  Mappings", keys = "m", cmd = "NvCheatsheet" },
+        -- { txt = "    Lazy", keys = "lz", cmd = "Lazy" },
+        { txt = "    Lazy", keys = "lz", cmd = "Lazy update" },
+
+        { txt = "─", hl = "NvDashFooter", no_gap = true, rep = true },
+
+        {
+            txt = function()
+                local stats = require("lazy").stats()
+                local ms = math.floor(stats.startuptime) .. " ms"
+                return "  Loaded " .. stats.loaded .. "/" .. stats.count .. " plugins in " .. ms
+            end,
+            hl = "NvDashFooter",
+            no_gap = true,
+        },
+
+        { txt = "─", hl = "NvDashFooter", no_gap = true, rep = true },
+    },
 }
 M.ui = {
     tabufline = {
