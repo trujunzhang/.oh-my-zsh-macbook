@@ -14,6 +14,7 @@ DRIVER_C_FOLDER_IN_CROSSOVER_BOTTLE="drive_c"
 GAME_LINKS_FOLDER_IN_CURRENT_USER_FOLDER="/Volumes/MacUser/djzhang/Documents"
 
 InlineConfigAppInNornal="Contents/Configure.app"
+InlineConfigPlistAppInNornal="Contents/Info.plist"
 InlineConfigAppInToxicGame="Contents/Resources/Toxic Engine.app"
 InlineConfigJsonInToxicGame="Contents/Resources/config.json"
 
@@ -27,15 +28,16 @@ test_games_in_kegworks=(
     # "Crysis 3 Remastered" "Crysis 3 Remastered" "Bin64\/Crysis3Remastered.exe"
 
     # "Assassin Creed Brotherhood" "Assassins Creed Brotherhood" "AssassinsCreedBrotherhood.exe"
-    "Assassins Creed III Remastered" "Assassins Creed III Remastered" "ACIII.exe"
+    # "Assassins Creed III Remastered" "Assassins Creed III Remastered" "ACIII.exe"
     # "Assassins Creed Rogue" "Assassin's Creed Rogue" "ACC.exe"
     # "Assassins Creed Unity" "Assassin's Creed Unity Complete Edition" "ACU.exe"
     # "Assassins Creed Revelations" "Assassins Creed Revelations" "ACRSP.exe"
     # "Assassins Creed IV Black Flag" "Assassins Creed IV Black Flag" "AC4BFSP.exe"
 
+    "Resident Evil 4" "Resident Evil 4 Remake" "Launcher.exe"
+
     # Exception on the ToxicGame app version
     #"Need for Speed Payback" "Need for Speed Payback" ""
-    # "Resident Evil 7" "Resident Evil 7" ""
     #"FIFA 22" "FIFA 22" "FIFA22.exe"
 )
 
@@ -72,7 +74,7 @@ games_list_in_kegworks=(
     "The Witcher 3" "The Witcher 3" ""
     "Resident Evil 2" "Resident Evil 2" ""
     "Resident Evil 3" "Resident Evil 3" ""
-    "Resident Evil 4" "Resident Evil 4 Remake" ""
+    "Resident Evil 4" "Resident Evil 4 Remake" "Launcher.exe"
     "Resident Evil 7" "Resident Evil 7" ""
     "CarX Street" "CarX Street" "CarX Street.exe"
     "Far Cry 4" "Far Cry 4" ""
@@ -118,6 +120,8 @@ check_real_app_name() {
     done
 }
 
+# <key>Program Name and Path</key>
+# <string>/Games/Need for Speed Payback/NeedForSpeedPayback.exe</string>
 modify_plist_game_config() {
     plist_config_path=$1
     key=$2

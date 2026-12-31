@@ -6,7 +6,10 @@
 
 # Credits
 
-1) Lazyvim starter https://github.com/LazyVim/starter as nvchad's starter was inspired by Lazyvim's . It made a lot of things easier!
+1. Lazyvim starter https://github.com/LazyVim/starter as nvchad's starter was inspired by Lazyvim's . It made a lot of things easier!
 
+# nvchad's djzhang's neovim
 
 Manual format. Press <leader>fm in Normal mode (NvChad's default keybind for conform.format()).
+Run :LspInfo to confirm bashls is attached to the buffer.
+

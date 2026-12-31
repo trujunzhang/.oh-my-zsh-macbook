@@ -9,11 +9,12 @@ source ./bash/games/games-data.sh
 
 # NEW_VERSION="108103"
 # NEW_VERSION="1011106"
-NEW_VERSION="2610110"
+# NEW_VERSION="1102x1031"
 
 # 108103_wine
 # TEMPLATE_WINE_FILE_NAME="${NEW_VERSION}_wine.app"
-TEMPLATE_WINE_FILE_NAME="1101x1021_wine.app"
+# TEMPLATE_WINE_FILE_NAME="1101x1021_wine.app"
+TEMPLATE_WINE_FILE_NAME="1102x1031.app"
 
 TEMPLATE_WINE_APP_PATH="$APP_GAMES_PATH/${TEMPLATE_WINE_FILE_NAME}"
 
@@ -21,12 +22,10 @@ info "                         "
 info "=================================================================================="
 info "Bash version ${BASH_VERSION}...           "
 info "                                          "
-info "** NEW_VERSION:                                "
-info "$NEW_VERSION"
-info "** TEMPLATE_FILE_NAME:                                "
-info "$TEMPLATE_WINE_FILE_NAME"
-info "** TEMPLATE_WINE_APP_PATH:                                "
-info "$TEMPLATE_WINE_APP_PATH"
+# info "** NEW_VERSION:                                "
+# info "$NEW_VERSION"
+info "** TEMPLATE_WINE_FILE_NAME:       $TEMPLATE_WINE_FILE_NAME                         "
+info "** TEMPLATE_WINE_APP_PATH:        $TEMPLATE_WINE_APP_PATH                        "
 info "=================================================================================="
 info "                                          "
 
