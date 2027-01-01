@@ -244,17 +244,17 @@
         },
         {
           "key" : "f",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Firefox.app"
+          "type" : "folder",
+          "value" : "/Volumes/MacUser/djzhang/Applications"
         },
         {
           "key" : "c",
-          "type" : "application",
-          "value" : "/Volumes/MacUser/djzhang/Applications/Google Chrome.app"
+          "type" : "folder",
+          "value" : "/Volumes/MacUser/djzhang/Library/Caches"
         },
         {
           "key" : "t",
-          "type" : "application",
+          "type" : "folder",
           "value" : "/Volumes/MacUser/djzhang/Desktop"
         },
         {

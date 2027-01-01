@@ -271,6 +271,14 @@ if [ -f $HOME/.config/fish/functions/trujunzhang/clean.fish ]
     source $HOME/.config/fish/functions/trujunzhang/clean.fish
 end
 
+if [ -f $HOME/Documents/my_macos.fish ]
+    source $HOME/Documents/my_macos.fish
+end
+
+if not set -q GEMINI_API_KEY 
+    info_red_color "GEMINI_API_KEY is not defined at all"
+end
+
 # https://rvm.io/integration/fish
 if [ -d $HOME/.rvm ]
     rvm default

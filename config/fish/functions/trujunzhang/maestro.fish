@@ -5,6 +5,7 @@ function dinstall_homebrew_maestro
 end
 
 set mobile_device_types moto vivo
+set mobile_only_moto_device_types moto 
 
 function dsearch_adb_app_package
     set pkgName $argv[1]
@@ -162,6 +163,20 @@ for device_type in $mobile_device_types
     alias dmaestro_"$device_type"_aiqiyi_watch_and_return_9="run_special_device_in_maestro_app moto_aiqiyi_only_watch_and_return aiqiyi $device_tag"
     alias dmaestro_"$device_type"_aiqiyi_watch_and_return_自动_8="run_special_device_in_maestro_app moto_aiqiyi_auto_watch_and_return aiqiyi $device_tag"
 
+    # baidu map
+    alias dmaestro_"$device_type"_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap $device_tag"
+
+    # uc-browser lite
+    alias dmaestro_"$device_type"_uc_browser_lite_打卡_完成看视频广告_49="run_with_buttonIndex_in_maestro_app moto_uc_browser_lite_DK_wanchen_kanshipin uc_browser_lite $device_tag 3"
+    alias dmaestro_"$device_type"_uc_browser_lite_打卡_完成看视频广告_39="run_with_buttonIndex_in_maestro_app moto_uc_browser_lite_DK_wanchen_kanshipin uc_browser_lite $device_tag 2"
+    alias dmaestro_"$device_type"_uc_browser_lite_打卡_完成看视频广告_29="run_with_buttonIndex_in_maestro_app moto_uc_browser_lite_DK_wanchen_kanshipin uc_browser_lite $device_tag 1"
+
+end
+
+
+for device_type in $mobile_only_moto_device_types
+    set device_tag "@$device_type"
+
     # yybao
     alias dmaestro_"$device_type"_yybao_立即签到_qd_1="run_special_device_in_maestro_app moto_yybao_qiandao yybao $device_tag"
     alias dmaestro_"$device_type"_yybao_限时_xsxz_下载_2="run_special_device_in_maestro_app moto_yybao_click_download yybao $device_tag"
@@ -172,13 +187,6 @@ for device_type in $mobile_device_types
     alias dmaestro_"$device_type"_yybao_去浏览_qll_7="run_special_device_in_maestro_app moto_yybao_goto_browser yybao $device_tag"
     alias dmaestro_"$device_type"_yybao_领积分_ljj_8="run_special_device_in_maestro_app moto_yybao_click_lingjifen yybao $device_tag"
     alias dmaestro_"$device_type"_yybao_看视频赚积分_9="run_special_device_in_maestro_app moto_yybao_daily_haoli yybao $device_tag"
-
-    # baidu map
-    alias dmaestro_"$device_type"_baidumap_watch_and_return_9="run_special_device_in_maestro_app moto_baidumap_only_watch_and_return baidumap $device_tag"
-
-    # uc-browser lite
-    alias dmaestro_"$device_type"_uc_browser_lite_打卡_完成看视频广告_49="run_with_buttonIndex_in_maestro_app moto_uc_browser_lite_DK_wanchen_kanshipin uc_browser_lite $device_tag 3"
-    alias dmaestro_"$device_type"_uc_browser_lite_打卡_完成看视频广告_39="run_with_buttonIndex_in_maestro_app moto_uc_browser_lite_DK_wanchen_kanshipin uc_browser_lite $device_tag 2"
-    alias dmaestro_"$device_type"_uc_browser_lite_打卡_完成看视频广告_29="run_with_buttonIndex_in_maestro_app moto_uc_browser_lite_DK_wanchen_kanshipin uc_browser_lite $device_tag 1"
-
+    
 end
+

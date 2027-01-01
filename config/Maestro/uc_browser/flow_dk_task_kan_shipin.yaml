@@ -50,6 +50,7 @@ appId: com.ucmobile.lite
       text: ".*跳过.*"
       optional: true
 
+# 领取成功
 - tapOn:
       point: "1005, 62" # "x" 关闭窗口按钮
 

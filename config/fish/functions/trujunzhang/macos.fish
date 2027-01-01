@@ -10,8 +10,9 @@ end
 # alias brew_outDated='brew outdated'
 
 function dupdate_homebrew_app
-    brew upgrade
-    brew outdated
+    brew update --verbose
+    brew upgrade --verbose
+    # brew outdated --verbose
 end
 
 # function brew_install_kegworks
