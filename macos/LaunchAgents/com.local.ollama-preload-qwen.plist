@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://apple.com">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.local.ollama-preload-qwen</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/local/bin/fish</string>
+    <string>-lc</string>
+    <string>until curl -sf http://127.0.0 >/dev/null; do sleep 2; done; curl -sf http://127.0.0 -d '{"model":"qwen2.5-coder:7b","prompt":"","keep_alive":-1}' >/dev/null</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+</dict>
+</plist>

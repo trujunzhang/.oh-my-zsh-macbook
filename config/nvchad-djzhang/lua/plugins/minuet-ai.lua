@@ -4,30 +4,21 @@ return {
         event = "InsertEnter",
         config = function()
             require("minuet").setup {
-                -- Choose your provider: "gemini", "openai", "claude", "codestral", "openai_fim_compatible", etc.
-                provider = "gemini",
+                provider = "openai_fim_compatible",
+                n_completions = 1,
+                context_window = 512,
                 provider_options = {
-                    gemini = {
-                        model = "gemini-2.5-flash",
-                        -- Defaults to os.getenv("GEMINI_API_KEY")
-                        optional = {
-                            generationConfig = {
-                                maxOutputTokens = 256,
-                            },
-                        },
+                    openai_fim_compatible = {
+                        api_key = "TERM",
+                        name = "Ollama",
+                        end_point = "http://localhost:11434/v1/completions",
+                        model = "qwen2.5-coder:7b",
+                        optional = { max_tokens = 56, top_p = 0.9 },
                     },
                 },
-                -- Optional: Inline ghost-text frontend
                 virtualtext = {
                     auto_trigger_ft = { "*" },
-                    keymap = {
-                        accept = "<A-A>",
-                        accept_line = "<A-a>",
-                        accept_word = "<A-w>",
-                        prev = "<A-[>",
-                        next = "<A-]>",
-                        dismiss = "<A-e>",
-                    },
+                    keymap = { accept = "<A-A>", accept_line = "<A-a>", dismiss = "<A-e>" },
                 },
             }
         end,
@@ -36,32 +27,6 @@ return {
     -- Integrate with NvChad's default blink.cmp menu
     {
         "saghen/blink.cmp",
-        -- config = function()
-        --     require("blink-cmp").setup {
-        --         keymap = {
-        --             -- Manually invoke minuet completion.
-        --             ["<A-y>"] = require("minuet").make_blink_map(),
-        --         },
-        --         sources = {
-        --             -- Enable minuet for autocomplete
-        --             default = { "lsp", "path", "buffer", "snippets", "minuet" },
-        --             -- For manual completion only, remove 'minuet' from default
-        --             providers = {
-        --                 minuet = {
-        --                     name = "minuet",
-        --                     module = "minuet.blink",
-        --                     async = true,
-        --                     -- Should match minuet.config.request_timeout * 1000,
-        --                     -- since minuet.config.request_timeout is in seconds
-        --                     timeout_ms = 3000,
-        --                     score_offset = 50, -- Gives minuet higher priority among suggestions
-        --                 },
-        --             },
-        --         },
-        --         -- Recommended to avoid unnecessary request
-        --         completion = { trigger = { prefetch_on_insert = false } },
-        --     }
-        -- end,
         opts = function(_, opts)
             opts.keymap = opts.keymap or {}
             -- opts.keymap["<A-y>"] = {

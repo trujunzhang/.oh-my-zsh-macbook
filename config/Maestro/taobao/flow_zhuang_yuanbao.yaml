@@ -2,6 +2,12 @@ appId: com.taobao.taobao
 # 红包签到
 ---
 - runFlow:
+      file: ../common/flow_check_visible_and_click_a_button.yaml
+      env:
+          appId: "com.taobao.taobao"
+          buttonText: ".*红包签到.*"
+
+- runFlow:
       file: ../common/flow_check_notvisible_and_click_a_button.yaml
       env:
           appId: "com.taobao.taobao"
@@ -22,13 +28,14 @@ appId: com.taobao.taobao
       file: ../common/flow_check_visible_and_click_a_button.yaml
       env:
           appId: "com.taobao.taobao"
-          buttonText: ".*浏览30秒.*"
+          buttonText: ".*浏览(15|30)秒.*"
 
 - runFlow:
       file: ../common/flow_check_visible_and_click_a_button.yaml
       env:
           appId: "com.taobao.taobao"
-          buttonText: ".*浏览15秒.*"
+          visibleTitle: ".*搜索发现.*"
+          buttonText: ".*[手机|普洱|茶叶|礼物|茶包].*"
 
 - runFlow:
       file: ../common/flow_common_25s_and_return_app.yaml
@@ -38,10 +45,8 @@ appId: com.taobao.taobao
           needReturn: "true"
 
 - runFlow:
-      file: ../common/flow_check_notvisible_and_go_back.yaml
+      file: ../common/flow_check_notvisible_and_repeat_go_back.yaml
       env:
           appId: "com.taobao.taobao"
           notVisibleTitle: ".*做任务赚元宝.*"
           step: 0
-# - runFlow:
-#       file: ../common/flow_common_wait_10s.yaml

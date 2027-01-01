@@ -1,92 +1,92 @@
 [
-  {
-    "type": "application",
-    "name": "AeroSpace",
-    "application": "AeroSpace.app",
-    "enable": "1"
-  },
-  {
-    "type": "application",
-    "name": "KeepingYouAwake",
-    "application": "KeepingYouAwake.app",
-    "enable": "1"
-  },
-  {
-    "type": "application",
-    "name": "hammerspoon",
-    "application": "Hammerspoon.app",
-    "enable": "1"
-  },
-  {
-    "type": "application",
-    "name": "clash for arm",
-    "application": "ClashX.app",
-    "enable": "0"
-  },
-  {
-    "type": "application",
-    "name": "FlClash",
-    "application": "FlClash.app",
-    "enable": "0"
-  },
-  {
-    "type": "application",
-    "name": "gui for singbox",
-    "application": "GUI.for.SingBox.app",
-    "enable": "0"
-  },
-  {
-    "type": "application",
-    "name": "gui for Clash",
-    "application": "GUI.for.Clash.app",
-    "enable": "0"
-  },
-  {
-    "type": "application",
-    "name": "clash for arm",
-    "application": "Clash Verge.app",
-    "enable": "1"
-  },
-  {
-    "type": "application",
-    "name": "okular-session",
-    "application": "okularFiles.app",
-    "enable": "1"
-  },
-  {
-    "type": "application",
-    "name": "Ghostty",
-    "application": "Ghostty.app",
-    "enable": "1"
-  },
-  {
-    "type": "osascript",
-    "name": "escape tabs in the terminal",
-    "application": "escape-all-tabs",
-    "enable": "1"
-  },
-  {
-    "type": "application",
-    "name": "updf",
-    "path": "UPDF.app",
-    "enable": "0"
-  },
-  {
-    "type": "application",
-    "name": "Leader Key",
-    "application": "Leader Key.app",
-    "enable": "1"
-  },
-  {
-    "type": "application",
-    "name": "Google Chrome",
-    "path": "Google Chrome.app",
-    "enable": "1"
-  },
-  {
-    "type": "application",
-    "name": "Firefox Nightly",
-    "path": "Firefox Nightly.app",
-    "enable": "0"
-  }
+    {
+        "type": "application",
+        "name": "AeroSpace",
+        "application": "AeroSpace.app",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "KeepingYouAwake",
+        "application": "KeepingYouAwake.app",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "hammerspoon",
+        "application": "Hammerspoon.app",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "clash for arm",
+        "application": "ClashX.app",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "FlClash",
+        "application": "FlClash.app",
+        "enable": "0"
+    },
+    {
+        "type": "application",
+        "name": "clash for arm",
+        "application": "Clash Verge.app",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "okular-session",
+        "application": "okularFiles.app",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "Ghostty",
+        "application": "Ghostty.app",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "gui for singbox",
+        "application": "GUI.for.SingBox.app",
+        "enable": "0"
+    },
+    {
+        "type": "application",
+        "name": "gui for Clash",
+        "application": "GUI.for.Clash.app",
+        "enable": "0"
+    },
+    {
+        "type": "osascript",
+        "name": "escape tabs in the terminal",
+        "application": "escape-all-tabs",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "updf",
+        "path": "UPDF.app",
+        "enable": "0"
+    },
+    {
+        "type": "application",
+        "name": "Leader Key",
+        "application": "Leader Key.app",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "Google Chrome",
+        "path": "Google Chrome.app",
+        "enable": "1"
+    },
+    {
+        "type": "application",
+        "name": "Firefox Nightly",
+        "path": "Firefox Nightly.app",
+        "enable": "0"
+    }
 ]
