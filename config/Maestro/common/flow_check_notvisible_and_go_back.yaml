@@ -6,7 +6,7 @@ appId: ${appId}
 #           env:
 #               appId: ""
 #               notVisibleTitle : ".*.*"
-#               buttonText: ".*.*"
+#               step: 1
 - runFlow:
       when:
           notVisible:

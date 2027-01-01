@@ -190,6 +190,6 @@ for device_type in $mobile_only_moto_device_types
     alias dmaestro_"$device_type"_yybao_看视频赚积分_9="run_special_device_in_maestro_app moto_yybao_daily_haoli yybao $device_tag"
     
     # taobao
-    alias dmaestro_"$device_type"_taobao_红包签到_9="run_special_device_in_maestro_app moto_taobao_DK_tasks taobao $device_tag"
+    alias dmaestro_"$device_type"_taobao_DK_红包签到_9="run_special_device_in_maestro_app moto_taobao_DK_tasks taobao $device_tag"
 end
 

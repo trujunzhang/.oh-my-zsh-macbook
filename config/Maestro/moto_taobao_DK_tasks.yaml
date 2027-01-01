@@ -1,4 +1,7 @@
 appId: com.taobao.taobao
 ---
-- runFlow:
-      file: ./common/flow_moto_install_app.yaml
+- repeat:
+      times: 20
+      commands:
+          - runFlow:
+                file: ./taobao/flow_zhuang_yuanbao.yaml

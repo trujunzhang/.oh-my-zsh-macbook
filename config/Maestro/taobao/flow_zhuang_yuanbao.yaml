@@ -1,0 +1,47 @@
+appId: com.taobao.taobao
+# 红包签到
+---
+- runFlow:
+      file: ../common/flow_check_notvisible_and_click_a_button.yaml
+      env:
+          appId: "com.taobao.taobao"
+          notVisibleTitle: ".*做任务赚元宝.*"
+          buttonText: ".*赚元宝.*"
+
+# - runFlow:
+#       file: ../common/flow_common_wait_5s.yaml
+
+- runFlow:
+      file: ../common/flow_check_visible_and_click_a_button.yaml
+      env:
+          appId: "com.taobao.taobao"
+          # buttonText: ".*去支付宝农场集肥料.*"
+          buttonText: ".*完成任务最高得.*"
+
+- runFlow:
+      file: ../common/flow_check_visible_and_click_a_button.yaml
+      env:
+          appId: "com.taobao.taobao"
+          buttonText: ".*浏览30秒.*"
+
+- runFlow:
+      file: ../common/flow_check_visible_and_click_a_button.yaml
+      env:
+          appId: "com.taobao.taobao"
+          buttonText: ".*浏览15秒.*"
+
+- runFlow:
+      file: ../common/flow_common_25s_and_return_app.yaml
+      env:
+          appId: "com.taobao.taobao"
+          step: 2
+          needReturn: "true"
+
+- runFlow:
+      file: ../common/flow_check_notvisible_and_go_back.yaml
+      env:
+          appId: "com.taobao.taobao"
+          notVisibleTitle: ".*做任务赚元宝.*"
+          step: 0
+# - runFlow:
+#       file: ../common/flow_common_wait_10s.yaml
