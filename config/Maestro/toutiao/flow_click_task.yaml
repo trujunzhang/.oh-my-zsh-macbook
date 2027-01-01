@@ -1,21 +1,30 @@
 appId: ${appId}
 ---
-- tapOn:
-      id: "button_001"
-      optional: true
-      delay: 200
-      retryTapIfNoChange: true
-      waitToSettleTimeoutMs: 380
+# - tapOn:
+#       id: "button_001"
+#       optional: true
+#       delay: 200
+#       retryTapIfNoChange: true
+#       waitToSettleTimeoutMs: 380
 
 - runFlow:
-      when:
-          visible:
-              # text: ".*[视频|精选].*"
-              text: ".*[短剧|精选].*"
-      commands:
-          - swipe:
-                direction: UP
-                duration: 100
+      file: ../common/flow_common_wait_5s.yaml
+
+# - runFlow:
+#       when:
+#           visible:
+#               # text: ".*[视频|精选].*"
+#               text: ".*[短剧|精选].*"
+#       commands:
+#           - swipe:
+#                 direction: UP
+#                 duration: 100
+
+- runFlow:
+      file: ../common/flow_check_visible_and_scroll_up.yaml
+      env:
+          appId: ${appId}
+          visibleTitle: ".*[短剧|精选].*"
 
 - runFlow:
       when:
@@ -28,15 +37,21 @@ appId: ${appId}
       commands:
           - back
 
+# - runFlow:
+#       when:
+#           visible:
+#               # text: ".*[视频|精选].*"
+#               text: ".*[短剧|精选].*"
+#       commands:
+#           - swipe:
+#                 direction: UP
+#                 duration: 100
+
 - runFlow:
-      when:
-          visible:
-              # text: ".*[视频|精选].*"
-              text: ".*[短剧|精选].*"
-      commands:
-          - swipe:
-                direction: UP
-                duration: 100
+      file: ../common/flow_check_visible_and_scroll_up.yaml
+      env:
+          appId: ${appId}
+          visibleTitle: ".*[短剧|精选].*"
 
 # - runFlow:
 #       file: ../common/flow_kill_pipixia.yaml
@@ -53,12 +68,15 @@ appId: ${appId}
 # - launchApp:
 #       stopApp: false # Brings the app back to the foreground without restarting it
 
-- tapOn:
-      id: "button_001"
-      optional: true
-      delay: 100
-      retryTapIfNoChange: true
-      waitToSettleTimeoutMs: 3800
+- runFlow:
+      file: ../common/flow_common_wait_5s.yaml
+
+# - tapOn:
+#       id: "button_001"
+#       optional: true
+#       delay: 100
+#       retryTapIfNoChange: true
+#       waitToSettleTimeoutMs: 3800
 
 - tapOn:
       point: "565, 1627" # 点击"x" close按钮

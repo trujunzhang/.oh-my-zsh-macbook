@@ -1,7 +1,6 @@
 appId: ${appId}
 ---
 - repeat:
-      # times: 3
       times: ${step || 3}
 
       commands:

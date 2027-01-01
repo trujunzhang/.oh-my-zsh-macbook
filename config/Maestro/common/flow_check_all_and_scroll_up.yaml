@@ -2,7 +2,11 @@ appId: ${appId}
 ---
 - runFlow:
       when:
+          visible:
+              text: ${visibleTitle}
           notVisible:
-              text: ${step || 3}
+              text: ${notVisibleTitle}
       commands:
-          - back
+          - swipe:
+                direction: UP
+                duration: 200

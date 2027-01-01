@@ -24,9 +24,15 @@ appId: com.qiyi.video.lite
                     needReturn: "true"
                     returnStep: 2
 
-- repeat:
-      while:
-          notVisible:
-              text: ".*短视频.*"
-      commands:
-          - back
+- runFlow:
+      file: ../common/flow_check_notvisible_and_go_back.yaml
+      env:
+          appId: "com.qiyi.video.lite"
+          notVisibleTitle: ".*短视频.*"
+          step: 1
+# - repeat:
+#       while:
+#           notVisible:
+#               text: ".*短视频.*"
+#       commands:
+#           - back

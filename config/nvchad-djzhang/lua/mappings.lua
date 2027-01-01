@@ -9,6 +9,16 @@ nomap("n", "<leader>b")
 
 local map = vim.keymap.set
 
+-- By default lazygit opens with <leader>gg, but I use it way too much, so need
+-- something faster
+if vim.fn.executable "lazygit" == 1 then
+    -- vim.keymap.set("n", "<C-g>", function()
+    --     Snacks.lazygit { cwd = LazyVim.root.git() }
+    -- end, { desc = "Lazygit (Root Dir)" })
+
+    vim.keymap.set("n", "<C-g>", "<cmd>LazyGit<cr>", { desc = "Lazygit (Root Dir)" })
+end
+
 map("n", ";", ":", { desc = "CMD enter command mode" })
 map("i", "jk", "<ESC>")
 
@@ -43,7 +53,8 @@ end
 
 -- Quit or exit neovim, easier than to do <leader>qq
 -- vim.keymap.set({ "n", "v", "i" }, "<M-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
-vim.keymap.set({ "n", "v", "i" }, "<C-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
+-- vim.keymap.set({ "n", "v", "i" }, "<C-q>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
+vim.keymap.set({ "n", "v", "i" }, "<C-b>", "<cmd>wqa<cr>", { desc = "[P]Quit All" })
 
 vim.keymap.set("n", "<leader>yf", "<cmd>%y+<cr>", { desc = "Copy Whole File", silent = true })
 
