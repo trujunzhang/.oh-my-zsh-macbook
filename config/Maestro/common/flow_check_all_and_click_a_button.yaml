@@ -1,5 +1,15 @@
 appId: ${appId}
 ---
+# Template:
+#     - runFlow:
+#           file: ../common/flow_check_all_and_click_a_button.yaml
+#           env:
+#               appId: ""
+#               visibleTitle: ".*.*"
+#               notVisibleTitle: ".*.*"
+#               buttonText: ".*去完成.*"
+#               buttonIndex: ${buttonIndex || 0 }
+
 - runFlow:
       when:
           visible:

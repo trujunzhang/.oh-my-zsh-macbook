@@ -1,5 +1,12 @@
 appId: ${appId}
 ---
+# Template:
+#     - runFlow:
+#           file: ../common/flow_check_visible_and_click_a_button.yaml
+#           env:
+#               appId: ""
+#               visibleTitle : ".*.*"
+#               buttonText: ".*.*"
 - runFlow:
       when:
           visible:

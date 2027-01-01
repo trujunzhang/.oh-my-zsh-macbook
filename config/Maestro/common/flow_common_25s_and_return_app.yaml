@@ -1,5 +1,13 @@
 appId: ${appId}
 ---
+# Template:
+# - runFlow:
+#       file: ./common/flow_common_25s_and_return_app.yaml
+#       env:
+#           appId: ""
+#           step: 1
+#           needReturn: "true"
+#           returnStep: 1
 - repeat:
       times: ${step || 3}
 
@@ -17,7 +25,6 @@ appId: ${appId}
           true: ${needReturn == "true"}
       commands:
           - repeat:
-                # times: 3
                 times: ${returnStep || 1}
 
                 commands:

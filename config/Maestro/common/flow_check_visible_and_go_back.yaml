@@ -1,10 +1,14 @@
 appId: ${appId}
 ---
-# - runFlow:
-#       when:
-
-- repeat:
-      while:
+# Template:
+#     - runFlow:
+#           file: ../common/flow_check_visible_and_go_back.yaml
+#           env:
+#               appId: ""
+#               visibleTitle : ".*.*"
+#               step: 1
+- runFlow:
+      when:
           visible:
               text: ${visibleTitle}
       commands:

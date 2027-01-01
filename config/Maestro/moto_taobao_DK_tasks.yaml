@@ -1,0 +1,4 @@
+appId: com.taobao.taobao
+---
+- runFlow:
+      file: ./common/flow_moto_install_app.yaml

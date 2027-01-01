@@ -25,7 +25,7 @@ appId: com.qiyi.video.lite
                     returnStep: 2
 
 - runFlow:
-      file: ../common/flow_check_notvisible_and_go_back.yaml
+      file: ../common/flow_check_notvisible_and_repeat_go_back.yaml
       env:
           appId: "com.qiyi.video.lite"
           notVisibleTitle: ".*短视频.*"

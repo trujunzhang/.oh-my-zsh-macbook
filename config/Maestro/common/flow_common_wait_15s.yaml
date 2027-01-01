@@ -1,5 +1,8 @@
 appId: ${appId}
 ---
+# Template:
+# - runFlow:
+#       file: ../common/flow_common_wait_15s.yaml
 - repeat:
       times: 3
 

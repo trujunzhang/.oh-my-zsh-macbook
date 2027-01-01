@@ -1,5 +1,11 @@
 appId: ${appId}
 ---
+# Template:
+#     - runFlow:
+#           file: ../common/flow_check_notvisible_and_scroll_up.yaml
+#           env:
+#               appId: ""
+#               notVisibleTitle : ".*.*"
 - runFlow:
       when:
           notVisible:

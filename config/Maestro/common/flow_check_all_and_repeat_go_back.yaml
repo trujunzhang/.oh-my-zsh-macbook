@@ -1,0 +1,30 @@
+appId: ${appId}
+---
+# Template:
+#     - runFlow:
+#           file: ../common/flow_check_all_and_repeat_go_back.yaml
+#           env:
+#               appId: ""
+#               visibleTitle: ".*.*"
+#               notVisibleTitle: ".*.*"
+#               step: 1
+- repeat:
+      while:
+          visible:
+              text: ${visibleTitle}
+          notVisible:
+              text: ${notVisibleTitle}
+      commands:
+          - back
+
+          - repeat:
+                times: ${step || 3}
+
+                commands:
+                    - tapOn:
+                          id: "button_001"
+                          optional: true
+                          delay: 200
+                          repeat: 200
+                          retryTapIfNoChange: true
+                          waitToSettleTimeoutMs: 38000

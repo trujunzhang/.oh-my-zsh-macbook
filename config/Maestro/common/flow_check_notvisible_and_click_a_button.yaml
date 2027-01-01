@@ -1,5 +1,12 @@
 appId: ${appId}
 ---
+# Template:
+#     - runFlow:
+#           file: ../common/flow_check_notvisible_and_click_a_button.yaml
+#           env:
+#               appId: ""
+#               notVisibleTitle : ".*.*"
+#               buttonText: ".*.*"
 - runFlow:
       when:
           notVisible:

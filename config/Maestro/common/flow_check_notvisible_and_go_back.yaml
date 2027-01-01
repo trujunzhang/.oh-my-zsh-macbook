@@ -1,10 +1,14 @@
 appId: ${appId}
 ---
-# - runFlow:
-#       when:
-
-- repeat:
-      while:
+# Template:
+#     - runFlow:
+#           file: ../common/flow_check_notvisible_and_go_back.yaml
+#           env:
+#               appId: ""
+#               notVisibleTitle : ".*.*"
+#               buttonText: ".*.*"
+- runFlow:
+      when:
           notVisible:
               text: ${notVisibleTitle}
       commands:

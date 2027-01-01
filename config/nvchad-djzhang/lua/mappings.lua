@@ -78,5 +78,5 @@ vim.keymap.set({ "n", "v" }, "gl", "$", { desc = "[P]go to the end of the line" 
 vim.keymap.set("v", "gl", "$h", { desc = "[P]Go to the end of the line" })
 
 -- Optional: Map Ctrl+/ or <leader>/ to toggle comments using built-in 'gc'
-vim.keymap.set("n", "<leader>/", "gcc", { remap = true, desc = "Toggle comment line" })
-vim.keymap.set("v", "<leader>/", "gc", { remap = true, desc = "Toggle comment selection" })
+-- vim.keymap.set("n", "<leader>/", "gcc", { remap = true, desc = "Toggle comment line" })
+-- vim.keymap.set("v", "<leader>/", "gc", { remap = true, desc = "Toggle comment selection" })
