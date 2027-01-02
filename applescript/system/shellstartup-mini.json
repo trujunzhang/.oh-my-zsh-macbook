@@ -87,6 +87,6 @@
         "type": "application",
         "name": "Firefox",
         "path": "Firefox.app",
-        "enable": "1"
+        "enable": "0"
     }
 ]
