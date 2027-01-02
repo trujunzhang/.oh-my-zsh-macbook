@@ -9,16 +9,15 @@ return {
                 context_window = 512,
                 provider_options = {
                     openai_fim_compatible = {
-                        api_key = "TERM",
-                        name = "Ollama",
-                        end_point = "http://localhost:11434/v1/completions",
-                        model = "qwen2.5-coder:7b",
-                        optional = { max_tokens = 56, top_p = 0.9 },
+                        api_key = "TERM", -- Any non-empty env var name works for local servers
+                        end_point = "http://localhost:1234/v1/completions",
+                        model = "qwen2.5-coder-7b-instruct-mlx",
                     },
                 },
                 virtualtext = {
                     auto_trigger_ft = { "*" },
-                    keymap = { accept = "<A-A>", accept_line = "<A-a>", dismiss = "<A-e>" },
+                    -- keymap = { accept = "<A-A>", accept_line = "<A-a>", dismiss = "<A-e>" },
+                    keymap = { accept = "<right>", accept_line = "<A-a>", dismiss = "<A-e>" },
                 },
             }
         end,

@@ -11,7 +11,8 @@ GMacDefaultVolume = 13
 GCurrentGameName = ""
 
 -- GCurrentBrowserApp = "Google Chrome.app"
-GCurrentBrowserApp = "Firefox Nightly.app"
+-- GCurrentBrowserApp = "Firefox Nightly.app"
+GCurrentBrowserApp = "Firefox.app"
 
 -- TerminalApp = "Wezterm.app"
 -- TerminalAppID = "com.github.wez.wezterm"

@@ -85,8 +85,8 @@
     },
     {
         "type": "application",
-        "name": "Firefox Nightly",
-        "path": "Firefox Nightly.app",
-        "enable": "0"
+        "name": "Firefox",
+        "path": "Firefox.app",
+        "enable": "1"
     }
 ]

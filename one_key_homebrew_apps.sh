@@ -21,9 +21,8 @@ brew_apps=(
     "microsoft-edge"
 
     "firefox"
-    # "firefox@beta"
     "firefox@developer-edition"
-    "firefox@nightly"
+    # "firefox@nightly"
 
     "brave-browser"
     "brave-browser@beta"
