@@ -391,3 +391,8 @@ end
 # bass source "$HOME/CraftRoot/craft/craftenv.sh"
 # bass source ~/CraftRoot/craft/craftenv.sh
 # end
+
+# Added by LM Studio CLI (lms)
+set -gx PATH $PATH /Volumes/MacUser/djzhang/.lmstudio/bin
+# End of LM Studio CLI section
+

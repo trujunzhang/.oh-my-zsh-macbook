@@ -10,7 +10,8 @@ export HOMEBREW_API_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottle
 export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles"
 
 brew_apps=(
-    "ollama"
+    # "ollama"
+    # "lm-studio-bionic"
 
     "clash-verge-rev"
 

@@ -3,7 +3,6 @@
 source ./bash/shellUtils.sh
 
 vsExtensionsArray=(
-
     # =================================
     # Themes
     # =================================
@@ -27,7 +26,7 @@ vsExtensionsArray=(
     "vscodevim.vim"
     # https://github.com/VSpaceCode/VSpaceCode
     # https://vspacecode.github.io/docs/
-    "vspacecode.vspacecode"
+    # "vspacecode.vspacecode"
 
     # =================================
     # Tools
@@ -56,7 +55,12 @@ vsExtensionsArray=(
     # "github.copilot"
     # "codeium.codeium"
     # https://www.codium.ai
-    "codeium.codeium"
+    # "codeium.codeium"
+    # cline
+    "saoudrizwan.claude-dev"
+    # Continue - open-source AI code agent
+    # https://marketplace.visualstudio.com/items?itemName=Continue.continue
+    "ontinue.continue"
 
     # =================================
     # Nix

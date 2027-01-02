@@ -530,3 +530,8 @@ run = 'move-node-to-workspace V'
 if = 'test %{app-bundle-id} = com.tdesktop.Telegram'
 run = 'move-node-to-workspace M'
 
+[[on-window-detected]]
+if = 'test %{app-bundle-id} = ai.elementlabs.bionic'
+run = 'move-node-to-workspace A'
+
+

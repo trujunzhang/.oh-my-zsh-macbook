@@ -91,6 +91,11 @@
           "key" : "v",
           "type" : "application",
           "value" : "/Volumes/MacUser/djzhang/Applications/Karabiner-EventViewer.app"
+        },
+        {
+          "key" : "b",
+          "type" : "application",
+          "value" : "/Applications/Bionic.app"
         }
       ],
       "key" : "a",

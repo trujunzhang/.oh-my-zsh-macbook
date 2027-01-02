@@ -45,8 +45,9 @@ appId: com.taobao.taobao
           needReturn: "true"
 
 - runFlow:
-      file: ../common/flow_check_notvisible_and_repeat_go_back.yaml
+      file: ../common/flow_check_00_not_visible_and_repeat_go_back.yaml
       env:
           appId: "com.taobao.taobao"
+          rootNotVisibleTitle: ".*红包签到.*"
           notVisibleTitle: ".*做任务赚元宝.*"
           step: 0

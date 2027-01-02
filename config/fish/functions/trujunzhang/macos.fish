@@ -1,5 +1,7 @@
 alias dcd_home="cd $TRUJUNZHANG_DOTFILES_HOME"
 
+alias dinstall_lm_studio_bionic="brew install --cask --appdir='~/Applications' lm-studio-bionic"
+
 function dsearch_homebrew_app_by_name
     set appName $argv[1]
     brew search --casks $appName
